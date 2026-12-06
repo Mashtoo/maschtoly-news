@@ -1,7 +1,30 @@
 {
-  "updated": "2026-12-06T14:41:05.857937+00:00",
-  "status": "Google News – البورصة المصرية: HTTP Error 429: Too Many Requests",
+  "updated": "2026-12-06T14:52:21.423463+00:00",
+  "status": "تم تحديث عناوين الأخبار وأسعار الصرف المرجعية؛ تغذية الأسهم غير متصلة.",
   "news": [
+    {
+      "category": "مصر",
+      "source": "Google News – مصر",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KUUR6TTByb0I5QktiZ21ROTBzcXI1elpWbktWbUppdDZRXzEyVEhpb1NKTDNMdzE5cTh6RnZzSVVZeEZhblp4b040aGxGZkpBVU1VZ0VB?oc=5",
+      "title": "سعر الدولار في مصر اليوم الأحد 6/12/2026.. ختام التعاملات الرسمية - جريدة البورصة",
+      "date": "Sun, 06 Dec 2026 14:43:49 GMT"
+    },
+    {
+      "category": "مصر",
+      "source": "Google News – مصر",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56LW41cVB5T0tRcVItZVZVYjAzZ1gyZkRwV0tEQUN2anVWNFRCdHpJQnRDbXNhR3cwUDdUUnN6VVl4cjlIRW5qdDlqOV9BYVZrN3Z2RzJB?oc=5",
+      "title": "«سبينيس مصر» تفتتح فرعها الـ36 وتستهدف 70 فرعًا بحلول 2030 - جريدة البورصة",
+      "date": "Sun, 06 Dec 2026 14:43:37 GMT"
+    },
+    {
+      "category": "البورصة",
+      "source": "Google News – البورصة المصرية",
+      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQUzlhdUhadjRReHF6Mk42dXo4T1F6ZlNwMTdWZlpHeTJEcnNlNEdQNEJDcVFqOGlUV3diclR3cnlQSnhFWjFBRzh4dGg5azNpdVRFS2tpdUxVaS1XNUE2cW5GMU9UOXlqWjRZbUxjZ3FaR19LQU1uVHhhVnBVTFN2MUczNnl1ZDJmajFNY01NckJNWE42TUNjbHFjSERWU1A0TnVHc2xIMEs5aUREbHNHYVF1VVVXQVhxSzJoOVFKZXNUeHc4MW9DRzE4SkRVZTQ1enpyb0FQVE5PUzZBMG9GcTdrUnZhc0dFZjhScV9VMzlROW14VzM2SFMzUnlTdzhyV1FNWW5pNlpqQUltN2Q2U1J6d0tURXdKTVJxN2VXNGFwU3hFbEY4RVVBVWYweEpZVDJsOWdsOE55ZUF5SDJlUGgxV0VpaW1iTmVxTlhOZjdfOHlGTG1mNnNuOGROSFdPQVd3TEVPZ9IB4gJBVV95cUxPMWU1TXp6SXZUWk5JTTcxZDcxazJWdmpUSVJTSF9tVlNSRUJDQTRyXzZFcXVyck9aTndHYlFXMHZHTWpxZ2tUYmtaRlFlR2FUSDRQM2RrSWhWdklKNW8wTFE0VHdWazFIN3lhQjZMek9BazlEUmhKOUZaUnB4Y2MyMTJxM2VGTEE5ZEZsUDRvbjBrRDUwdWQ2VHFaZGRadUdkSjlhYlMtU3pueU9sQng0eHU4NkZUaXhodGdvWDRjeWNpTGZuTVVtNmlzN2ZHUklqSTM5NU9FTERZbmtKZ0I3RUtieWdPaGgtRGNLSlRYQVA5UWdFYTh6MzFMdWM0YlF4N0c1OUk4emhrd205Tzdkc2Y0VjdIRE1rVU9ycmU5Y0U5LWlEWC0zMXlKOVdHdE0yVmNwUzlpamJyWVhGdURsaXJYR0U1R1A3REdQRjVrdUVkVlZaWDVtQlk1b25wYkpMOWc?oc=5",
+      "title": "خروج جزئي.. حصة صفاء جاد الحق تكسر حاجز 5% في فرتيكا للصناعة - اليوم السابع",
+      "date": "Sun, 06 Dec 2026 14:42:00 GMT",
+      "impact": "غير محدد",
+      "analysis": "تصنيف أولي آلي من العنوان فقط؛ يلزم قراءة الإفصاح وتحديد الشركة ومراجعة السعر والتوقعات. لا يمثل توصية أو تحليلاً مؤكداً."
+    },
     {
       "category": "مصر",
       "source": "Google News – مصر",
@@ -279,11 +302,13 @@
       "analysis": "تصنيف أولي آلي من العنوان فقط؛ يلزم قراءة الإفصاح وتحديد الشركة ومراجعة السعر والتوقعات. لا يمثل توصية أو تحليلاً مؤكداً."
     },
     {
-      "category": "مصر",
-      "source": "Google News – مصر",
+      "category": "البورصة",
+      "source": "Google News – البورصة المصرية",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hU0tfMXdVTV9wYWV2cXRxaTlMZEpkdUtmT0UzRjVFQVMxZ3Q0N2ktaUg5LThJZHUxQUE0U0Z4TVJQNjhkczNkY1lxcjlrVjZNQ2Npak5B?oc=5",
       "title": "مجموعة دانجوتي النيجرية تسعى لضخ استثمارات في مصر - جريدة البورصة",
-      "date": "Sun, 06 Dec 2026 12:43:29 GMT"
+      "date": "Sun, 06 Dec 2026 12:43:29 GMT",
+      "impact": "غير محدد",
+      "analysis": "تصنيف أولي آلي من العنوان فقط؛ يلزم قراءة الإفصاح وتحديد الشركة ومراجعة السعر والتوقعات. لا يمثل توصية أو تحليلاً مؤكداً."
     },
     {
       "category": "البورصة",
@@ -507,6 +532,13 @@
       "category": "مصر",
       "source": "Google News – مصر",
       "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNelBhYk9LWWRzdnlIR2lJaWt0aG82NFJHdDZpRzZxRTdIM3BSSk1qX1AwVWIxclo2cVpmdEpwX1g3TkxBdVU0aUxsQ1JnTHlYbGNfTm5oQXlvODR0Q2dtUG5URUlwM1FPUnJNdjVKWm5vN1U3eXlJUnBNUGsyYlRCdUo2Y19ZVlhpUzg5cVZscC10b0J5RlVhOFhjaDgtc2xOa0FZUGRiQmVWZm5oRG5CYzJkLUJWUUZvMVRLcWRfRUF6YUlHblp3dFEyRVMtaVhvZDNjVHRkOXpWb3N5NW9oWjQweXdYYU80d014Q1p5dUc5TDlaQml6LW1Fb2NXclp1TE44Zkw0NWM3WEs0VHpWbXktN1NEVWtYVXYxNnJNU3FMM29qaUJqU0tnODhnMS1UcHE4T0Nrc25hT1JXX2x2UlN3NFg?oc=5",
+      "title": "من صوّت باسم مصر وليبيا؟ حسام حسن ودابو ينفيان المشاركة في جوائز \"الكاف\" - الجزيرة نت",
+      "date": "Sun, 06 Dec 2026 09:40:43 GMT"
+    },
+    {
+      "category": "مصر",
+      "source": "Google News – مصر",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPcEZUd0JLazdzaWNvaHhyb2hSLUVWaFFaeXRlb05rUUxsMEZqSE82SEsycHEyaFZ1S192dzVta3JnTHpfUEY4Z21xNU9Odk5yRmdQaVQzTlUwbndKT0JQLUt4RE1BSy04NmNDS1VBZXlEZ1kta3UzcXNQNDhUMWJ6YVZsVVg3ZWt5bVpzcEI4VU51M2gyVjZKa1d5eV9BRHBkbFhmQUF5dnRJTVk0RmstX2duNUlMR21SejdVenYyR204bVN2Z2JOd0FjMW1HTWppWXlTVzJRUzlDN0pvbElrTERhaDVldVp3NFk1SGRyWlI1MUhCcVZMMERuS0YxUmtNWUNiRUpVTDlwaE1ZLVpSY2tBZ3FBXzV3RFZheDNmdXBiNmVhenB4SXo0dlZscElWam9Ea2g3SjFRbXhtZkE?oc=5",
       "title": "من صوّت باسم مصر وليبيا؟ حسام حسن ودابو ينفيان المشاركة في جوائز \"الكاف\" - الجزيرة نت",
       "date": "Sun, 06 Dec 2026 09:40:43 GMT"
     },
