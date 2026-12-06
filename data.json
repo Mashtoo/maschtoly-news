@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-06T14:08:15.473227+00:00",
+  "updated": "2026-12-06T14:17:14.649227+00:00",
   "status": "تم جلب عناوين المصادر؛ الأسعار والتحليل الآلي غير متصلين.",
   "news": [
+    {
+      "category": "البورصة",
+      "source": "Google News – البورصة المصرية",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORVRVS2Y1QkhRNUpFU3ZCUnhncFFQdXY0ZVVtTmlDZF9YaEpUZjhVbU1GX3BlQ0xwRFpKS2FJNXdqbnhlS0dqTjhyYTUtX21nYW1iV3RXVFBRanlXVUFWZDhEZG03NzdjRU9RX3lVbnlWZjVNVzR2RnNuQmxPOTZCN2dSNFdfUlVzZDN0OUN2M2I4akVMX0ZCdThzZ2dDRWphWE93Zmt4aw?oc=5",
+      "title": "دمج الشركات المدرجة.. رهان الحكومة للحفاظ على تصنيف البورصة بالمؤشرات العالمية - بوابة الشروق",
+      "date": "Sun, 06 Dec 2026 14:13:29 GMT"
+    },
+    {
+      "category": "البورصة",
+      "source": "Google News – البورصة المصرية",
+      "url": "https://news.google.com/rss/articles/CBMinwVBVV95cUxNZTVScERvTXNxZEN5bUx6RDgxWUozcmg0bTBCU2M3TENvRm1keFpsX1JfSzdiZFhxbGh3NTdKR0ZIVWRYbHR2LTdyTXNoM05ZOGNyZWF5dHNGRmpBTmZiVm41X2pyeTgzdWZXbVh5WUo3QS1VTHpsclpXeHo3TTREXzlKZkppWEMxT0dqY0dCOWtnZmJJem1Hb1JoQkNsOXkwSUFlRURwRVRDMEU4R0lnZG1WZU95Ymk0WUU2TVlDcWYtXy1iOHlyUmdvT1dhUjYtcmFQLWRYSDViOFJJZjBCT1dCTUVCemhnOGVxQlh0R2JHd1AyUVM0bTdYaXdEdGpiRFVBZC00czV0aVJXNFdkQlhTc3hnclo4WU5WanM5WUlXc3huMEQtVkR5cWZ5LXVrcHdXQUsxZG5yZFJFSlJXNUZ2dDktMUYxVGdQUzVOSkF2Y2txRklJZ21kNFVTeC02cTZEWE5TWm1NWWFya29fbUppbldiYU9wdmMwcGVYUVQwZ3Fkbjh5SnBMb2QwM3VobHN6dERiNVliUlAtakhNRjNRQnNKRVpROXRfQ1RPaWlyTkdjZ1NqUlgwc2VnZl9KT1pMZW12SHpwOGdEUl8xanhBcXE1cThtbmduUU9nTjBwb1ppRGlBaHdEdl9OVW9ieXctNWk2QmZQRnNKeWVBX1FCYlU1WVg5M1phN3NTTWt3MDBHOENUNUhRWHVvRGZ5MlBMUWhWcTFEOTJxOW5yUjVEUC0wRWhra09XU0xmSWhLTEZoX2VYa0NGdHdxaTJyZFhCelhhaVpBWERtdDFIWUpCbEJ0NkJnSEozd2I3SUtYTzRWdXhBTXh6NzMxQ3Uxbm5BSVdUUTc5TURXQUplaU11Q0RwSjZBSlpMcW44aw?oc=5",
+      "title": "بنك الاستثمار التابع لـ سي آي كابيتال يتوقع تنفيذ 3-4 طروحات مصرية في 2027 - خاص - Zawya",
+      "date": "Sun, 06 Dec 2026 14:08:00 GMT"
+    },
     {
       "category": "البورصة",
       "source": "Google News – البورصة المصرية",
@@ -31,8 +45,8 @@
       "date": "Sun, 06 Dec 2026 13:44:24 GMT"
     },
     {
-      "category": "مصر",
-      "source": "Google News – مصر",
+      "category": "البورصة",
+      "source": "Google News – البورصة المصرية",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLT2szRE5PeUFoUllqNlpuMWxRX0pZdWZHd0hWcHQ4LWtwVFctRjVNZmlQdDYxUGVCZVVpR0s1RlNEMHpyejZXdlc4MUtjaXdyRXVFVUtn?oc=5",
       "title": "«المصرية للصادرات الصناعية» تطلق «بيت مصر» في كينيا الأسبوع المقبل - جريدة البورصة",
       "date": "Sun, 06 Dec 2026 13:43:57 GMT"
@@ -48,7 +62,7 @@
       "category": "مصر",
       "source": "Google News – مصر",
       "url": "https://news.google.com/rss/articles/CBMinwVBVV95cUxNUlV3djliYUVPRHVWOWxRQUczUVd0SnJscWVOV3haNm9veFFzV1RWcUtONW8zYzYtMkRpcndZMzdmalZ4ZkktWVJRcFNPLUxZbUFMS2VEWVJPV2V3QnhNeTBWQTQzRXhGRDcwVkpIcDlHeXVZQ3A5LUlJUzVIZ0RHWmViTUY2WFJEak41MW9NTU9EajRucUJxQVdFNi1kQlNBWlNEMVZIVlhlUEVjNWlQNEJ2VVkxV3lsc0kzaExyWlM3M0c4WGJNQTZUZTNWb01rYlV4Q3BGa1lHUm1IOExLVzFjQVUzbzZVZjd3OFZXM1JsdnRpdGhBZ3RydGR1TzUxd2hGSUw4c0l4UnNVNGc2VDRDWUFMM0Zqb2JaZC1nUWc2QkJYUS1ZVWtLWTh4UUhUbjhhN1VuUU9IR2J2VHlrNzJyeVZjakdQYzJxQTNoeWhHVDY1Q0kwQzVoLXhhYkJoeHU5NW4zV1ZRc0VVVzFubGE2VUlNT3Vqbm1jNTQweVVPUDJqNHgzRzI3V2pBcEhpMV92RnRlVHpPSGZwMWJzektxQXd2T1A4NzhlV3RDbmwwempsZWUwNlhqR3ZaQmNORTJHM0tmb2FJRjFVeXpsWHppZmxMTTlEWlpGVG9Wb2VoYXNUU0tFLU5pd2paT1BXaWE2MW1Gc0NsdnNRZFNFQVh3NmZLV2pyUE1mT3I3eXF0NzgwMXNlVkc3R1NwMWt2UWlzMF96cmpCenpTX3pZaGIxLWlIeGF2NzRNSHZtSU44RndpcUM4ZW1SZVFJY291N1IyeW5SQ29SUVlIUUtsSXRJbTFwSU5fU3FaclRGNU5ZUmRRNDJIc0h5U3MxRGUtNnVQS25EQlFHNEctcHE0SE1yTHpNNlh4SmZmWmtWTQ?oc=5",
-      "title": "خمسينة اقتصاد. . نهاية الكابوس؟! مصر تُجبر ليبيا؟! والصين تُرسل الردع الثقيل لـ مصر؟! رسميًا السودان تطلب مدد مصر؟!\n\n#خمسينة_اقتصاد #مصر\n#السيسي #السعودية #السودان #ايران #إيران #الإمارات #اليمن #جيش_مصر\n#إثيوبيا #اثيوبيا #الصين  #ترامب \n#الجيش_المصري\n#المانيا #ليبيا - Facebook",
+      "title": "خمسينة اقتصاد. . نهاية الكابوس؟! مصر تُجبر ليبيا؟! والصين تُرسل الردع الثقيل لـ مصر؟! رسميًا السودان تطلب مدد مصر؟! #خمسينة_اقتصاد #مصر #السيسي #السعودية #السودان #ايران #إيران #الإمارات #اليمن #جيش_مصر #إثيوبيا #اثيوبيا #الصين #ترامب #الجيش_الم - Facebook",
       "date": "Sun, 06 Dec 2026 13:37:42 GMT"
     },
     {
@@ -159,6 +173,13 @@
     {
       "category": "مصر",
       "source": "Google News – مصر",
+      "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxOa3lrUzNGdTFvWWljaXpDa0dNNDV3dklkYUstekJzeHdmSU9nVm8yRTFpR1BwRWpmRW1HU3ZEU1BLTUhaY1NIYnI1TXRXRDV6dUxYcGpodFFGMnlZMkN3bVdqNVlqR3laV19FTlZDZ0ZmemRWN2gyX0lIS1pldzA5SVp3NDBmNXpHVm9nbEJuY29HNjZMZUUtX0RWWmo3czNyMEp3cm55RzZSV1FoTUZtSnRramc1YnpsemowWUhfX2E3WkRsVEoyemJQUGdrbzZWTWRrR2FsaFFjb2pidUhnMkJ0VTh4RjRITlRaamY2aU5uX0JnM1o4N090SXIycndlemZtYVpQSGszYnd0U3RqdFltTkxNcWpTam5Gc0hXRExndm9JNExUYTc1WF9oRDRVQkZ6MnMzeGU0SDN0YkowNmliM1hvSzhPRUg4Y0hvQ1NKdDZJU3JFX0dKRjNEMF9EZEVhSGwtLUJocFo1SFFodWlGWGlpN3VER1dtX2ZNeTlOTy1vUUpwajBvREc0RUtjRUhDc0VpZmFoU2xTbkdxZFR5UWtGQ3VoTkYzeC1lZGd3cGNGOWdqSE1Tb0dtRENFalVFODVCbEFCa0FJUEpmRk5KMTdIVjJtTzl3MUxsc1JVcnpkMXVHMm1hSWFPUUVYMU90WWE4akNLenlPVjB5NzFYTDVCb19kbG4zUmlJaGpnYjVtVmc?oc=5",
+      "title": "مصر لتخفيف أعباء ديونها عبر خطط للمبادلة - الشرق الأوسط",
+      "date": "Sun, 06 Dec 2026 12:49:28 GMT"
+    },
+    {
+      "category": "مصر",
+      "source": "Google News – مصر",
       "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQZFN6UGN2WU10dTRlN2FNalF0LTBxZUNRdmd4UURzZldVNm9FTXhFQktITkwzMENzUG44T1dKQ0xpN2o2REhqWnBHdW10NjZYTklPSGFZdmVGNTJoTE9TOGs1WExSbnhWNXA3Z2xDZUctSTh4MVhWOFVhdnZwQkhWMHJacTBzdV9VRkUyR2dXemdsc1R6RExOYWk2eEhodk9SOEg0aFBMczYxeVJqS3MxcDYyRnJGZE9ubGk5RmtpY0hVb1JQM0RZeDBlX1Jqc21QQjJvQk1jbUhkLWUyUTdIdUdEOFprMklVai1saEswdVgwWGZlZ2pCRVBkMXViUEI3cjBJUFU1aGJDYVdydTFYQXA2M2NFVkEwcmd0Mkdxblp1N2gtNTltSGRKX1ZjajhXSXlZRE5iUDhUT2RXNWU2M0d5S0lOWjBMRTVJWEhqNXkyN0Njb2hRS19BTnZxY3ZtMHFRNVROeHVfaUpTQXRoRkNFaEU4WTlJbmZtMDNUd3hnNm5NRER0cy1aMHJ4Rmw5S2xJR2tvbVVfdnJOUUg0eXln0gGnA0FVX3lxTE9SV0JyeGFBaTR5MjVwcy1LRlhDM1RVYnlxSzBXTG1jR1ktd3dYZnVEUEtSUmFyZnZTLXI5RXlMZndZSmEtTFlqWmdfSTNWM1MxX01HcGVVcmg3YVlTVzQtUzhmZXY2ZGdjUzE4aG1TSWZHWmNRUkh6bDduS1hMaF9hR1BFQUFkXzBjR0x0RjZORmNBZWRlZ2FPQzNUZ1A2UVNFaTBzNE5JdnJPQjB0WHRvNEFyZkxUSmNfcDFWeEZ2b2FMODJpakc0bXp0LWZycnRzSFZtRlZhYnlieTYtMTh5M3B6dUg3OXdlSkd5ZFhBVnZXdndhVGZpLUpjM3E0bnA2Ny1NcGJ3b0Q4RHU3WkVaOUFiMWxVeXc0Z1pJY3IwMHl0ZE9OaGtpdGk1VUZBRUV3OFE2MnVPTVpsbnhTa3lFSmRGTXRMeE1XSVg0d3hpSDJyQXU2NTJacF8tcE81UEVYR281T3JQQUJhcFpsbG1KZ1ROZlA4LXFHbGNoa21qSGVhYzhCbEU5cndJUlZiaHZLQnRKQVRIRndGMkVaWGJlTmxsVXZNaw?oc=5",
       "title": "أليكو دانغوتي يخطط لضخ استثمارات جديدة في مصر - العربية",
       "date": "Sun, 06 Dec 2026 12:48:00 GMT"
@@ -234,6 +255,13 @@
       "date": "Sun, 06 Dec 2026 11:37:30 GMT"
     },
     {
+      "category": "مصر",
+      "source": "Google News – مصر",
+      "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxOWWRGMGJJbk9PQmRKNXFjcmhQMlREWTdhdVptSS1iWDA5NlBjOXphNzk3TkhIVGdoaVUteWZSLVowckJHNWtCU2ZRR2F4Z2RjMmczcUk2bFRiN2xpbENreWJjTE80TnVWUHA4N2pVQ21nMXpGSmduVFRmLUI4bko5N2FZeUd3UmZiVm9BTUxLN3V3SFhrUjVkWlJTRzg3SVFvaEhoOWVyck9Td1RKYWx4LXJrdjNxTUpvMDdGeTRaZXVtOWZEMWNpR2NPRnhzVFdUQ05UUjk2ZmJSb0ZXTWlxS0VQTTRxZ1hTa2FKck4zTjJlWFp5ZHQybUMtYzB4RlM4UzRSV2c1NnFzTGVnbzdmOS1UOUhsa040V2pCN1RtRUJ4QkQ2YllvcmNZdnFiRXRKYWRUSHZSQllMYzczTFl1SFRxTnQzMThMUGZ6aW9sY0pBOUdsQkZoeVZ6QjUyT2ZKd3lGRmJ1SDF0dURJekZKY0JXNmU3bFV1dlhPUFJFVjdUWFpQSFVYYlE0dmwtaC13RVo0YTBTWnVTVzJFazAwWVJxNmdnNEtPUUcwaVd3ZFVfS0ZDVmo0WURVWEU1ay1YQmRGOVYyUURqbGgyOGpvbGotTHZuNEZLRWdUNUkwTVdhVlZvV3B6UEkxR2V6Qi1PYWFCcFRGcVM0ZzZqV0gyRWRnVllycFdqS2RUZmFKTnB2dHVFQjlwd0xsU09uNmg2YklnQkgxYlkxRTFTUDA4V1hQVWlwUEowX1FOOFdMQi13QzZwMG9NQW53RWJUbEt2U19v0gHYBEFVX3lxTFAxYjUwY0NKY09nUUtQdU1qaWZYTUlQOG5CR0paUzkxVnJDVFJzUWdsQlBYV2Z4Wm0yX1M5ZmF2Y0NRZGlLeTR2Zmp0VDVNNnp3YnFSekY2YlZRZFdtSkp4YmVKX3BOckdPdndualFGZktyaGlDS0d0QjRJRkpWdkZNMmNGLXFlZXI4UHlEejVSNXdKNmVXWnE3SmFWQ2xKWnRjN3ZzazJHWTlvQVpoaUhfdUx5R1NaVzdvWnJTOWotU1dtbnJXa1JiRDJ6QmhWOXh3enZvOHRVSXQ5dHNnSGIxNmFqSlZDY01CeG81T201UGZuQVdRQ210YjFlUlNXYkE0SXpxczZZd1BHT29KcE9iOHZoRkJVRVowdkJOWU0xY3l6U044NFhRdjhlUFVsNWJmOWZva2pDaFFkWmRGTlh3WnhvNmFhcjJwMjd0M2o2LXA3VG1LWk9oUnJCa2JJWWljbndjMDlTZm5JYlZ2WGNHeDctZlBLWjVuRHoxZ2VQWThiTUJKbGktTi10UXlwdElidmkzUk1zeHhlZVJJWEl0UXg0WmZSZ0VXa3FSYTdMdng3S2xldEpvbTgyOWttNnhSeUpYMDZEMW1sZXViOFFoTUx1SUhJdFVuQjQzanpRaFpzVEJ3UXJIQUtGWHQ4eVpHdWhQNkRGV2Eta3JYUF9NSFBlQWx1WjBPaHE5UUlBMXoyd2FKUFpUYWxJMktNVTNHQy1pQnZ2dFdPVTlTZWQtd2hVS3N3aGtlODZPeUFTTXg2YWMzNEQtbWF2NHc4bGl0WjJEd1hmTA?oc=5",
+      "title": "مصر للطيران تطلق أولى رحلاتها المباشرة إلى حلب بعد استئناف رحلات دمشق - Masrawy",
+      "date": "Sun, 06 Dec 2026 11:33:00 GMT"
+    },
+    {
       "category": "البورصة",
       "source": "Google News – البورصة المصرية",
       "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxPNzA2eEUxbDVOWWszYXI5ZG9KY0dLOERISE01U3I5M2puZnd5cjBiRE9LN1BUYzdhVmJGdEJDUllWSEY1eWc3emtsbTZiRWlKdjJTcTFkNnlQMkIxWnIwVno2VVRvd0VCeHBpX1IwTE5tVkNKTE9saXFLTEtmZDA3OE9ZenJUelhXcTBzV2VHV3dIRURuMWlVSmpMbXRtemp6bTRkYlJ0dk1GSEYwS0tuSjZZMVdPRVJJWlBXVnVFM0p5LUpQaHppVUhnbExyZUNmOFRUWU94WEsxcU5UV05ZTTNkbFhtY2FKU0NNUFRQSE5XZ0I4UV96SjRrT0NDX1dtdWJOMjVXSUl4ZXZOMnQ1NTFJa014dW9hQkJLc0p4enVsODEtRVhXX0ZkY0dFQWh1VFZnSlMxUklZVjczb2JObjNXekhaX2JhVldZTXNSc2NxQUN3X2k3WV9rQWxzNkowaV9IMWhpMjJDelItTkVxRnJ5WUY0NTVhaXAyV2V3TXFZVE01Q1FONEkyNGhKR2UyOV80d3dDeDhDUXNxUGk4c1VIVUxFcGxuNmlCc2RMMDA1ZVNEcjlCNFJQNHNDdnQ0TVVjemdB?oc=5",
@@ -260,6 +288,13 @@
       "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxOclF3ZG90bGtvRGV0Nm9fbXhNLTJ3VUNEd0pXbEFsUGxGZjBabFBCV2RhM1VzenY1QWdqYUJCN2lTaVRsZlpRbkpKSnJveHo0WmtCQzZGMVkzT0NIZkpyQUZyN2dHa0hQaXdVWXhXWVVYbHhUQXdVNE9qNEpncXJjWFFLN3VXTnZvMk1MVHFaWkhDSUlPeDAzejlCeERud2wyUjVPQVQ0UVQ5R2hHNFc1T0lKT2xaRTZfY3V4RDRxdzBMYk4wY1VBREpsUUlwQ0R6ZnYyT0x1eHBXVnZiYzZmRlVyUGhrY3BmQTJIbWVZc3IyalFMTUhmSWxDdUJKUFh1cTR2QkxyRHprSGp3U0VYSk9wcnQyR1dwYkgxc295by1qd0NCTF9GbTBWczI2ZUxTNGVWM0ZOZDRkaUtwWGZLcXV4bjEyZHRGVGFkV24wN2xqS3RibHZOcFB5bWRULXlIVUotTkY3NmRWLUVfLWkweEplMUFJUWJSWmZKWUF5SFBHR3FVZVM2bjJYRVZfMTNxSjNzLWx0U2RDc1dJVnJkLXEtdHI2dmR0N1oyU0taZldOcGE2T1RYRXYwRWNjRF9vSkQwek93b29iR3BtYkVDZzNtb1c3Y2VLZTlrdkI5WmRxWE5BYXlnd1hFdkdBeVg1al9QbHlQMTFiSHPSAYAEQVVfeXFMTUxnMUpvMWRXcnl2NC1NcEo4bENDRjIwRVVNZzg2Nm5PcjlhRFM5ZnR0RnVJQ0VkU3VoNW85dTZ6SFhkVEJQaEtzSjhLUzJRQ3lkU3FtbnNwZ3U2ZXJFN0dGN29MXzZvcFd2bmR5SGxQVDJpblBzb2NtOFBNMFI1dXdDOHVFUVMzbnNtRDZOVmFwNTFDbjUtOE1CcWU1RmJwcGxQUklfdko0Ui02bUVNV1RMZnhNS2xmUGJNUWhJOVYtN3RaeHJieU1xNDdSZ0haN1lhOUpscEFVeUM4ejFrS0dqWVBFLTRwU2NfZllGTUN1eDFKVTlxX0dSSEI5NnlabWpocUpLY28tOTZoQ3hpcU5aT1RvV25qR2luVHdyZ2U4bE04c2QtV2tUQlNTUXhTdkducUZsdWJDMWc3eWhQY1p0WFZ5UjFoano3a3Q1V1l3aS1RMk5ERVhPV29vWF8zV0o3bS1SYU96dkJwVEtFa2dHTndnRmZ1a3JzZnFvaWE1ZHJEeC1LSjJpMG1na1NPS0pLRHB0MGZNUk45My1BMFp2T3dCdjA1eHJNQ0FDd0hnOExzVzRiNjVBLUhzT2hLejRubm82NnlNWkdoSTlFQ3p2UFhXMTZVd0V5XzdGSWprRUVEMFZNbEFCS1NsdDFNa3VYNEpOMlV4WG85ZjU2QjE?oc=5",
       "title": "سعر الذهب اليوم في مصر يعود للانخفاض منتصف تعاملات الأحد - Masrawy",
       "date": "Sun, 06 Dec 2026 11:17:00 GMT"
+    },
+    {
+      "category": "البورصة",
+      "source": "Google News – البورصة المصرية",
+      "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPWFRaYUhJdzNWNmZJQ3V1NGxOSmEtekR0SllRcE5CZHc4ZFRiSnlkZnltek1VZ3ZHS0VYOXNHS3NGM1ljSGJTdEM2clFvSmlna0hLSGpocWR3TS1qcVcySjJkNnhHRkFaMmxhSTJaZEVUVWgxSkhLY2RmUnlmT3VpMXl5SFpCMEFqemFCZHlNTkVjc1hXVVgzbFFRZDJOdGZpZWx2QXdieDJHX2IySVRIRGpyOWlGLUxYTS01dUFFa211blpuX0FLSUlPdXJFTDVWVkN5ejBqNXA1SGhCSGRhWUczNG1oeFZfS1FpeGRvamg5d0xucW1Ca1A5ek5ENEcxOXhNcGl5RXZxLU9QOTAtZjdSamlKVzNoLVdBYXBVVjVwZk1LQzRkMzhJcWpSTzF2dnJmbWpvSzdMeDJVbmRYZExTcGFPVm4zQkR6dHYyWGhQd1dNRW9UclJ0MjVROXhwZ2oxbUljU1Z0c1V0d3dXZWRfMkoybXBJMGtsUkxOVmNrRmM0bXRHRnVOZ3lVczBYaWRMTzJzbHNKQ1dLb21OTmMtbU9jQ0dWcS1hY1hOUWdtVzNjeDZNeUVMS2cwd1BzOVlrU3JYSi1GTGQtTjhCTmN3ZHo?oc=5",
+      "title": "مباشر | البورصة تعلن نهاية حق وموعد توزيع كوبون العربية للأسمنت - Mubasher",
+      "date": "Sun, 06 Dec 2026 11:03:07 GMT"
     },
     {
       "category": "مصر",
@@ -339,11 +374,11 @@
       "date": "Sun, 06 Dec 2026 09:37:43 GMT"
     },
     {
-      "category": "مصر",
-      "source": "Google News – مصر",
-      "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxOa3lrUzNGdTFvWWljaXpDa0dNNDV3dklkYUstekJzeHdmSU9nVm8yRTFpR1BwRWpmRW1HU3ZEU1BLTUhaY1NIYnI1TXRXRDV6dUxYcGpodFFGMnlZMkN3bVdqNVlqR3laV19FTlZDZ0ZmemRWN2gyX0lIS1pldzA5SVp3NDBmNXpHVm9nbEJuY29HNjZMZUUtX0RWWmo3czNyMEp3cm55RzZSV1FoTUZtSnRramc1YnpsemowWUhfX2E3WkRsVEoyemJQUGdrbzZWTWRrR2FsaFFjb2pidUhnMkJ0VTh4RjRITlRaamY2aU5uX0JnM1o4N090SXIycndlemZtYVpQSGszYnd0U3RqdFltTkxNcWpTam5Gc0hXRExndm9JNExUYTc1WF9oRDRVQkZ6MnMzeGU0SDN0YkowNmliM1hvSzhPRUg4Y0hvQ1NKdDZJU3JFX0dKRjNEMF9EZEVhSGwtLUJocFo1SFFodWlGWGlpN3VER1dtX2ZNeTlOTy1vUUpwajBvREc0RUtjRUhDc0VpZmFoU2xTbkdxZFR5UWtGQ3VoTkYzeC1lZGd3cGNGOWdqSE1Tb0dtRENFalVFODVCbEFCa0FJUEpmRk5KMTdIVjJtTzl3MUxsc1JVcnpkMXVHMm1hSWFPUUVYMU90WWE4akNLenlPVjB5NzFYTDVCb19kbG4zUmlJaGpnYjVtVmc?oc=5",
-      "title": "مصر لتخفيف أعباء ديونها عبر خطط للمبادلة - الشرق الأوسط",
-      "date": "Sun, 06 Dec 2026 09:21:30 GMT"
+      "category": "البورصة",
+      "source": "Google News – البورصة المصرية",
+      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPWEF5eHFiTzBDa21xUkVMSm9UMFBFWF8yODZjWkszVDJRcFR2M21zZEtmeEZDdnBXbE5QdEN1LWh1cFlOVG5zeldqZUstTWxoaWVNQ2MyNzhnenlQZzhIQ3cwWDdrX2VZRm1NcTZIRFpJTVBBOUtjTkdPZ1k4NVpXYW16UW1DME1hUjJzQkhKR3o3NVljSlUwV1hCWk5YdXpPdmNhMl9wZ3JZX1RDaTdYdE5MakZNbHZabzZvdEltT2JtMl9HZnBaOGNjeVcxcWVVMHhuU2M3Vk54RUZDek1TdE1jOHZydlZvZFlFbUl4RjhSdzdabUVmYWlWZ0Ixclh5SEs2VHVhVGxKZHBsYUpZQ2dUVWZucE02R1VHUlNiTU5qbVVKSzZNQzFQbmpNVVlmTWFIZ0t6TEtIaVpxRGFmRnhLT01TZDdfQ0ZWUlRLR2FrY3Z5eUpaQ3JHQ2hEbWl3UTFxblpmRUpFUkpEM2hoN2xQdWtNNU0?oc=5",
+      "title": "تراجع مؤشرات البورصة اليوم بضغوط مبيعات المتعاملين المصريين والعرب - بوابة أخبار اليوم الإلكترونية",
+      "date": "Sun, 06 Dec 2026 09:20:07 GMT"
     },
     {
       "category": "البورصة",
@@ -388,11 +423,25 @@
       "date": "Sun, 06 Dec 2026 08:39:18 GMT"
     },
     {
+      "category": "البورصة",
+      "source": "Google News – البورصة المصرية",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxONTFmSGZTb0RzWHFSSERqRXBxTjBlOWY3OUR6OW50ZmRWVXZlSWZJTlhNaVNEWkV3azIxMW1oYmRBV2lPOWdqVTFidWx4NS1OQmQ3ZE1adXJfbkJVOGQ4bGFRQUZRdVpjQm5OVXF6RTUwekJTZkYzd2hHN0l4TG51UlpFbVRzaElUQUowN3FHazZVZEtMc25WQ1lrMWhNSGxCWlJKaEtVdmN4TFp3aXRfRXRfRXN6N0JOdEZkN0pVeGpHdUwwbkk2TGh3NUlfMmZtRjlYc091VmZtbC1VOTFDRk11VDZpRlBsTkg1RXVoc2dma09TM19KbXhVYlNrVXBDeE01NVpYczNMLVNZQXVwN1ozX2JTWWZVNzZPcWZlTjJaSGhWSWM2MmdjUUQ2S2ZNRXREVExHX1FDempKTGdJYjByRzU?oc=5",
+      "title": "الفيدرالي الأمريكي يقترب من احتمالية رفع الفائدة.. ماذا يعني ذلك للبورصة المصرية والجنيه؟ - waya.media",
+      "date": "Sun, 06 Dec 2026 08:28:33 GMT"
+    },
+    {
       "category": "النمسا",
       "source": "ORF Wien",
       "url": "https://wien.orf.at/stories/3382584/",
       "title": "66-Jährige bei Wohnungsbrand schwer verletzt",
       "date": "Sun, 06 Dec 2026 07:59:07 +0000"
+    },
+    {
+      "category": "البورصة",
+      "source": "Google News – البورصة المصرية",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOM0I3NG5uVGpyclE5QU51MWFlZXdwSHlBX3B4QTlQR3BUSGdxTzhSaE41N01WMEdXc1BsazdwQ1VTRm5xVXZIQWxUX0tmSklyazRVUXhJV3VOMTBHV1h4Q0VnbXgtSF9TUmFXMjNsOGFZVlRZNXRMVUZFRWNaU1NiX0VhVk9SMjZNcEhlX1FBaktkdUlyRS1uUTkxd043Qkp6RGdid3hSOGJvLVN5NC1lUVZZNVB0LUZtYzU4SHBZaHdTcTZRRm84ZjM0S2VOYWc4QUZGVGZDeU5wMlFqRkpSeFFuNUVYQlJmT29Dc2Fjcm5WYWxjZG1YWGZmd1p2SUwtTE9takd4UUxYNnM0ZTBhcXByMDNPaTZuUS1xczRNb29Wdw?oc=5",
+      "title": "126 عاما من التاريخ إلى البورصة.. مصر لتأمينات الحياة تفتح الباب أمام إدراج شركات القطاع وتنتقل إلى مرحلة جديدة من النمو والتوسع - جريدة المال",
+      "date": "Sun, 06 Dec 2026 07:53:15 GMT"
     },
     {
       "category": "البورصة",
