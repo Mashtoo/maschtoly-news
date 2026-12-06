@@ -1,0 +1,40 @@
+name: Verify DataCedar EGX
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/datacedar-check.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      DATACEDAR_API_KEY: ${{ secrets.DATACEDAR_API_KEY }}
+    steps:
+      - name: Verify authentication and actual EGX history
+        run: |
+          python3 - <<'PY'
+          import os,json,urllib.request,urllib.error,datetime
+          key=os.environ.get('DATACEDAR_API_KEY')
+          if not key: raise SystemExit('Missing DATACEDAR_API_KEY')
+          def get(path):
+              req=urllib.request.Request('https://api.datacedar.com/v3/'+path,headers={'X-API-Key':key,'Accept':'application/json'})
+              try:
+                  with urllib.request.urlopen(req,timeout=30) as r: return json.load(r)
+              except urllib.error.HTTPError as e:
+                  raise SystemExit('DataCedar HTTP '+str(e.code))
+          assets=get('exchanges/egx/symbols?limit=1000')
+          print('Registry rows:',len(assets.get('data',[])))
+          import time
+          time.sleep(2)
+          bars=get('stocks/egx%3ACOMI/bars?timeframe=1d&adjustment=raw&limit=2')
+          rows=bars.get('data',[])
+          print('COMI daily observations:',len(rows))
+          if not rows: raise SystemExit('No daily observations')
+          print('Latest daily observation UTC:',datetime.datetime.fromtimestamp(int(rows[0]['ts_ms'])/1000,datetime.timezone.utc).isoformat())
+          time.sleep(2)
+          minute=get('stocks/egx%3ACOMI/bars?timeframe=1m&limit=1')
+          rows=minute.get('data',[])
+          print('COMI minute observations:',len(rows))
+          if rows: print('Latest minute observation UTC:',datetime.datetime.fromtimestamp(int(rows[0]['ts_ms'])/1000,datetime.timezone.utc).isoformat())
+          PY
