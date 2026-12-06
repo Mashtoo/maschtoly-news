@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-06T14:17:14.649227+00:00",
-  "status": "تم جلب عناوين المصادر؛ الأسعار والتحليل الآلي غير متصلين.",
+  "updated": "2026-12-06T14:21:16.186956+00:00",
+  "status": "تم تحديث عناوين الأخبار وأسعار الصرف المرجعية؛ تغذية الأسهم غير متصلة.",
   "news": [
+    {
+      "category": "مصر",
+      "source": "Google News – مصر",
+      "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxNRFNuSVZGdlN3SEVSUl9vYXU5Y1pUV3FGSjhiR1c0enA5bWdLMzh0U0UxVnE0a3VOaTdsTzRnSWpMcUhoMS1mRldyWVVsQ1pEeGUtOWhYVmtKNG9RRlZJU19aSmtUWERteVA5UUhoYmhlWk1rVUNQZTJWaFpLN04yaTZNXzJ0cUVoWmNKRS1WRWxGU3dwdjhscEdrTDRSbHM3Qm16VEJCX01MemdELU0zMzFoVW54Z1l3djNVOUlkUXJCc1BfbkxXem1fQU94Vm1scG1RVUNQY0Z1TUxLWVRuXy1CUmkzM3pDTTAxenBGYU5FVDJYQU1oam9ZUWZhRHNJdE1hZzdkcW80QzFfd214R0ZtdmsxUmpuWGJWRjFmeDhXOFlHU0NrNy1KWnU4Z3VDQzZMRDc4SElROXFwNjNScktkYm5kQW9HZHkycTc5OU5TSWQ1SjNSQWtMMnZpMHprZjRLSTdkLTQ3N3I3VTBsTFAxalFycHpfVGM5dU14ck9OWlRYUGw2UENuejBjd01jTEFEeTBoM05ETU1ndWs0?oc=5",
+      "title": "ما المهارات التي تطلبها الشركات في مصر والمغرب1 - الشرق بلومبرغ",
+      "date": "Sun, 06 Dec 2026 14:18:38 GMT"
+    },
+    {
+      "category": "البورصة",
+      "source": "Google News – البورصة المصرية",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TOHFrckVQNDBFZDNFd0xha2JFWHM2YzB4ckFKQ1M3NG5sYU9GRUZiMFA2anp5WmptTTViekxUNWEyQy1mN19MMC1RZ2dTaFMwUy1uS1F3?oc=5",
+      "title": "تراجع جماعي لمؤشرات البورصة المصرية بختام جلسة الأحد - بوابة الأهرام",
+      "date": "Sun, 06 Dec 2026 14:18:00 GMT"
+    },
     {
       "category": "البورصة",
       "source": "Google News – البورصة المصرية",
@@ -36,6 +50,13 @@
       "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxQbzVBZlV3RWlxb3ItWng1V1BHMGZSMU5xNExwelJGb3NBME03bnNzY2hqTkFVZzZhSzRfbHpXUUp2dl9zdm9NSjV3UFJpRHlpZ3FPc2U3NGNPalJTUTd4VEpadGl6bW9MSTViajBZZHkxNVdpU1huSnREb3ZrRF9yNkFHd0QtV0xScGNxUUpxOElQcE1mZjNmWHZFVEtQQS1IUmFhT1RmZjBBRlVFaXE4RUZhN3JVQ3pmQkNoMjVhVUdSSlZyTEkyWlRud0JUcGFIRzZ5Slp0WmVxbWN4eEdHQURGN0NNX2JzTHBrUEFsQVB0Ry1iblpNY2ZyYWppdkVDTUhIZFN6WTBoUk9OOFE4YnQtbTRVcl9ZNVhfV3JZdUMyZ0ZnZVMtbUdDUGgxckFmRS13WVQ4eEIyUVBRazZBOGhtaU03QXhmcWhfdFUyUkdESVR1eDl0ODNOOGRJMzI1TGZCSmx6dVlweTM3XzdMYUUwcG1BX2tBb1VPLVNtdkJfWGVWR1J1ZThfOXZKS1pGbXdrNlgxQmJJaUhURTFCRGRNVVR4RnR6NGpOTVI2bGwwNV8wQWlQS3l2TTdWNTZJeXJIQXFmcmZGemFnckpEZFl3YzZOX1RoU25oQVk2d081d3lnWS0zSkU5T0VLSWRjVTV2UnVoekdUSV9KYTQ5QU1fZjVWSGc0ZEZvWVltRGN4X3c2QWZydFV5SFhtUUNKcXRSZ0xrUDhzZ3BOalRTNDJidTc3Tk9pQ3VzVm5NX1JhQ09seXVDVHVR?oc=5",
       "title": "ريبورتاج - حوادث الطرق في مصر..بين تشديد العقوبات ومسؤولية السائقين - مونت كارلو الدولية",
       "date": "Sun, 06 Dec 2026 13:55:29 GMT"
+    },
+    {
+      "category": "مصر",
+      "source": "Google News – مصر",
+      "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxPYk5PVUJOTHBZUzFSVWxUenp0OElobnhfdlhJQTB2THNBdmswYTJhSjZ3YjlHZG9JNVFHelRwcnpKb1I4cEh0WXpXS2FtT21IcU1HeHVUYnNtS2RLMFp0akZlZ1lIcmZaMVpFQkRkTDBkM2hTaWFFZnFBdVh4WUpqLVpLbkw0cEZ3MTlkUklEbklSVmR0TnFJMXQ3WVRuejdWdmdTZkJObWEzdEZzS1NLdUtOb1lfMkVwdE1lVDJfdU1VX0o1MHJSZ2ptWjlOOTVVUEd2RmV6T1ItQTREQnp4OHJ1VkQ0M2hsZ0sydlJPR0JVdGV2UTRjcnJsSVZhcXZtM3NtN200UWQwdkZjOGZVVGRVc1I2dEN1UUlySFkxVUs2TU52VXFvTVdZN3cybXNnbVpUU3FHLWhYT2k5TEd4d0FqeDBVQU1YcEEyQ3hiN0JIdnoyeEdkVnI0ZFZTSldCbE1GUkhqaU4wNWEyOVVXanUtQ2ZBZF9rUmRLNVpRcGpFSjl1VGt4MS04cllxd1JpLXJrdWoyWU1hNWUyZ2QwU1BCNWt5WUVoQ3dZdkNQVU1MRlV1NE9tWVZ6ZkFueldISHNYYlBLVXNDbnRIZndPSFdSUjVPZ0VxVm82a3JhVm1FRnJLVHZxQUgtb0J0TzBFN19Ca09YalFKNncxSG94WFpIREh1U2lJb3BwblNlN1lDVVQyenJvODZUdWZla250SEl1ckN5ZmEyWHBIcFJmWXZ3VkNRTkctMmRYd09n0gG4BEFVX3lxTFBMV2xiOGhfZmpKaWdFTW1UWVNteVVqMlBPeGxTN2FGMEdyczRVVHhWZHQxZ3VHb3BLN3VwMFl1YnhKUm9ENjVraEdLTURZM0VfR3AyQVhLTXEwV0dyeUtVdmlOVHhUbWFsRVViZlEtLV80MkNCQWZ4M3hVbjJXRkhZSmtFOGlKZWRpNFp3RkpVZ2ROWHJaYVA5b2xxVDdEdWFVcFhUNzNfQWRKR0FiRGViR0ZFSXhJdnZYcUQ1U0ZRTnZYMDNlUUJCRV82SkRORUthdlU5eThJcllfcDZ5X2V6Sl9jSFNrYkdHTGlqbjZuOFFMck04MFRETWt4TFlvOWVhSFZldGN4SS1zamVsQ0NkMXlQZFphLXB3X1ZGdlpMVkVQU3RiUFFUX081c3dEMFBYS1NZaEdOV3dtRG92UkhGdHRMNU1Hd3A3Z2lPT0lZWnJLNWVmX3d1NjRxajc4TERyeTJEUC1PdjFpNHkwMTN5MDhEeGNjOGJXRzl3Z0xWYzZvRjI3Y21IbkpMQ1ZXN3NMVGVGSXdvZFY2WmlDbXBqVWFicm5JdUlPTUVFWFQzUWhZQlBhMHBQYUJrTnJDZEt6elh6WFRPQW0wamFRR2ZlV3MwUkIza016eVpJQUJtMENuWnBjdF93YV9UVEVBVG54aWcxOXlqUlBRVThTZ3RrbGtRcVE2QnAxMWVIeDZPbGVIWlFFczRUME5qcVluYzBEb19LTDkxVmZfbkcxelFIREdxbFFUYTQ?oc=5",
+      "title": "بطريرك الأقباط الكاثوليك يشارك في صلوات وداع مستشار السفارة البابوية بمصر - اليوم السابع",
+      "date": "Sun, 06 Dec 2026 13:50:00 GMT"
     },
     {
       "category": "البورصة",
@@ -169,13 +190,6 @@
       "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNUGhxbDk0ak01OThXckwtTm1Bd1dIRWxVajF5VUJNR3pmbVhncTgzcWFQdnE4SFdISU1tRGZPeFl1ZDgyLUladjRNR3p4cUtoejlFRlNhcFZPVmhZNlBBVE1VVEdOZkYtQTJFblpoV1NiQmI4S2Nsd0JHMXoxbWNjekdCWVZqMG9FanlxYktwMDk4ZzI4WkxrZnl0YjdrLU5jUGZVbUtXY2dBQUQxemNKd08tVWFJbWJDVExuQ2FQclZpWGl5alVDR0NQSDBjSE5NWFF2Sm83dTBsbUZILW1fMkNuckphb2xZUVk5cUJBM3RCTHF6Y0RXelVqOVVTLWNZTlNjSDJRWXNwLVpwb1R4UXJfblVkRUxmYkpiRGVKdjNhY2NSdjNzMUMybm90U01DUDlGSDdqcUx4VHJIalVycFBubUF3WHpFcWUwcGZnQW9VSVY4VUJtSFRXVmZnN2x3NTQ4Sm96QkwtZFo5bEs4eUVyM0JsQQ?oc=5",
       "title": "تراجع جماعي بمؤشرات البورصة عند الإغلاق - الهيئة الوطنية للإعلام",
       "date": "Sun, 06 Dec 2026 12:50:00 GMT"
-    },
-    {
-      "category": "مصر",
-      "source": "Google News – مصر",
-      "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxOa3lrUzNGdTFvWWljaXpDa0dNNDV3dklkYUstekJzeHdmSU9nVm8yRTFpR1BwRWpmRW1HU3ZEU1BLTUhaY1NIYnI1TXRXRDV6dUxYcGpodFFGMnlZMkN3bVdqNVlqR3laV19FTlZDZ0ZmemRWN2gyX0lIS1pldzA5SVp3NDBmNXpHVm9nbEJuY29HNjZMZUUtX0RWWmo3czNyMEp3cm55RzZSV1FoTUZtSnRramc1YnpsemowWUhfX2E3WkRsVEoyemJQUGdrbzZWTWRrR2FsaFFjb2pidUhnMkJ0VTh4RjRITlRaamY2aU5uX0JnM1o4N090SXIycndlemZtYVpQSGszYnd0U3RqdFltTkxNcWpTam5Gc0hXRExndm9JNExUYTc1WF9oRDRVQkZ6MnMzeGU0SDN0YkowNmliM1hvSzhPRUg4Y0hvQ1NKdDZJU3JFX0dKRjNEMF9EZEVhSGwtLUJocFo1SFFodWlGWGlpN3VER1dtX2ZNeTlOTy1vUUpwajBvREc0RUtjRUhDc0VpZmFoU2xTbkdxZFR5UWtGQ3VoTkYzeC1lZGd3cGNGOWdqSE1Tb0dtRENFalVFODVCbEFCa0FJUEpmRk5KMTdIVjJtTzl3MUxsc1JVcnpkMXVHMm1hSWFPUUVYMU90WWE4akNLenlPVjB5NzFYTDVCb19kbG4zUmlJaGpnYjVtVmc?oc=5",
-      "title": "مصر لتخفيف أعباء ديونها عبر خطط للمبادلة - الشرق الأوسط",
-      "date": "Sun, 06 Dec 2026 12:49:28 GMT"
     },
     {
       "category": "مصر",
@@ -372,6 +386,13 @@
       "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxPTGVMdWZBZnZaNTdRTks3eU4xUG1QTVBJbTNsZ0tGcENvcmFiVkJVaHZkU1NEZjZoYkxBWm11eTZoM2NYcmd1QTgyU1BJQmNCa2J5Vl9tR1lHaHVEVk9BMDBxWFZvOVJwZm4zZzh0cXRERkdNS3NQVUM4MExRU1YzS3NjdVlCakg5c09na3J4SDhTQ0djMERqaERWQ0hjZlpST2hkUE1QR0NUcS1qNzZVWEM5d2g2a3NZMUk5cnBFRzhnb0Vxa1ZUYi1uZEUtMkpXbEdCQ294NDFLRG1hM1Yxc0toZndYQk0wd2FBNE9WcFZjOVV1X0pmWlpvQ2p4Nllna1NJMm5qLXZWZ3IyZWpCVF90aFV6RTJIUHhtUVBmZ2dXQUJ1cTRVcUlwRWM2OW9JTkhkM3RJTnFOdkFNUkdqZTVsaU9uSTdiazY4b01CWXFZZHJsem5nQWZsRERMdmFNQXFqODNDTVVkOFFscXYtX0VnQXg5M1MxZ29kSVB0eEU5QnJWcWZwbVJNemxmcExrLXc3WHdkbHBwQ2hhUk5wTjhoRmdRVWdOVi1pall6dHlNMlVGb0xXeDNQZG5tVzVzOW9QRF9UektEdVpPR3lkYWk3YkZwQQ?oc=5",
       "title": "تراجع مؤشرات البورصة المصرية مستهل التعاملات والثلاثيني ينخفض 0.25% - جريدة المال",
       "date": "Sun, 06 Dec 2026 09:37:43 GMT"
+    },
+    {
+      "category": "مصر",
+      "source": "Google News – مصر",
+      "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxOa3lrUzNGdTFvWWljaXpDa0dNNDV3dklkYUstekJzeHdmSU9nVm8yRTFpR1BwRWpmRW1HU3ZEU1BLTUhaY1NIYnI1TXRXRDV6dUxYcGpodFFGMnlZMkN3bVdqNVlqR3laV19FTlZDZ0ZmemRWN2gyX0lIS1pldzA5SVp3NDBmNXpHVm9nbEJuY29HNjZMZUUtX0RWWmo3czNyMEp3cm55RzZSV1FoTUZtSnRramc1YnpsemowWUhfX2E3WkRsVEoyemJQUGdrbzZWTWRrR2FsaFFjb2pidUhnMkJ0VTh4RjRITlRaamY2aU5uX0JnM1o4N090SXIycndlemZtYVpQSGszYnd0U3RqdFltTkxNcWpTam5Gc0hXRExndm9JNExUYTc1WF9oRDRVQkZ6MnMzeGU0SDN0YkowNmliM1hvSzhPRUg4Y0hvQ1NKdDZJU3JFX0dKRjNEMF9EZEVhSGwtLUJocFo1SFFodWlGWGlpN3VER1dtX2ZNeTlOTy1vUUpwajBvREc0RUtjRUhDc0VpZmFoU2xTbkdxZFR5UWtGQ3VoTkYzeC1lZGd3cGNGOWdqSE1Tb0dtRENFalVFODVCbEFCa0FJUEpmRk5KMTdIVjJtTzl3MUxsc1JVcnpkMXVHMm1hSWFPUUVYMU90WWE4akNLenlPVjB5NzFYTDVCb19kbG4zUmlJaGpnYjVtVmc?oc=5",
+      "title": "مصر لتخفيف أعباء ديونها عبر خطط للمبادلة - الشرق الأوسط",
+      "date": "Sun, 06 Dec 2026 09:21:30 GMT"
     },
     {
       "category": "البورصة",
@@ -600,5 +621,19 @@
   ],
   "stocks": [],
   "indices": [],
-  "reports": []
+  "reports": [],
+  "fx": [
+    {
+      "date": "2026-12-06",
+      "base": "EUR",
+      "quote": "EGP",
+      "rate": 58.362
+    },
+    {
+      "date": "2026-12-06",
+      "base": "USD",
+      "quote": "EGP",
+      "rate": 53.934
+    }
+  ]
 }
