@@ -2,10 +2,10 @@ name: Update news and deploy
 on:
   workflow_dispatch:
   schedule:
-    - cron: '7,37 * * * *'
+    - cron: '*/5 * * * *'
   push:
     branches: [main]
-    paths: ['index.html','update.py','datacedar_feed.py','.github/workflows/news.yml']
+    paths: ['index.html','update.py','.github/workflows/news.yml']
 permissions:
   contents: write
   pages: write
@@ -22,23 +22,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 update.py
-      - name: Collect and validate DataCedar market data
-        env:
-          DATACEDAR_API_KEY: ${{ secrets.DATACEDAR_API_KEY }}
-        run: |
-          if python3 datacedar_feed.py; then
-            python3 - <<'PY'
-          import json
-          from pathlib import Path
-          d=json.loads(Path('market-private.json').read_text())
-          print('Validated observations:',len(d['stocks']))
-          PY
-          else
-            echo '::warning::Market collection failed; news deployment continues.'
-          fi
-      - name: Remove non-public market snapshot before publishing
-        if: always()
-        run: rm -f market-private.json
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
