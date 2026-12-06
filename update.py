@@ -17,4 +17,14 @@ def key(n):
  try:return parsedate_to_datetime(n['date']).timestamp()
  except:return 0
 d['news']=sorted(old.values(),key=key,reverse=True)[:300];d['updated']=datetime.now(timezone.utc).isoformat();d['status']='مصادر تعذر جلبها: '+', '.join(errors) if errors else 'تم جلب عناوين المصادر؛ الأسعار والتحليل الآلي غير متصلين.'
+# Daily official-source FX reference rates, not live bank quotes.
+d.setdefault('fx',[])
+for base in ('EUR','USD'):
+ try:
+  req=urllib.request.Request('https://api.frankfurter.dev/v2/rate/'+base+'/EGP',headers={'User-Agent':'MaschtolyNews/1.0'})
+  rate=json.load(urllib.request.urlopen(req,timeout=15))
+  if not isinstance(rate.get('rate'),(int,float)): raise ValueError('Missing rate')
+  d['fx']=[x for x in d['fx'] if x['base']!=base]+[rate]
+ except Exception as e: errors.append('FX '+base+': '+str(e))
+d['status']='; '.join(errors) if errors else 'تم تحديث عناوين الأخبار وأسعار الصرف المرجعية؛ تغذية الأسهم غير متصلة.'
 p.write_text(json.dumps(d,ensure_ascii=False,indent=2))
