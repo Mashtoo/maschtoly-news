@@ -27,4 +27,23 @@ for base in ('EUR','USD'):
   d['fx']=[x for x in d['fx'] if x['base']!=base]+[rate]
  except Exception as e: errors.append('FX '+base+': '+str(e))
 d['status']='; '.join(errors) if errors else 'تم تحديث عناوين الأخبار وأسعار الصرف المرجعية؛ تغذية الأسهم غير متصلة.'
+# Categorize headline signals conservatively; not a prediction or full article analysis.
+positive=('زيادة الأرباح','ارتفاع الأرباح','عقد جديد','نمو الأرباح','ارتفاع صافي الربح')
+negative=('تراجع الأرباح','انخفاض الأرباح','ارتفاع الخسائر','وقف التداول','زيادة الخسائر')
+for n in d['news']:
+ if n['category']!='البورصة': continue
+ title=n['title']
+ pos=any(x in title for x in positive); neg=any(x in title for x in negative)
+ n['impact']='مختلط محتمل' if pos and neg else 'إيجابي محتمل' if pos else 'سلبي محتمل' if neg else 'غير محدد'
+ n['analysis']='تصنيف أولي آلي من العنوان فقط؛ يلزم قراءة الإفصاح وتحديد الشركة ومراجعة السعر والتوقعات. لا يمثل توصية أو تحليلاً مؤكداً.'
+# Archive dated snapshots of news, not fabricated closing reports.
+from zoneinfo import ZoneInfo
+now=datetime.now(ZoneInfo('Africa/Cairo'))
+if now.weekday() in (6,0,1,2,3) and 10<=now.hour<=16:
+ slot='متابعة صباحية' if now.hour<15 else 'متابعة مسائية'
+ key=now.date().isoformat()+' '+slot
+ reports=d.setdefault('reports',[])
+ if not any(x.get('key')==key for x in reports):
+  reports.insert(0,{'key':key,'title':key,'text':'ملخص عناوين أخبار السوق وقت الفحص؛ ليس تقرير أسعار أو إغلاق معتمداً.\n'+'\n'.join(n['title'] for n in d['news'] if n['category']=='البورصة')[:3500]})
+ d['reports']=reports[:90]
 p.write_text(json.dumps(d,ensure_ascii=False,indent=2))
