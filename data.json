@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T23:11:04.552382+00:00",
-  "status": "Google News – مصر; sczone.eg; almalnews.com; amwalalghad.com; elmogaz.com; egxbots.com; thndr.app",
+  "updated": "2026-12-18T02:19:01.855320+00:00",
+  "status": "Google News – مصر; Google News – البورصة المصرية; egx.com.eg; fra.gov.eg; cbe.org.eg; mcsd.com.eg; cabinet.gov.eg; presidency.eg; mof.gov.eg; gafi.gov.eg; mpbs.gov.eg; capmas.gov.eg; eta.gov.eg; petroleum.gov.eg; suezcanal.gov.eg; sczone.eg; tra.gov.eg; mubasher.info; almalnews.com; alborsaanews.com; arabfinance.com; hapijournal.com; amwalalghad.com; economyplusme.com; enterprise.news; dailynewsegypt.com; see.news; alamalmal.net; osoulmisrmagazine.com; febanks.com; banker.news; aleqaria.com.eg; egypt-business.com; businesstodayegypt.com; egypttoday.com; economymiddleeast.com; egyptianstreets.com; youm7.com; almasryalyoum.com; masrawy.com; gate.ahram.org.eg; shorouknews.com; akhbarelyom.com; elwatannews.com; cairo24.com; elbalad.news; dostor.org; vetogate.com; alwafd.news; elfagr.org; ahlmasrnews.com; gomhuriaonline.com; elaosboa.com; elmogaz.com; mena.org.eg; english.ahram.org.eg; egyptindependent.com; tahiamasr.com; asharqbusiness.com; cnbcarabia.com; alarabiya.net; zawya.com; argaam.com; reuters.com; bloomberg.com; ft.com; investing.com; tradingeconomics.com; aawsat.com; skynewsarabia.com; cnnbusinessarabic.com; aljazeera.net; thenationalnews.com; arabnews.com; imf.org; worldbank.org; fitchratings.com; moodys.com; spglobal.com; egx.news; egxhub.com; egxinv.com; borsabell.com; egxbots.com; marketmakerseg.com; investorsinegypt.com; egx.ae; oacapitalegx.com; borsabelarabi.com; namaa.tv; masaar24.com; honest-eg.com; thndr.app; therumble.app; efghermes.com; cicapital.com; beltone.com; hc-si.com; arqaamcapital.com; alphamena.net; mubashertrade.com; رصد مفتوح; رصد مفتوح; رصد مفتوح; رصد مفتوح; رصد مفتوح; رصد مفتوح; رصد مفتوح; رصد مفتوح; رصد مفتوح",
   "news": [
     {
       "category": "البورصة",
@@ -34951,16 +34951,16 @@
   ],
   "fx": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "base": "EUR",
       "quote": "EGP",
-      "rate": 58.002
+      "rate": 57.954
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "base": "USD",
       "quote": "EGP",
-      "rate": 54.184
+      "rate": 54.159
     }
   ],
   "sourceHealth": [
@@ -34981,73 +34981,73 @@
     },
     {
       "source": "Google News – البورصة المصرية",
-      "count": 50,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "egx.com.eg",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "fra.gov.eg",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "cbe.org.eg",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "mcsd.com.eg",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "cabinet.gov.eg",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "presidency.eg",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "mof.gov.eg",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "gafi.gov.eg",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "mpbs.gov.eg",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "capmas.gov.eg",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "eta.gov.eg",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "petroleum.gov.eg",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "suezcanal.gov.eg",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "sczone.eg",
@@ -35057,12 +35057,12 @@
     {
       "source": "tra.gov.eg",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "mubasher.info",
-      "count": 19,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "almalnews.com",
@@ -35071,18 +35071,18 @@
     },
     {
       "source": "alborsaanews.com",
-      "count": 25,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "arabfinance.com",
-      "count": 6,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "hapijournal.com",
-      "count": 50,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "amwalalghad.com",
@@ -35092,152 +35092,152 @@
     {
       "source": "economyplusme.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "enterprise.news",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "dailynewsegypt.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "see.news",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "alamalmal.net",
-      "count": 4,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "osoulmisrmagazine.com",
-      "count": 6,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "febanks.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "banker.news",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "aleqaria.com.eg",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "egypt-business.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "businesstodayegypt.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "egypttoday.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "economymiddleeast.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "egyptianstreets.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "youm7.com",
-      "count": 3,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "almasryalyoum.com",
-      "count": 2,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "masrawy.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "gate.ahram.org.eg",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "shorouknews.com",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "akhbarelyom.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "elwatannews.com",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "cairo24.com",
-      "count": 8,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "elbalad.news",
-      "count": 6,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "dostor.org",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "vetogate.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "alwafd.news",
-      "count": 29,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "elfagr.org",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "ahlmasrnews.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "gomhuriaonline.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "elaosboa.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "elmogaz.com",
@@ -35247,147 +35247,147 @@
     {
       "source": "mena.org.eg",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "english.ahram.org.eg",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "egyptindependent.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "tahiamasr.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "asharqbusiness.com",
-      "count": 7,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "cnbcarabia.com",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "alarabiya.net",
-      "count": 2,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "zawya.com",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "argaam.com",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "reuters.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "bloomberg.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "ft.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "investing.com",
-      "count": 50,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "tradingeconomics.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "aawsat.com",
-      "count": 4,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "skynewsarabia.com",
-      "count": 2,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "cnnbusinessarabic.com",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "aljazeera.net",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "thenationalnews.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "arabnews.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "imf.org",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "worldbank.org",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "fitchratings.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "moodys.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "spglobal.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "egx.news",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "egxhub.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "egxinv.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "borsabell.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "egxbots.com",
@@ -35397,42 +35397,42 @@
     {
       "source": "marketmakerseg.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "investorsinegypt.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "egx.ae",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "oacapitalegx.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "borsabelarabi.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "namaa.tv",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "masaar24.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "honest-eg.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "thndr.app",
@@ -35442,87 +35442,87 @@
     {
       "source": "therumble.app",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "efghermes.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "cicapital.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "beltone.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "hc-si.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "arqaamcapital.com",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "alphamena.net",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "mubashertrade.com",
       "count": 0,
-      "ok": true
-    },
-    {
-      "source": "رصد مفتوح",
-      "count": 50,
-      "ok": true
-    },
-    {
-      "source": "رصد مفتوح",
-      "count": 2,
-      "ok": true
-    },
-    {
-      "source": "رصد مفتوح",
-      "count": 50,
-      "ok": true
+      "ok": false
     },
     {
       "source": "رصد مفتوح",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "رصد مفتوح",
       "count": 0,
-      "ok": true
+      "ok": false
     },
     {
       "source": "رصد مفتوح",
-      "count": 50,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "رصد مفتوح",
-      "count": 50,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "رصد مفتوح",
-      "count": 6,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "source": "رصد مفتوح",
-      "count": 50,
-      "ok": true
+      "count": 0,
+      "ok": false
+    },
+    {
+      "source": "رصد مفتوح",
+      "count": 0,
+      "ok": false
+    },
+    {
+      "source": "رصد مفتوح",
+      "count": 0,
+      "ok": false
+    },
+    {
+      "source": "رصد مفتوح",
+      "count": 0,
+      "ok": false
     }
   ]
 }
