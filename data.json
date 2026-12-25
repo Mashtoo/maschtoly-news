@@ -1,7 +1,536 @@
 {
-  "updated": "2026-12-25T00:55:11.515935+00:00",
-  "status": "beltone.com",
+  "updated": "2026-12-25T07:17:24.342610+00:00",
+  "status": "تم تحديث رادار الأخبار.",
   "news": [
+    {
+      "category": "مصر",
+      "source": "اليوم السابع",
+      "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxOSVdnYzhiUDFjdWhTZGV0QUdnakFIN29TRGtCeUhzd0ZiVVR1REJfXzc1UjZ3MV9RYTdwX2RHMnZYcXRoc3otd3Q0QktfZzVWRGM0ZG1SS1Jsbzdxc3JMQzdsSHF0VlY1ZHpkSjlQeDBoS21YQmR6OTNuemVDaENPbktLQkszWDk4b01WUmJEa3pMdU10RzVVSHRIbkRsSXl2d3NpMjVHZkM4N2RjYlNNZGtaZjhRLXltWTdzcXk2YXMzTC1Ma25sRXIzeC1lbWVwdk83SUhCZENyTUJhU0VmdWNObVN0Tks3bjlvNklkZ0wza1NLTXVHXzF6VmtCWWRrejllX1lvdUpQa2hUSDdnelVUQVZtV3JNME1tT0x0Z3k4UTl3dUNJS19rR2lwVUgydVk1czVyWmFFV3Q2UlQ2ZnNiUlRzWUxjWWdYX0pzTXlGd09uQWdzaV9WX0FabF9WYTJNbGN6OHNuN1RGTGZwUDVobFlEV3p2cUxGRVVScXpad0FGcmlTczBwb0w5aENWVVBVQUQxTFFzTHVNeHhRSmhRbTQ1VWRZaUMyVEptamJ2SGQ4R0ZibzkycEYwZ2taMklnLTVUNk1Bamp6U08yWkpCcXoxVkU3bFJKRWdHb00yVU1Ra3dlUDc1bUxjTHdoZ2EyRtIB7wNBVV95cUxOU3NsdVVqTzItbGY1X0ctR0tkOW9iNml3NGcwMlBIMXBKN2EyWjZRcE1IbEhJdVlsSktPMHpRNjljOHE0TjRzc1dwSEYxbUlOR3FtdjRCbTVjaEtseTAzb2Jtc0tPbUZvQ3hQZ05CaFhCWHlpdmlOY3BoSm5LcVMtTFN1bzRiZkNLckU4REg3NDJwc2hKa1daMXpYTWNMNkFpYUtENDhsdVgwejhJWHA0SVFzR3J2R1d6TzJLQ1ZscG1KNVRzTnJvc2dMMElEWk0yYWNhaFEtbWRRZHhVdVVySkJNMGN5eG5mT3JNMy1mSHF4ZjQwUFZLMm56djRKVHluU1otMllrMGpQY0lNaVk2ckZ5VldWUU9TZVJmUnZrYUVrRXZyUU1WS09qbXd6Z3hPVmpDWDVMOFFLOWhUZ1RaUkRYRjFzdmNlSUIxWWNtLXAxSmZhSmlLeENVdF9ZdUZRWXpzMDcyblhybWstbVlzNW1DQ3JHUUg5OVhFbVNRelEtdzA3YWtkby1QOWMwNk1MZjRaNjB3OE4tZmpfbTMyLTZxVGkwWnY4ZE02SGpFcUxVbFpBU3hjNmo0ZUdnQVZSTm4zdkdvY1AtOVd0aEw1ZEN1N0ZVeXhqMVF1YTU3TElNUFk5djVvajVCMmRLYms?oc=5",
+      "title": "انطلاق معسكر منتخب مصر للشباب مواليد 2007 اليوم استعدادًا لأمم أفريقيا - اليوم السابع",
+      "date": "Fri, 25 Dec 2026 07:00:00 GMT",
+      "discovered": "2026-12-25T07:17:22.162434+00:00",
+      "excerpt": "انطلاق معسكر منتخب مصر للشباب مواليد 2007 اليوم استعدادًا لأمم أفريقيا    اليوم السابع",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "انطلاق معسكر منتخب مصر للشباب مواليد 2007 اليوم استعدادًا لأمم أفريقيا"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91UUNjSW04STFIeDR4MkdCTVNQSkozWUQ0Mlc1UmtJTUJoUWNwZmcxaDlrSUl5OVViR1AwdjlQWmtLaVF4ZFNUYUl1YURVaHd6d3QwQTJRb3FNUG9WMEsxaw?oc=5",
+      "title": "التكنولوجيا تتخلف 27 نقطة مئوية عن القطاعات الدفاعية بأوسع فجوة منذ 2001: هل انفجرت فقاعة الذكاء الاصطناعي؟ - Investing.com",
+      "date": "Fri, 25 Dec 2026 06:33:00 GMT",
+      "discovered": "2026-12-25T07:17:23.303102+00:00",
+      "excerpt": "التكنولوجيا تتخلف 27 نقطة مئوية عن القطاعات الدفاعية بأوسع فجوة منذ 2001: هل انفجرت فقاعة الذكاء الاصطناعي؟    Investing.com",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "التكنولوجيا تتخلف 27 نقطة مئوية عن القطاعات الدفاعية بأوسع فجوة منذ 2001: هل انفجرت فقاعة الذكاء الاصطناعي؟"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "مصر",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxON3hLY3libFdTOTdkUEVZanFzYVRGWXdIZGY1NnM1MDV6czM2ajhqYVNLc3Q2OEZ1bTBfYnhKVm1DclVJalN0S3J3dWxiY1dKdVdhdC1MNjMxblNLeWhqRU4zaEM0Zk95b3NTamxqNmpuRE43ZUk2WmFpbFFjVF9uSDRqOXFLME1yVmIwbnlDWE9zWFF0dm1RLXJMRjNDSV9IbmYzM1VFdGlCM1NwTUp6R2ItajB6eWh2b0xMeHlkM1RNUTJUclRPZTg1Mjh4ci1TcWVDbnhFLVhNVVNnM0pRVkhsRUs5ZzZjcFQ4M0E3ZnJpaFFaZHBxbW1idVUwYTRFb1JxSngwRmswTmhqUHZZTEdUYURBek1FR0FWRDJzRHR4dUVUNU04RERZQ0VWTUVSWWpfNFJNVXN0c2NGTFVvT2hQLTZXbGpSeTdVQmpUN2l1b1ZkMFBDYjJ1Mmk4eVo5dmdUNWtpb3FRa0RSWWN1STdGS0g0eU5qM1NwVnFVOEFsSE5veHJzNUl4Mjh5TU5HR3lEUzFRQ0tsdVlQZU5sRzY2UGFoRURoa1c5NUpWaDNNR0czbkd1QW9SY0JNal9DVDZfOUJ1V3BGYmpNYUJpRjh0SGJxN1huRWRFNlpOX2MzZ255cXZ5a2pkcWZYaF9HTnQ3OTd1dTh2R2xaWWdwVmJ4M3BtS25sUDVveEx4bzJmSXJGOW11NVM1bUhGWGx4eWNmN056a192S0pYcHh3dU1QaE5Wa0Fy?oc=5",
+      "title": "بطريرك الأقباط الكاثوليك بمصر: نصلي من أجل سلام عادل في شرقنا المتألم - Anadolu Ajansı",
+      "date": "Fri, 25 Dec 2026 06:10:57 GMT",
+      "discovered": "2026-12-25T07:17:22.162383+00:00",
+      "excerpt": "بطريرك الأقباط الكاثوليك بمصر: نصلي من أجل سلام عادل في شرقنا المتألم    Anadolu Ajansı",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "بطريرك الأقباط الكاثوليك بمصر: نصلي من أجل سلام عادل في شرقنا المتألم"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "مصر",
+      "source": "اليوم السابع",
+      "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxNUndBckJhNW0wVkhVUWlweHlmTWt3NHNNTHNPblNLOFhLQmY2RDM3T1Z6VVFpYkdieGVrUkk0UG1rVlVLTGV6eVFHVTdPbmxQYmJPSk9qS0l5cDVjRWxXLTduOUpJY2Q4Um5GdllPSmtkdUFPcGZOVWliMVFWTG84Vm50UG95eGRvYmVvNGJ5X1c2OUlOZFZFem80NUJYRGcyYWZUZmMyMFp4WmdTbExGdC1obXJYOERLZjdEa3luWFlnZEQ3QkxJX0p6czlVdTNaWmtlekxCVG1Nb3BNQlQ2MF9uZ1BGQ3lpNi1lNk9kREF6aUxNZUpIUExjbTJPaE1RbnNVSmMzUjByWlllQktWNUdSVWIyUUhPWk4wdTJOUVhfVDRaenVqNnpDYm1PODVGQksxUmtZXzg2cjI4c0RSUmNKOUZSenZfZWU4c3FudVRRUTVGRVNiZlZiRlZ3U3RVRGNHcTNXc0lfV01qZm41ajE4Q2hZbE5VaTdOOU0zT01Bc09GTlJCTlFacW0zOHlqRjFlRTBEUmVmN2xaUmRYRzN5S01TdndpRDRYYWln0gGoA0FVX3lxTE1faVM0b3hzX3ZHMGk5WTVCX2s1TFA3eWNSbnJSX096TUpiWGg0UXlmbndXSmdBUXF3V1hlZ0RIUVhUVE1nQXNiSjZhVmEwbm9LSW1WQldZRFFVUGRiMHIwZzJrbnhmUklmVk5QbHQxWnZIb1RzS0NDbHpkOG9Fa09SR2lhWUFkVmhYS3d5bklmSk1wbFBwZXJJRUhJaWhDNzFzR1dSMlpyemVyajZLQmVpWkE2eXhaaXVIdTk3R3lkTkRiZHJUUDJPSlJTV3g4UDduRW9LaDlNajhIbmxPc29Fbll2R0pYekV5YlNIazVXQWNyV01hS3hsNGcxbXNkY3FJWVl1MVZtbHNoWlhsc1FSTGJRdFkzeDlJNHJ6WnBHXzB1RUY3V1hCblN4alM5a05nWUl4cnJka0FaSVhlNmlXOTMxVGFxYzNYVnJFWURKaFRKLUY2c053WUoyOFJzelhDcTBxLTV3RkMySllyMXdCS0xGVFNFSzhFdVIyX2JObXEzeGpWN0g3TGZ3UGxGVTUzT1J6bXk1RU1tSE5nUDVMdTNiNWVINHI?oc=5",
+      "title": "لحظة بلحظة.. سعر الدولار مقابل الجنيه داخل بنوك مصر - اليوم السابع",
+      "date": "Fri, 25 Dec 2026 06:00:00 GMT",
+      "discovered": "2026-12-25T07:17:22.162412+00:00",
+      "excerpt": "لحظة بلحظة.. سعر الدولار مقابل الجنيه داخل بنوك مصر    اليوم السابع",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "لحظة بلحظة.. سعر الدولار مقابل الجنيه داخل بنوك مصر"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "المصري اليوم",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6R0NVX1ptcGNPaHUzZE04ZWdGQS02aDFCUWZlQ21TRXR5M2Q5YjRtbTE3SjFKelRHY01jdG5OVkRyWHZaU1hpam9SWTVHbko0c3dUZy1FZmFDT0p1ZjM0?oc=5",
+      "title": "اعتماد زيادة رأسمال «المتكاملة للأعمال الهندسية» - المصري اليوم",
+      "date": "Fri, 25 Dec 2026 05:55:00 GMT",
+      "discovered": "2026-12-25T07:17:22.119096+00:00",
+      "excerpt": "اعتماد زيادة رأسمال «المتكاملة للأعمال الهندسية»    المصري اليوم",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "اعتماد زيادة رأسمال «المتكاملة للأعمال الهندسية»"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "مصر",
+      "source": "المصري اليوم",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GLVd3N0RNX1J5MkhiSlR3NVBEcmphc3NCc3Rtd1NydUZoZ0hKNUJ0MUVub1RXb1ZJV0lJYWdKTVZadEx0dGRuTzlUQ3k0M1JHNW10aVhJblppUWg0ZEQw?oc=5",
+      "title": "السودان: نحتفظ بحق الرد على «مُسيرات إثيوبيا».. وخبراء: تحذيرات مصر ليست مواقف دبلوماسية عابرة - المصري اليوم",
+      "date": "Fri, 25 Dec 2026 05:53:00 GMT",
+      "discovered": "2026-12-25T07:17:22.162561+00:00",
+      "excerpt": "السودان: نحتفظ بحق الرد على «مُسيرات إثيوبيا».. وخبراء: تحذيرات مصر ليست مواقف دبلوماسية عابرة    المصري اليوم",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "السودان: نحتفظ بحق الرد على «مُسيرات إثيوبيا».. وخبراء: تحذيرات مصر ليست مواقف دبلوماسية عابرة"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "مصر",
+      "source": "سكاي نيوز عربية",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNdGcxVEY0bjVtbmUzNHV6ajBqQ0xFVWRXbE1VZ0MyT3ZDVnFoTnl0MlhYUkdTcXduRlNQeGV1YUhieHNGc0JiVXVKbjRheE11bEhlcF9JZmlnQlBZUzRoUGY2LWtkd3JoTExQal90Tk5LZFk0UzJSWGUzY2NUVHNWMmxkTnFFX3pKaUUzVUNYcEkxaVV4dlR5T19MNW9HQ0lOVkZSZ2NUckxFRkdfVDI4QjkxLWJ3QnNEeVZxMF9iN1VNSVhTM0V3NnE0UndaRjFpSHBLQWNtN2NiZUVuSmpNZEFSZ3F6bGU2MjFVcU9NeW1qUTczQVNJOEhHR0FySTNaUGJQS2hPM3dnZXE4bVRIdEFTVW9QNC1FcUdXLUtpcWlqeDk4a2lxd2l5eEZxWS1GV0YtbmlqNWNiVEVDZzc0bXpyWlhwNUdXQmZHQUpvbmxIbGJkZlh2d0RvVdIB4AJBVV95cUxQQURxV3cwdTRLcEdwOUZQQmhydzdCU2s5R0FkTHlOdm1NOHFOQjhtRGVveU1zTzhvUndGaElxZDY3NXVtV0R2WE51U0pMNWNIeDE4WWdWWVFfbWltaVhZQ1M0Z2U4bjVINFRQV0h6Sm0yUFZCVjlUNkRPbURINjBKRFk3dVJLQ0k2aTlaV043Q0RGUzVHcldJMmlTQlNZYzdjeXN3eWEySlZJa181UlRLa3RGN3czSHgyX3RwTnd0ZWFkQ3BhWDdSZDR5TGpXWGFtQkVrWWhzQzN5cGEtdDl1RzNma3lsdTZfNElnaHYzSE94NWdpYWlhbEw5NV92RFYyanE5bnVkYWYxOFdYQTBpUmlIYUhOQjhVZW5DZXpqb0JMbVdJN1l1d2JTOGFRZjdBMmszTk0wVG5hRzNkUmpKYjV3R0JwZkVTblJLZ0RDNDNrYXhZNGtnUWMxUk9WVWJW?oc=5",
+      "title": "مصر.. التنقيب عن الآثار في \"الصف\" ينتهي بمأساة - سكاي نيوز عربية",
+      "date": "Fri, 25 Dec 2026 05:47:10 GMT",
+      "discovered": "2026-12-25T07:17:22.162321+00:00",
+      "excerpt": "مصر.. التنقيب عن الآثار في \"الصف\" ينتهي بمأساة    سكاي نيوز عربية",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "مصر.. التنقيب عن الآثار في \"الصف\" ينتهي بمأساة"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "مصر",
+      "source": "بوابة الأهرام",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kSzMybjVCX21IMm56NVNoVGxTZGlza21obVpKSERNcGUzOF94SEJJUUk2N19lQmZDMHBxRXpCakdmR1lfNTRVbVVnM2dCS1pHSWUtNXV4RW03OERLaFY4?oc=5",
+      "title": "مصر تدين حادث التفجير فى دمشق - بوابة الأهرام",
+      "date": "Fri, 25 Dec 2026 05:43:05 GMT",
+      "discovered": "2026-12-25T07:17:22.162506+00:00",
+      "excerpt": "مصر تدين حادث التفجير فى دمشق    بوابة الأهرام",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "مصر تدين حادث التفجير فى دمشق"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "مصر",
+      "source": "الشرق",
+      "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNeE1LYmJXQzJjTlR1WmFhcFQ1MzI2enppWllYLV9uaTlRM3h3eW1OY3BPV2FtZnFwZUIzWnp2ZEJURkxBNmVMUXlXT2lHVjE3U2hmMEdsZzYyV0xQbzBFTy1XeWVQN1FmU195WXpvRkNTQWNwM0lEcEhCS3duMmw4dl9yb0JmOEZWS2xDZFJCQWx0eXFKSzRFZkY5Y3gtNVZLT0lUbFlkVnFUU0dqaldQSjRwSEZjei02ZWJNR1EwcUR6clYyRjNxbWg5U181VVlxdkV3X2p2S3hPSUVHQkFhRFF5cEUxdnhzT1FyQ3kyNXlkSndFaDUtNTk4UzFpSzlXSTI0VXhwU0lzSkhXMVotOGVwbE9rSEZZc2ZZUElYSmJkOVgzWWdocVk2MTViOEdrY0lUN0xIc2NhbHF4RTJuWU5VVUNwaGVDRFl4SV9pay11cWtrdXdSTTFYWUVDcUlmeU9ZZnBzdUJ3bkprUjBuYUl3MWFuR2FBMnZSdHkwaFNpaDZnT3dqNTB1UjNzVzJTYlFlVERVdF9EWlVWUVhjUW1tWGZwejdjYjYzOEJhekJPSlk?oc=5",
+      "title": "هذه مستهدفات مصر الاقتصادية حتى 2030 بعد انتهاء برنامج صندوق النقد الدولي - الشرق",
+      "date": "Fri, 25 Dec 2026 05:20:53 GMT",
+      "discovered": "2026-12-25T07:17:22.162294+00:00",
+      "excerpt": "هذه مستهدفات مصر الاقتصادية حتى 2030 بعد انتهاء برنامج صندوق النقد الدولي    الشرق",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "هذه مستهدفات مصر الاقتصادية حتى 2030 بعد انتهاء برنامج صندوق النقد الدولي"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "مصر",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxONU9uNVh2SzRGaTdPY05zRGtJb3pQWkFHcGJuR09QazlEeHVkblpKYUN4YXBGUjlod3FaV05hZ3RlUnZ6QlFEMnpNZUFISC1kazNUM0FpRVd5ME0zb0Z3MkVkRlN1dnRUWXNwaFc0Ym1PZ21hTXBhNHFsUVhzYU1uOS1uNWd1REFwMnZ2ZHFfQVRlcFhzbTdieHNaaVcyTlZvZFRGZnBfRGZEa19BSUxjWlZCVDVHMGMyVlIzZklpYmJxUVNCckhNSGxSZE96dC1uelVfUWZLMUNYRUlvbC01dDVFN3N3SF9Vdm5VRGIzd2dQRFdObzZQb2t4NjhPc2RoandFUkRNRXRQeGJ1VXV4TTFPR3hKdnNINlhnOWo4S1pNQVlZS2hWbnREMFlUdlA2MjFuY2w1UQ?oc=5",
+      "title": "إثيوبيا تطالب مصر بـ22.5 مليار دولار.. والقاهرة تسرّع إعداد فاتورة أضرار سد النهضة - الجزيرة نت",
+      "date": "Fri, 25 Dec 2026 05:07:07 GMT",
+      "discovered": "2026-12-25T07:17:22.162328+00:00",
+      "excerpt": "إثيوبيا تطالب مصر بـ22.5 مليار دولار.. والقاهرة تسرّع إعداد فاتورة أضرار سد النهضة    الجزيرة نت",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "إثيوبيا تطالب مصر بـ22.5 مليار دولار.. والقاهرة تسرّع إعداد فاتورة أضرار سد النهضة"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "مصر",
+      "source": "سكاي نيوز عربية",
+      "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxNZEw3cUs2Q3lETHNMenZUY1drZ29QVC1LaWd1ekctamJDZElJcEdpMlZmb0l1UmthVWwxVjdYcnZNOGpjTnNyVkVFUU01Q0o3bGcwRi1qWEdWRS1id1VGbzBzNDZNUDNkOTFEblNFeHU4Q3VHRWtwSHdKTkpFYmR6VTZkSGpmdDJna2Y0V29kbVFTQWpEd0JiTG9ydWpYNGFJMzNFNkR5SG1KOUgxYkdvNEJvNjJibFNwd19icEhXOHRNUnJiS2twSGhFbjh6OVctQzRpT0pMN3pkMmJqU0xIZDF4Y0ktZVdKR3lHZW14bDdQZDM4YWpnbVlqUnlLazh6RmJFMkZzZVdwRlhnQVJqUVpBTF9iYmdmRjB2aEw3ZHg2eWZLX2xsMkhrU09namh1SjBQYl85RW1EeWJJQ3ZPeFpDNDMzTHJpb0tHclZvb04yb29rNWNFcWI2UmJCT2IyWl8zbng4U2dKUVpHbk1JVWc2TzV1OFUzUXdpb3k5VVZuX0dtWUZ2YnRENG1NQVNSNWhpYzBNVGRIWTlUaGs2MNIBpgNBVV95cUxOc1FYS0xndFJRbmg5Z0NfbzVUQW1ZWWVUSVpxYjVMUzNJYmphVm0wODNCRDl0c25tbHh1TnVoRlZQNDdCYzYwREtJa2c2QlBLajBTa1BMYVVFMGdwNVlISG9ya3gzWVVoblJVdHF6X3BYajFicnEyRHozTm1kUWhDN3pUWnlkZzlwZGJrTnZZd3Q3Uk04R2tyeUNwbWtsUVptNDMxRy1rNmFSWTJRMm1UMTdRbEhwcUd5YzZ2Nm9OR1NTWXRCak1iWC1FRURycERXZWhqTjJna0J5ZUZNSm50OTljSWpvS3dnLVRyaVJ1SERaS1NTR3AtMVNua1c4TXdpTElVSGFPV3daQTMzVV9BOXpwUDRJdWg3OGNKZURjT19taE5qamZ3eWltNlA1bkptem45VjFVc2ZwMXB5VkgtSldLS09GeTh0TXhxNnhlZXJvcElxN2dGZkJnamdBRm5oVG9NMlJScVVZMHNFTU9lRnlKa1ZEbHUxcnQ3ckJBSjJrYlAxbHo0Z2hfal9LMVBpLWpPZEpCOHV3aW9JbEcyRnFWdlpJdw?oc=5",
+      "title": "نيتسانا.. دمج السكن بالتجنيد يثير مخاوف على حدود مصر - سكاي نيوز عربية",
+      "date": "Fri, 25 Dec 2026 05:06:51 GMT",
+      "discovered": "2026-12-25T07:17:22.162403+00:00",
+      "excerpt": "نيتسانا.. دمج السكن بالتجنيد يثير مخاوف على حدود مصر    سكاي نيوز عربية",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "نيتسانا.. دمج السكن بالتجنيد يثير مخاوف على حدود مصر"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "النمسا",
+      "source": "ORF Wien",
+      "url": "https://wien.orf.at/stories/3385010/",
+      "title": "Rund eine Million Euro aus Wien für Ukraine",
+      "date": "Fri, 25 Dec 2026 05:01:00 +0000",
+      "discovered": "2026-12-25T07:17:22.446778+00:00",
+      "excerpt": "Mehr als eine Million Euro haben die Wienerinnen und Wiener heuer bereits für die Ukraine-Hilfe von „Nachbar in Not“ gespendet.  Zum fünften Weihnachten in Folge herrscht Krieg. Russische Angriffe auf die Energieversorgung führen vielerorts zu tagelangen Ausfällen von Strom, Heizung und Wasser.",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "Rund eine Million Euro aus Wien für Ukraine"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMimgVBVV95cUxOWmlma3UxRlpORmE0d1BEZDk5VmFjTzlDY1B1cnczTWp2N0Nwclk2dHRkalJmeUN1TFZacHJQSEM1bVRVMlZwbHFhSmFxSm9ETDhvVEhCWm95amgxT0dRYVkxWVF3VHRUQjlBTG91eS1lbUNXRDZnOGhvNkRhOEVKdURmQVRNQnhnMUswdnhjTmpQcS1UckJJa1p5eUZ2UGF4X21HSFZjcHpWbGtsUHlWVGctWTdDUW91dWFtSjNuSjAxdjdFVi0tQ25OdWdLWUdNelJjcHEyY0dvQWl1NjE0M2VjMk5mQllrQm9fVzZXdHZPNkNlbFRIS0NRTDdMbEUwSWF3QjNiRFhzQ2twYl9mT3YxMTZoSndDNGtkWHZZYnVrOHozN1F1Z2ZZek9SQXI5VEQyWDVPSkU0LUhkOWtIUHpLc1o3bUZaQjNXRVMya2ZXdExQNFZwaUIyZzVLenYyZDgxOV93N1Vqdl9zS2EwWUZXbGJhR1RYRW03eTZHajN0ak95SlVvRjc0QU5laWxLQXhFNDVSMTJRSkVWUGlYOFdyOVdzTE1sZUs4ekRpVlM4MGtDTVVja3hpRU5yQ0Y5dXQwcTBuVTBBU0FqYkRIUk9vbWpKRGFiMDJHUThoM2Z0ajY4VXRoQk1NVUQzLW1PSkF3R2RiSXU2dUxvMXlhbTNaQ3hMZUtWT3g1RGtSN2NzRWd6RWMzbFcxNVZmNVZkdHZnWTg4UTI3a1dMaWlXZU9ZcnhFcVdvajFXdEVyT2VDSVlDODBrSFlZVlBXMVY3SXpjQ0FidzB0VU85QlduMy1DQzh5X21yOGgyUjByaDk0cnZVdzRPWXg5X3pudnlENEZzWjN4cmZsMkVFSVMwRVFlZzdxRF90c1E?oc=5",
+      "title": "إثيوبيا تطالب الدعم السريع بالابتعاد عن حدودها.. وآبي أحمد: حرب السودان ضد مصلحتنا الوطنية\nالبيان الإثيوبي ده بيجمع تعهد أمني ورسالة سياسية في نفس الوقت، فكمل الكابشن للآخر واحفظه وشاركنا رأيك، ولو عندك سؤال سيبه في التعليقات وهنرد عليه، وتابع صفحة البورصة المصرية عشان توصلك تطورات الملف أول بأول.\n\nأعلن رئيس الوزراء الإثيوبي آبي أحمد، في بيان الخميس 24 ديسمبر 2026 بشأن موقف بلاده من حرب السودان، أن عناصر قوات الدعم السريع على طول الحدود الإثيوبية السودانية أُبلغت بضرورة الابتعاد عن الحدود الإثيوبية، مؤكدًا أنه لن تُشن أي هجمات ضد السودان انطلاقًا من الأراضي الإثيوبية.\n\nوجدد البيان التزام أديس أبابا بالحياد، ودعمها السلام والاستقرار في السودان وصون سيادته ووحدته وسلامة أراضيه، مع احترام حق شعبه في تقرير مستقبله السياسي بإرادته الحرة، وأن الحلول المستدامة لا تُفرض من الخارج.\n\nوقال آبي أحمد إن استمرار الحرب وإطالة أمدها يتعارضان مع المصالح الوطنية لإثيوبيا، وإن مصلحة بلاده في سودان آمن ومستقر ومزدهر، لأن تداعيات الحرب الإنسانية والأمنية والاقتصادية لا تخدم السودان ولا إثيوبيا ولا المنطقة. - Facebook",
+      "date": "Fri, 25 Dec 2026 04:48:55 GMT",
+      "discovered": "2026-12-25T07:17:24.337423+00:00",
+      "excerpt": "إثيوبيا تطالب الدعم السريع بالابتعاد عن حدودها.. وآبي أحمد: حرب السودان ضد مصلحتنا الوطنية\nالبيان الإثيوبي ده بيجمع تعهد أمني ورسالة سياسية في نفس الوقت، فكمل الكابشن للآخر واحفظه وشاركنا رأيك، ولو عندك سؤال سيبه في التعليقات وهنرد عليه، وتابع صفحة البورصة المصرية عشان توصلك تطورات الملف أول بأول.\n\nأعلن رئيس الوزراء الإثيوبي آبي أحمد، في بيان الخميس 24 ديسمبر 2026 بشأن موقف بلاده من حرب السودان، أن عناصر قوات الدعم السريع على طول الحدود الإثيوبية السودانية أُبلغت بضرورة الابتعاد عن الحدود الإثيوبية، مؤكدًا أنه لن تُشن أي هجمات ضد السودان انطلاقًا من الأراضي الإثيوبية.\n\nوجدد البيان التزام أديس أبابا بالحياد، ودعمها السلام والاستقرار في السودان وصون سيادته ووحدته وسلامة أراضيه، مع احترام حق شعبه في تقرير مستقبله السياسي بإرادته الحرة، وأن الحلول المستدامة لا تُفرض من الخارج.\n\nوقال آبي أحمد إن استمرار الحرب وإطالة أمدها يتعارضان مع المصالح الوطنية لإثيوبيا، وإن مصلحة بلاده في سودان آمن ومستقر ومزدهر، لأن تداعيات الحرب الإنسانية والأمنية والاقتصادية لا تخدم السودان ولا إثيوبيا ولا المنطقة.    Facebook",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "إثيوبيا تطالب الدعم السريع بالابتعاد عن حدودها.. وآبي أحمد: حرب السودان ضد مصلحتنا الوطنية\nالبيان الإثيوبي ده بيجمع تعهد أمني ورسالة سياسية في نفس الوقت، فكمل الكابشن للآخر واحفظه وشاركنا رأيك، ولو عندك سؤال سيبه في التعليقات وهنرد عليه، وتابع صفحة البورصة المصرية عشان توصلك تطورات الملف أول بأول.\n\nأعلن رئيس الوزراء الإثيوبي آبي أحمد، في بيان الخميس 24 ديسمبر 2026 بشأن موقف بلاده من حرب السودان، أن عناصر قوات الدعم السريع على طول الحدود الإثيوبية السودانية أُبلغت بضرورة الابتعاد عن الحدود الإثيوبية، مؤكدًا أنه لن تُشن أي هجمات ضد السودان انطلاقًا من الأراضي الإثيوبية.\n\nوجدد البيان التزام أديس أبابا بالحياد، ودعمها السلام والاستقرار في السودان وصون سيادته ووحدته وسلامة أراضيه، مع احترام حق شعبه في تقرير مستقبله السياسي بإرادته الحرة، وأن الحلول المستدامة لا تُفرض من الخارج.\n\nوقال آبي أحمد إن استمرار الحرب وإطالة أمدها يتعارضان مع المصالح الوطنية لإثيوبيا، وإن مصلحة بلاده في سودان آمن ومستقر ومزدهر، لأن تداعيات الحرب الإنسانية والأمنية والاقتصادية لا تخدم السودان ولا إثيوبيا ولا المنطقة."
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOcGRpQlRreVEtQlpCSndrOUxDbG9aS0VURnFzaFB5TDRrZ2E5YThuZ0RWN09OWEpoWFMtcGQ0cEszZFhXNjdGVjljX1Q3Q01tSl84dFg1Uk5mazRfbWdDcDdjVllrZ0hZVXJuSlBFbFZlVjNBS0NQbzJuWUt0YjJ0d1g4N2YzUkkxUjYyUG1KOG1xM1BBdkJBak1xZzhEVU1meml1UDFIVnd6SGFOTDIyRGZueEN5UF9xbS1mNEVmczVxRE1tWnhiNUNjYWpLMEl2cl9oZllIdnM0Vjc3b24walFrWmtFeUdrTGdzQnBRV3NiTVhDWWJvVkxhcWtVRk0wNUJMUDJYc1VqaGdVQmQ4TGI1SEdwT1J4OURjSnJ4VDUxZHdNdXpteWJYb2FXSXpEMWRJLUp4ZGszdW9qd1JMZGFfalpWNmFJLWRwVHZKZzlMdk5lM2xPajJFdHA5aDFuYnlFZWp6djJYR29kWUVDY3pneDBpMWphNFpUOTQtdWR4ZGktT0liLTh0bDlZVjZ3MjR6XzUwTkxhOGp4S1lXcXc5RkllNjFmSVRGMWlYQU9hNHUza3UyOHlEOFdVdFR0T0RSU0pVa1drRTl3S2dGZTdHdjNIczN2SHhiVW5Qdw?oc=5",
+      "title": "إدراج وتداول صكوك وسندات بنكي دخان والأهلي خلال يناير https://buff.ly/dd4L2rX - Facebook",
+      "date": "Fri, 25 Dec 2026 04:45:01 GMT",
+      "discovered": "2026-12-25T07:17:24.337477+00:00",
+      "excerpt": "إدراج وتداول صكوك وسندات بنكي دخان والأهلي خلال يناير https://buff.ly/dd4L2rX    Facebook",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "إدراج وتداول صكوك وسندات بنكي دخان والأهلي خلال يناير https://buff.ly/dd4L2rX"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "جريدة المال",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNC02NTVZZHBwX2pUR3djUFlqdkdMdDcycWJnMHdSNHJ0XzYzUmxhZmNUWDhkbHVRSEtHSUJZUWFESy0zUzUyUGlFcm9QSVFDaUVoV0YzSDNydTR4SS1sNjluN0QtZElLSVBFdVpIbVlTNm1zVkZ6VjJ6Tm5vTHRmTjBnSUNiOG4zbjJLaXhOSnN1V0lSWDkzVm9PUmtIelF4Q0hUSlVBbkRCOGE2V0JlVjMyVHN3M09lak9lOHFLdVRla053QWpZdDE2RDJ1VGdWMjhLWnNaYUpnelRQZDNQOUNLZjlMcHYzcHJYdUNXekhQcEtnZDRTS0JrcUt3ZEZHcnc?oc=5",
+      "title": "بقيمة 24.9 مليون جنيه.. نهر الخير تتعاقد مع مديرية الشؤون الصحية بالقاهرة لمدة عام - جريدة المال",
+      "date": "Fri, 25 Dec 2026 04:22:43 GMT",
+      "discovered": "2026-12-25T07:17:22.119255+00:00",
+      "excerpt": "بقيمة 24.9 مليون جنيه.. نهر الخير تتعاقد مع مديرية الشؤون الصحية بالقاهرة لمدة عام    جريدة المال",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "بقيمة 24.9 مليون جنيه.. نهر الخير تتعاقد مع مديرية الشؤون الصحية بالقاهرة لمدة عام"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "مصر",
+      "source": "إرم بزنس",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50enJySURQbllvcWtmaVZNRWJmNHczV0xBNGliVjB0VEE0T0doQ21PdEdrMkJzVTgyLWd4dFV0czRhWkZsc3VwRkJ1dFY2OGpvdHBCLVY2WU9BRWtfdEcyZDVnTFAtdw?oc=5",
+      "title": "وزير التخطيط لـ«إرم بزنس»: مصر تستهدف 3 ملايين فرصة عمل - إرم بزنس",
+      "date": "Fri, 25 Dec 2026 04:17:46 GMT",
+      "discovered": "2026-12-25T07:17:22.162565+00:00",
+      "excerpt": "وزير التخطيط لـ«إرم بزنس»: مصر تستهدف 3 ملايين فرصة عمل    إرم بزنس",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "وزير التخطيط لـ«إرم بزنس»: مصر تستهدف 3 ملايين فرصة عمل"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "الشرق بلومبرغ",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeHJQWHhaTlhodENTOE1sb0tuZlRNc1Q5U20zcmlaSHpodFBKRE0zVE8xaUItYnRkbjd1VTdpbVFJM3BBSGVuLW5PaTI3TEFJaEtjTGxLMkQzcVFfNElwR25LYkZUQmxaMzJxdnY1UV9UUEVHTkhvWTVHdHFzWTJMNTRKVTlCeUhPUUE?oc=5",
+      "title": "معلومات وتحديثات برقان كابيتال للاستثمار - الشرق بلومبرغ",
+      "date": "Fri, 25 Dec 2026 04:12:58 GMT",
+      "discovered": "2026-12-25T07:17:23.115556+00:00",
+      "excerpt": "معلومات وتحديثات برقان كابيتال للاستثمار    الشرق بلومبرغ",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "معلومات وتحديثات برقان كابيتال للاستثمار",
+        "موضوع الخبر: عقود واستثمارات"
+      ],
+      "analysis": "قد يتأثر نمو الإيرادات أو الإنفاق الاستثماري؛ القيمة والتوقيت حاسمان.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "مصر",
+      "source": "عكاظ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vUjFsSkpBdUhzM1htc1doQVFJdkVlc3JoZ1JjWDdKdi1iQlhZQm1STm9DUWxZZVRhLS1IdUJwTExwNGtSWW1tRlA5NDZiX1RlZERTONIBVEFVX3lxTFBoenZmNlFYTXMyM3V6NThJNlZKMG1WNTZ1ODk3aC11VDRvSWpZa0hEQ01nRWxuX20yelNlakZhQWNpWkxNVDdzN2FQZE8yTlNhWVNaaw?oc=5",
+      "title": "مصر: وفاة شخصين وإصابة 6 آخرين إثر انهيار مبنى في أسيوط - عكاظ",
+      "date": "Fri, 25 Dec 2026 04:08:00 GMT",
+      "discovered": "2026-12-25T07:17:22.162392+00:00",
+      "excerpt": "مصر: وفاة شخصين وإصابة 6 آخرين إثر انهيار مبنى في أسيوط    عكاظ",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "مصر: وفاة شخصين وإصابة 6 آخرين إثر انهيار مبنى في أسيوط"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "النمسا",
+      "source": "ORF Wien",
+      "url": "https://wien.orf.at/stories/3384306/",
+      "title": "Stefan Ruzowitzky wird 65 Jahre",
+      "date": "Fri, 25 Dec 2026 04:01:00 +0000",
+      "discovered": "2026-12-25T07:17:22.446792+00:00",
+      "excerpt": "Stefan Ruzowitzky feiert heute seinen 65. Geburtstag. Bekannt wurde der österreichische Filmemacher mit dem Bauerndrama „Die Siebtelbauern“. Für „Die Fälscher“ erhielt er 2008 den ersten Auslands-Oscar für Österreich.",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "Stefan Ruzowitzky wird 65 Jahre"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSLWd0ak1kcmoyRXFTQ2lodXRSUzFiVDE3WE5vVklEWDBxSnhOa3ZhX0htVWZfRm41UFU1bDlKWUpGSXVnVl85T3VjY2FNc2doMWFoYVln?oc=5",
+      "title": "2026 IMPACT LIST ft. Mounir Nakhla & Ahmed Mohsen - YouTube",
+      "date": "Fri, 25 Dec 2026 04:00:35 GMT",
+      "discovered": "2026-12-25T07:17:24.264232+00:00",
+      "excerpt": "2026 IMPACT LIST ft. Mounir Nakhla & Ahmed Mohsen    YouTube",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "2026 IMPACT LIST ft. Mounir Nakhla & Ahmed Mohsen"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQVi1Ha0daeXRkbGVMYVp6TW1RTC1fNFhncFNMWVZUaGhpSkMybHFkTTJGX21FX0w5UW5pSlg1MU5ZaGwtZnRGVU5wRU1GSmtQMzFUZDhB?oc=5",
+      "title": "2026 IMPACT LIST ft. Ahmad Hammouda - YouTube",
+      "date": "Fri, 25 Dec 2026 04:00:31 GMT",
+      "discovered": "2026-12-25T07:17:24.264239+00:00",
+      "excerpt": "2026 IMPACT LIST ft. Ahmad Hammouda    YouTube",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "2026 IMPACT LIST ft. Ahmad Hammouda"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "مصر",
+      "source": "اليوم السابع",
+      "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxPeXk4QlRjQkRsbGhudlliQW1RV0JlTW1ZczB3Vm9aZ3A2d2JQaEZEVG1DOWM5MzhHdlBvcW9IN3JfNldxZERvUzJqMElRYkRTcExDTjhUTUo3dzRIQUJkeGZrMHBlaE5pZS1RRV9pbEd4enJNVmg4M2FGVU53VTZpN2RYbnBvRlEtRGMybi1FY3hQRHVBLWJYa2J3WGNVdW4tZmtFalZYS0M1RjJic1otQ2ZiZmE1c2x4bmU3QWhFMUlxa1c0NGVHTmE2b0VLS3JBZWxINGFIWEtIbjNwWGl3aTI5OTE4dEl3dGtpWDdiWXRzUGpkcHNNLUI0cDhURjZmVjVpNWpWWjNZUGpRRzdJYXI1cDBESVJmbHpTRjZsT2dXLTlQZlNHX2lpSUtRbnVzVmR2ZlUyYmw5NkUycmNVMkhnUjBsbjVRdm94S1FXMHNxUUlHUkRaVlRkeDFzOWpiR3BfT0pFNHlZY0poMVFlWWhqQWFyZGVETFVMYkpHbzBpd1RhSzFnOG5BRURZMk9wdWx6YVRMQ0l4WkxEQlowR2EyNlN5N1JsM3NSS1pWeHFIVDdRQ1FUNUpVcjRVNmc2MnAyRGVGcDRKeEdaZk4yQ2NoR1NVMDF0LWFzeHpOZWkwZkxyU3NkNUhDNWtGaV9tbTBvbFExMzVKMHhSVWVObUY4dHRlc2VaeThiNjVuRXNkUWd0SThBUkZ0VU5qMHQteEk4SlV5MkNqQdIBpARBVV95cUxQX0VoR1hhZFhrUTF6UkpuRExGQ3lhWGgxenhmd2VXTFEyZjR3QTFDZU5mSnRnWlNwXzRHM2t5c0g5RjVlZV96T3pWZUc4TjcxUjl4RTh6elBtNHhfZDYtUlp1QThUNUV3b2loeG5jZjAxZkd4YXlPRHpNMFZ3SVlENTNTTmdhSjM4Tm80ODh6WXhuLUhvLWpBOU1yUGJiY3VHNFFwRkdkMUZ4U3AyOWF5R0ZxSWN0U2NWNW9YeGtZNkRqempFVk9uR2pvQWt2aWRfX1BxTGxLeGFQbG5uWHZ5S05OakUyVTVLdXM1Q1JvRkVQVmdkdmNxcWQtOGFIN3hOaHR1R3E3MlIxWndOSHRWVHZGLUVpTjh5VGlaaWNBMjlqdF9fTko2MWpUSDNrMGliLTA3LUlxcHMzVWpSUDFpak1YOVg3LWF1S2pKLTNUUVI1SzVoSXZESHVHdjhQbGloM1Vjd0VzMGVvX3JVRlJ5Tk9OdjZEUGg4OHdzemVFclFKcGszSUFsWTdKQVFwdmpCQWh6cDVkZzZUNkZnZjRMNkFaSWR4RmNHbV90UEJ4NVN4UnJsU0NoaFd5ZV9OX3ppRF8xSlBKbUpTTEhDbl9NcjMzekR0M0oyMFo5dnY5UkNpNE5CRTJWVzVkczRqSU1FcTNiZ1hJSkxfU3dQZHdDeENLX0ZWTmduZXo1QUtLbnMxRklxRjVzTlFiRDh5M0J6QTc3ag?oc=5",
+      "title": "صدامات قوية للأهلى والزمالك وبيراميدز.. مواعيد مباريات دور الـ16 بكأس مصر. - اليوم السابع",
+      "date": "Fri, 25 Dec 2026 04:00:00 GMT",
+      "discovered": "2026-12-25T07:17:22.162425+00:00",
+      "excerpt": "صدامات قوية للأهلى والزمالك وبيراميدز.. مواعيد مباريات دور الـ16 بكأس مصر.    اليوم السابع",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "صدامات قوية للأهلى والزمالك وبيراميدز.. مواعيد مباريات دور الـ16 بكأس مصر."
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "مصر",
+      "source": "اليوم السابع",
+      "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxPLWlkOXVFcjM5ajBmUC1XN21ieUlFUUFGbnRkTTJzRmNfdE8xdXFzdjNLMF9NVlRka21PLXc0dF9nNU8ya2JfcHM5OUFvZjVhaHdIUDhaTkIyV05TUndGOWNnWVB6Q05UWmxiVlA4U1RYSGJ6SWkzOWdSYmtSUjVkal9aWnZWajF5djdCOXljejJsckJDMXZlSUFwSmZkTmF0Mi1JajJUQ2pYdVZvZGdXZ1R0SzdmRjRlNUdHSzQ3bUFJLWhITW9qb0dOcDBwUm0tNGkwbFZ6Vk1pSFRqWjY4Tm1mWmdUS21xVXJsX0tpXy10bnRLVmVjZzRVV2w0eEtNZldGNjJIb1MxSXU5MkhjNFZLRG9QQ2d4MEtNei1OODNLVlZyXzNTYzBpTG15eHNmRjc0bGlWb0YwZ3ROS1lRR0txYWpoalk4OG1MSmkwQTFXUVBmSXRhbC1sMllMcTlKZ1FHNlZOdlRrUUVxcGYzZHNTS0NmMXFUN29YMHJUeGNkQVI0dl9BdGhCUUhINGZ1UWRkLTdYWlpra2U1OGk3ME96QVhsT3YxRWV1V0ZrNEpYNF82NzRHUTd2V3FMOHBWbWJhMFIyU05ycEF4SnVtN2hYdHRUcnFOT3Btd1lWN3ZucGJUTURVLS1B0gHkA0FVX3lxTFBxeHRyN1JVOTZXUjI2RHFRYWloOHF2MDdHcEN3N3BVR3ZxQ2tBcjdUWGdseEYxY2ViNjduQjB1REhDeFNYQy1LaDRmRjY4eVl4QU5UNlN0YXpKQzhhVGtSS3lsdUxpTEZtUmRUSmI2aHBDU0JXQ3NvNWJQbm81azlBdEI1NkNQRXdMTHFnRV9UTkkyaEkxY0s5UVpMT3NfUF9qLV8yV1M5QmJUcXZDZW5KLVFkMTRWTEI5bDF4RjlSSDVoZmtpbWprckR0bEhvTFVvV2dWSUFUV3lybFpLcFNEWDZxUmM0VnVIeFFmZmQ5b0Nsa1JOSjdyVVg2VDRsM3RoMXZFRUpEcVRyLXJZYU4zTnlyWFJXZnhuUmRPUEd0WG1wZ3F0UzE2eTJmcGFoeEw3Ukd0cTZGWncxaHZ6aURwRGtEY1Bxa0UxMWJsQmxXQzEyRGdlYjMycGhJSDNhRzVwc19YWWZXTEJUSE9BRUZVLWRCRldKSVBBSlhNbXVCRWFMbVV4SE10bnpOZGZ5ZGRHemFTMHFHTDk5MEE4c3RMRG9NZkh2Vm1zVzZWNTVEbXdPcGd5UGtQaWxaR3RnMHRfU0VMR0ZqWklhU2R6VDZ0Y1lvNFFTZ0V2Wnc4VHNGeE5mWW8?oc=5",
+      "title": "انخفاض أم استقرار.. خريطة أسعار الذهب لجميع الأعيرة الجمعة 25 ديسمبر 2026 - اليوم السابع",
+      "date": "Fri, 25 Dec 2026 03:00:00 GMT",
+      "discovered": "2026-12-25T07:17:22.162430+00:00",
+      "excerpt": "انخفاض أم استقرار.. خريطة أسعار الذهب لجميع الأعيرة الجمعة 25 ديسمبر 2026    اليوم السابع",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "انخفاض أم استقرار.. خريطة أسعار الذهب لجميع الأعيرة الجمعة 25 ديسمبر 2026"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "مصر",
+      "source": "الهيئة الوطنية للإعلام",
+      "url": "https://news.google.com/rss/articles/CBMi-wRBVV95cUxNVjJvbl9nbUp2TVc1TE5SNG5vcmNGNWhZa0ExaXhSOTB0NGYzTF9HeVNPVUZ5bTJ5VGdjVkx6SHdVcDVOaUtNZVlXZzhqNS1kMC1Gb3E0OUU2SlBUZmM2RWNFSGNFaUtUZjRhd2dmNlB5ci1zMlVtMkUxSlptTkxKanVNRlVXUHNCQm9xaTYzZ0RNZ2xUdWk5emw5X1VlZS03Sm4yRG9yU2JvbEs4dkdRVFRKV3NoOVJReUFEeXR5NXpabXZyNTZJdzFrYjVMX0E1LS1QbTBDZ1RxWWw0YnptZW00SzBtWnhoUFlfVEpGSmtvbHB1d0w1WnhnSEhiS0p6dkVKUGtYM0Q0VnVZcXBvaEF6SWVQd0Q0MUtmN1NldzU4MlIySmZiSHF6ZnVDbEFidFBDd2dETktaNUJ1S3VER1RfSTU0blRuR21KSmluUVE4LVg5Qkw5eDgycE9fNHRGXzlWdi1CLVdzZkZYeU9WYVJGNVRqME5UY0J2MkE2T3lpbXEyWi1Ua1l2QU5YUVdmNC1vYWQ5SDBUTUg0MG02bnRJd3ZsTFNDdXlGLXdzTEwxNXRoM1ZydEZuYmRCQkp4MTdLaGtEbFhlZ1ZyUnBFQ09iWFpnbjEtWWJ3Sm1QaWY3LU95RlU4YWo5TmVhTmpYYkh2aUZYZ1J5bVVPNFR4NE5jdHNBblpNeDdlX09LdmluQnEtOWtLc184Y3hJMXktd0N6YlhYRGlhaVpFcGhvQWtEblp1b0hlNlN5ekNUTEV4dldjYS1HUmV5RVEwQ1NNMk9hVHNIMU0wazVUWmtieFBjdTNJVEFISXpmSURPVE9MT3ZyeXdURWZ6Zw?oc=5",
+      "title": "مجلس الوزراء: صندوق مصر السيادي وجهاز مستقبل مصر ينفذان المشروعات ذات الأولوية - الهيئة الوطنية للإعلام",
+      "date": "Fri, 25 Dec 2026 02:46:00 GMT",
+      "discovered": "2026-12-25T07:17:22.162388+00:00",
+      "excerpt": "مجلس الوزراء: صندوق مصر السيادي وجهاز مستقبل مصر ينفذان المشروعات ذات الأولوية    الهيئة الوطنية للإعلام",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "مجلس الوزراء: صندوق مصر السيادي وجهاز مستقبل مصر ينفذان المشروعات ذات الأولوية",
+        "موضوع الخبر: عقود واستثمارات"
+      ],
+      "analysis": "قد يتأثر نمو الإيرادات أو الإنفاق الاستثماري؛ القيمة والتوقيت حاسمان.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "مصر",
+      "source": "المصري اليوم",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JcHlqN3NpT3FOUEVJZHZKZ2RRUzA2eEdUeVRwQ0E5WFcwYWp0bWhCSjc5SjJ5T3RhZ3hTTFJxcDB4SUo0Z2E4X25SdzUxVFBWTGU0YlZTN1Y2MENvXzVB?oc=5",
+      "title": "مصر وقضية الديون - المصري اليوم",
+      "date": "Fri, 25 Dec 2026 02:43:00 GMT",
+      "discovered": "2026-12-25T07:17:22.162535+00:00",
+      "excerpt": "مصر وقضية الديون    المصري اليوم",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "مصر وقضية الديون"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi-gRBVV95cUxOQ3Rya09LSU0zcGtFaVoyUG1FbEtsQ0ZjSWd5clg0c21CRjNVZzNJcjVBckR1aGJ5S19yckNpcGRRaHBObm9wMVB5cm1kcmhOTEhGbDNZMi1rWjlhZENCTnQ0bnZLQ2RlaTNxNnpjMXQtQTRwWkhOYkdTVEhXV3Z3MXQyblYyMjdCN0d1QkZaMXZjc0ViTnRadnVDS2YycmpWeTBva1pDejRwSUFmZnJIcXdidUkxNHZjRVNuMmx0RWU1bFduZFRfSTgzcENHNVE4NGVGaXgxOFFvSG5TRXZ1ZlYxM3g0aTE2MWNwVExpR0pmVGp3THdlb1llLW51TXZVVmo2NHpsdWlmZFRRLXZ2T1FKUzAxZXhPdldDLVNSVUt3aDU0cWJtWHBqMkcwUUNOOWRPQWR4SExzZDliQ29aMzc3Q2lPaVd6TlQ4Mm9zcUlXLUFJanE1cndzU3FQdE4zTENIOWxtRC1COVQ0WUVDNGdGOG12WUdPb1gwSHpfdDFyc0VmOWVoemVNNWVDRnFSb1R0dWwwYWY0QU1LNm9EYjkxeUdkdXFZME9hdVZ6al9OMXJoY0o3UTg0TUFrNjYybFBkZWllU2FCZU1lYVU1R2c4THA2N3Q0VElTakwwM3JweGRkN0M4VDhqZGlLbFREZ0RPNmEySUM4Rk03eXlMVlZzcGVBaXBqS1lTNjRJam04dmJ5VzBVRS1vUnRjbm01eWJ4ZjZweXlMbXJ6RTBpb0lzWGNiZkJQUUVhUkRDTzlJaUVZTnAwS2E3OS1LWkQybFQ1SXdFNWRqbGx0UUI2Z3JqME9sOVdxWjZSY0ZWMkF6bEREZDNDclRR?oc=5",
+      "title": "اللي ناوي يبيع ذهبه النهاردة، الرقم اللي يهمك مش 5,620.. ركّز معايا ثواني\n\nلو البيع في دماغك أو حتى الشراء، كمّل قراءة الكابشن لآخره وشاركنا قرارك، واحفظ المنشور عشان ترجعله وانت في المحل، واكتب سؤالك في التعليقات وهتلاقي ردنا عليه، وتابع البورصة المصرية عشان أي تحرك جديد يوصلك في وقته.\n\nالأسعار ثابتة من غير أي تغيير عن آخر تحديث مؤكد مساء الخميس: عيار 21 شراء 5,620 جنيهًا وبيع 5,600 جنيهًا، وعيار 24 عند 6,423 جنيهًا، وعيار 18 عند 4,817 جنيهًا، والجنيه الذهب 44,960 جنيهًا، وجرام الفضة 78 جنيهًا. الأونصة العالمية واقفة عند 3,636.65 دولار وقيمتها محليًا 199,755 جنيهًا، ودولار البنك 54.02 جنيه ودولار الصاغة 54.9 جنيه.\n\nلاحظ الفرق الصغير اللي ناس كتير بتعدّي عليه: بين الشراء والبيع في عيار 21 عشرين جنيهًا بس في الجرام. يعني لو اشتريت وبعت في نفس اللحظة من غير مصنعية، خسارتك النظرية هي العشرين دول، وده فرق ضيق بيعكس سوق هادي ومفيهوش ضغط بيع أو شراء عنيف. لكن في المشغولات الحكاية مختلفة، لأن المصنعية والدمغة بيوسّعوا المسافة بين اللي دفعته واللي هيرجعلك، فالبيع السريع بعد شراء قريب غالبًا بي - Facebook",
+      "date": "Fri, 25 Dec 2026 02:25:25 GMT",
+      "discovered": "2026-12-25T07:17:24.337535+00:00",
+      "excerpt": "اللي ناوي يبيع ذهبه النهاردة، الرقم اللي يهمك مش 5,620.. ركّز معايا ثواني\n\nلو البيع في دماغك أو حتى الشراء، كمّل قراءة الكابشن لآخره وشاركنا قرارك، واحفظ المنشور عشان ترجعله وانت في المحل، واكتب سؤالك في التعليقات وهتلاقي ردنا عليه، وتابع البورصة المصرية عشان أي تحرك جديد يوصلك في وقته.\n\nالأسعار ثابتة من غير أي تغيير عن آخر تحديث مؤكد مساء الخميس: عيار 21 شراء 5,620 جنيهًا وبيع 5,600 جنيهًا، وعيار 24 عند 6,423 جنيهًا، وعيار 18 عند 4,817 جنيهًا، والجنيه الذهب 44,960 جنيهًا، وجرام الفضة 78 جنيهًا. الأونصة العالمية واقفة عند 3,636.65 دولار وقيمتها محليًا 199,755 جنيهًا، ودولار البنك 54.02 جنيه ودولار الصاغة 54.9 جنيه.\n\nلاحظ الفرق الصغير اللي ناس كتير بتعدّي عليه: بين الشراء والبيع في عيار 21 عشرين جنيهًا بس في الجرام. يعني لو اشتريت وبعت في نفس اللحظة من غير مصنعية، خسارتك النظرية هي العشرين دول، وده فرق ضيق بيعكس سوق هادي ومفيهوش ضغط بيع أو شراء عنيف. لكن في المشغولات الحكاية مختلفة، لأن المصنعية والدمغة بيوسّعوا المسافة بين اللي دفعته واللي هيرجعلك، فالبيع السريع بعد شراء قريب غالبًا بي    Facebook",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "اللي ناوي يبيع ذهبه النهاردة، الرقم اللي يهمك مش 5,620.. ركّز معايا ثواني\n\nلو البيع في دماغك أو حتى الشراء، كمّل قراءة الكابشن لآخره وشاركنا قرارك، واحفظ المنشور عشان ترجعله وانت في المحل، واكتب سؤالك في التعليقات وهتلاقي ردنا عليه، وتابع البورصة المصرية عشان أي تحرك جديد يوصلك في وقته.\n\nالأسعار ثابتة من غير أي تغيير عن آخر تحديث مؤكد مساء الخميس: عيار 21 شراء 5,620 جنيهًا وبيع 5,600 جنيهًا، وعيار 24 عند 6,423 جنيهًا، وعيار 18 عند 4,817 جنيهًا، والجنيه الذهب 44,960 جنيهًا، وجرام الفضة 78 جنيهًا. الأونصة العالمية واقفة عند 3,636.65 دولار وقيمتها محليًا 199,755 جنيهًا، ودولار البنك 54.02 جنيه ودولار الصاغة 54.9 جنيه.\n\nلاحظ الفرق الصغير اللي ناس كتير بتعدّي عليه: بين الشراء والبيع في عيار 21 عشرين جنيهًا بس في الجرام. يعني لو اشتريت وبعت في نفس اللحظة من غير مصنعية، خسارتك النظرية هي العشرين دول، وده فرق ضيق بيعكس سوق هادي ومفيهوش ضغط بيع أو شراء عنيف. لكن في المشغولات الحكاية مختلفة، لأن المصنعية والدمغة بيوسّعوا المسافة بين اللي دفعته واللي هيرجعلك، فالبيع السريع بعد شراء قريب غالبًا بي"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "مصر",
+      "source": "صحيفة الخليج",
+      "url": "https://news.google.com/rss/articles/CBMivARBVV95cUxQdGhaLTVNZDJJWDZndGZkUGtsYjhIY0lVR3dnSTZweDVjekxPVG9sUk82ZzdURk5ZajljeXYtbzNvSmd6MTJJeFlEdlpLT0dnNTEzZVhRelNueWd2cXpvSEU5b3dhaUw1S0p3TFFpLXBSMjFQVkozSm54T3hNVEc5UGF3TTBQV3h3ejNRbUlXOHpqV216S3ZjTXdvMTY3dWtVZXpJM0hQY0NyUWtYRk1SVTRZaHJxQ0Y4REVaQlBBbXptTngzUWtINWEzWmhmVEVja1E0bHRCSk5RLU9kS2Q1UkdBUE4xSWtTTmZiaUZqODJaTHBaSmFYdDVBcVBUdWlIZWZaWUFzeEFIcDR2WDZOb3lnaTZHR1JIS1JQZGY1STZFMXZtaUxpeXVBSEVNMlZnZ2FNX3JpeHFHYkNzdHJ1dVRzbWFDOFVrNmJ2ZkxJa2JDQkw5bnVmNmdaMlhCQXB2aXlVbU1qcFNwSEIyZE9yVFd2LUZtNkRSVXBoZzhVb0JMQndjNGoxMVczNTZvRjFOMzNoUnM5QktIbkxpQ3E2bjJ4NkxzelMtbVd1LVJqR1JNS3lPT0FBQ0tVdnJJTS1nZEpVNVA3QldFdXlLd0N1by10R0l6MzdlRTdpLXhKTDMwWmh3ZnJLREVfY0RtMzVoRjE4SGcxZ3paV2lFWl90bWxiUTFELW1xTkV4WDhTN0lOM1JBcTVKYnhaQzdvOUVCVU9FbllDallsdmwzTmZlbzMxd0FFZTNOcnJ2Vg?oc=5",
+      "title": "برحيل محمد منير ووفاة «ثلاثي هاني».. 4 موسيقيين ودعوا مصر 2026 - صحيفة الخليج",
+      "date": "Fri, 25 Dec 2026 02:12:25 GMT",
+      "discovered": "2026-12-25T07:17:22.162558+00:00",
+      "excerpt": "برحيل محمد منير ووفاة «ثلاثي هاني».. 4 موسيقيين ودعوا مصر 2026    صحيفة الخليج",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "برحيل محمد منير ووفاة «ثلاثي هاني».. 4 موسيقيين ودعوا مصر 2026"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "مصر",
+      "source": "الشرق",
+      "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNSjRiOWlERWZxU2JEa3FWcktHbk55eVN2eVJtWGFmczZmS2cxcWNyOUEtTmI5TnVZMmFOWkd4b1dBYXUwamVPRGdFVDZVYmZ0X2FxQnpCVmhQQnJPTDZtUlNTNjNzQWpsaF95NDNoWGRaNHBfUXE2Umg2djRWNmRobUxHNDgwT0hDdy1tNGc0RUlRVWt0dWhEeDBiTVJialNrNnc0bFcxdE8yLXFRSFVCcU0zQ3NwZk5VVjdKbHpUaUxDMzBnYVVsV1UtcTlpOVFPNF9aeFp1c0x6YmxEVzAxWmJITEpRMU9pZUpWc2pPOFhpQlB0TlAydkpvcUVSNzQ1NUx4SkI4SzJBN1hBZ3c0Z21LdS1GWnJRakVmR3JrZ09SczVxVS1Ud3NrcnNjUm1iaUFNbFMxbEtCZG5mT0NCRl8xYTloWlZoQ3B3UzZ3SzFnWWVpLTlwQzVKbF9PRC11Mml0bmFSbjQ4VVN4OWVoNHdNdFNvc3ZEZ0lVTDdRQXNlWFU3UTdLaS1iVFVlWW5lbWcxWlFrYWFwek91eUQ5QnExc3kySjdG?oc=5",
+      "title": "مصر.. وفاة شخص وإصابة 6 جراء انهيار منزل بمحافظة أسيوط - الشرق",
+      "date": "Fri, 25 Dec 2026 02:01:14 GMT",
+      "discovered": "2026-12-25T07:17:22.162417+00:00",
+      "excerpt": "مصر.. وفاة شخص وإصابة 6 جراء انهيار منزل بمحافظة أسيوط    الشرق",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "مصر.. وفاة شخص وإصابة 6 جراء انهيار منزل بمحافظة أسيوط"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMiowVBVV95cUxQZlYzRW0tT0NxUWh3M1RhVmszTHgyWVpRbXYxUERWYkJxTXJKbFNYZGJuc3pzOEtFTHptMTNlZEZjX1dSYzRZM1EwenB1WDVWMWlvbkpPbS1odm5oaDk3b3RYcXdfcno5MWs4SlR0VktuVDhjVERfSjRPcGFCSWQ2SkpJcG1JQ0ZDa2pYbk9kWDlaYVQzOUhqY1lNT3Voak54cjZfR2EtalJOWDU1ZlpFSGIyRzEzSnl1MTFWTTQyb0cwbHVTOEEtTHVEVWFxUnNkRFk1TzhHc0RPeWN3YzVsLVpNdEZfUmdTM0FRSm5LTHEtT1JVZW9XZ0c2bnpuNlU1cENBZ2l0cGc0WDFyTjRLcnRnUVM3eGdxVEZqOXk5NnJOcTdCNXUxNm1EMHd1N0VadERMaGsyaHFJcGJXWGJrYWI3R0VYQWdiemNWS0NDT1ZWQXA3d0o4cUlHbEF0SG1GcWtQamd2bHhRdDB3T0FDZ0pTQW92Z2pyUHZhd2w5cWhtUWEwZy15MWRhSi1PQllMV0xVZGJBZU1VSDFlSU5MXzR1WFVPa1NLenJVTDY3Q202VjFfcHB4Uy15QmNsZXhvMkdyY1k4R3JmREtuYUYxOG0xSGpDWHdDb2F2S3M1U1FMUjZIS1V4SUhQS1ZKbzE5eDdkcy1oVFhabHBLbkpOdTBXTmVwOHUyYWU1emdxa3ZBLUppZWxYVzZORGxKZjlscVpYcW9XaGV3MDhHTUZxb0pYTFF3OUZTZUd2SW1la1dlNUh2TS1GeW9xNVkzSVM0X3NHWHpJUDJmcFpDMnEydXpBUHFnOXB3cUxZbDNvenY4eXBySHoyWUlwQm1lZEM3WmNwR1ZDU19vVzRFanVJNkR1R0NQc3pPWGdNYVdTUUZyNFk?oc=5",
+      "title": "🔴الأسهم الأوروبية تغلق مرتفعة وتسجل مكاسب أسبوعية\n\n♦️أغلقت الأسهم الأوروبية تعاملات الخميس على ارتفاع، مدعومة بتمديد الهدنة التجارية بين الولايات المتحدة والصين لمدة 6 أشهر، وتراجع أسعار النفط، ليسجل مؤشر «ستوكس يوروب 600» مكاسب أسبوعية بنسبة 2.26%.\n\n♦️وارتفع المؤشر الأوروبي 0.18% ليغلق عند 658 نقطة، فيما صعد مؤشر «فوتسي 100» البريطاني 0.35% إلى 10946 نقطة، محققًا مكاسب أسبوعية بلغت 2.45%.\n\n♦️كما زاد مؤشر «كاك 40» الفرنسي 0.32% إلى 8382 نقطة، مسجلًا أعلى مكاسب أسبوعية بين المؤشرات الثلاثة بنسبة 2.79%، وسط إغلاق عدد من البورصات الأوروبية والبريطانية بمناسبة عيد الميلاد. - Facebook",
+      "date": "Fri, 25 Dec 2026 02:00:49 GMT",
+      "discovered": "2026-12-25T07:17:24.337285+00:00",
+      "excerpt": "🔴الأسهم الأوروبية تغلق مرتفعة وتسجل مكاسب أسبوعية\n\n♦️أغلقت الأسهم الأوروبية تعاملات الخميس على ارتفاع، مدعومة بتمديد الهدنة التجارية بين الولايات المتحدة والصين لمدة 6 أشهر، وتراجع أسعار النفط، ليسجل مؤشر «ستوكس يوروب 600» مكاسب أسبوعية بنسبة 2.26%.\n\n♦️وارتفع المؤشر الأوروبي 0.18% ليغلق عند 658 نقطة، فيما صعد مؤشر «فوتسي 100» البريطاني 0.35% إلى 10946 نقطة، محققًا مكاسب أسبوعية بلغت 2.45%.\n\n♦️كما زاد مؤشر «كاك 40» الفرنسي 0.32% إلى 8382 نقطة، مسجلًا أعلى مكاسب أسبوعية بين المؤشرات الثلاثة بنسبة 2.79%، وسط إغلاق عدد من البورصات الأوروبية والبريطانية بمناسبة عيد الميلاد.    Facebook",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "🔴الأسهم الأوروبية تغلق مرتفعة وتسجل مكاسب أسبوعية\n\n♦️أغلقت الأسهم الأوروبية تعاملات الخميس على ارتفاع، مدعومة بتمديد الهدنة التجارية بين الولايات المتحدة والصين لمدة 6 أشهر، وتراجع أسعار النفط، ليسجل مؤشر «ستوكس يوروب 600» مكاسب أسبوعية بنسبة 2.26%.\n\n♦️وارتفع المؤشر الأوروبي 0.18% ليغلق عند 658 نقطة، فيما صعد مؤشر «فوتسي 100» البريطاني 0.35% إلى 10946 نقطة، محققًا مكاسب أسبوعية بلغت 2.45%.\n\n♦️كما زاد مؤشر «كاك 40» الفرنسي 0.32% إلى 8382 نقطة، مسجلًا أعلى مكاسب أسبوعية بين المؤشرات الثلاثة بنسبة 2.79%، وسط إغلاق عدد من البورصات الأوروبية والبريطانية بمناسبة عيد الميلاد."
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "مصر",
+      "source": "العربي الجديد",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPbm9WM1ItUXp4QzAtNnVMcEFyS1pUTG9DQ0I2Y3VCS3VJNzRIM1lyeWFTUE11aFJjNm1qZjN0R3Q0czBZZmxsMENQT2JEMGtRdDZfRFZIb3ctSXdxRC1UbUViOTk0eW5DNHkxTzMzTlpBb1FZX2lIYUhpRXd5S3Z5czV3dVhUcV92YWZESFpaZE1RVDVMaWVJbzJDLVBFZUdRNDZ6T2dNeDl0WG1rUnpsQ0ZpT1JCOWhLeGpxZVlvS2k4Z3VIUVpkUkpWUXpiS0dKZkhIdUlxSXJYWkk1SFh3NURYaTNiS1Y2NlRUMWRydnY1NkpqNkhkZm5xX05xckp2YnZ3RmhvcXI1YU9uN1NCNGNVZkxIRGFUdG9ITQ?oc=5",
+      "title": "مصر تختبر نفوذ روسيا في أفريقيا - العربي الجديد",
+      "date": "Fri, 25 Dec 2026 02:00:04 GMT",
+      "discovered": "2026-12-25T07:17:22.162378+00:00",
+      "excerpt": "مصر تختبر نفوذ روسيا في أفريقيا    العربي الجديد",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "مصر تختبر نفوذ روسيا في أفريقيا"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "مصر",
+      "source": "اليوم السابع",
+      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxOdmR3REhSamFpQXphQ0txVXA2TmVDQW5kRXAyN1Nwd2g4cFNiZ25DU2NlSmV2U2tjU1FIa1FqS3hobEItSW1LWUNSZXg5Rzhielk4VWxyLWh3cE0yWXd6ZGpDVGdqZXdsbXJoSjcxZ3JQV0VYZk5yQ0dHR2pMYXY3cXAxNjdKdnNUdDhvdkJDUVo3c2dVQlk4Zy1XR2VEbkRyUWpyb0FjSmYwZk9lcnJBV3psWEtMTlUtNUdQRTFkVFMwbXJKdDNWUTExYTBPNUIzWUdqMmppSmhWdzYzYzd1akc5eHZyQURUQll0Z3k0MHBIbUo3UWNmUGxEblFfNmZ0Q2ZlR2RIbFBWVUptMUhuX25OVlBPRkFMY0pDUjI0NFdodzhlb0VDdGkzajJNcV9UN3lGUGtldlZSeDRIRmszdkVoMWM0ZkFIckk2cUx1RmxXY3hSTzdOdmlLMmFmRUgwZjFBUnVmejh6ZnRRZWZyMlFvN3BuTXQ1RnhKRENQVHlycnZZb0ZLYnFB0gGEA0FVX3lxTFBEaS1tUEhicGJCd2o2VndwUVF6WHRXUXd3M1NlRWVBSTZWdUloOGVHRGlRTVpRVnFfRURIWVh4b1FPWXEwRlJ1X0h6SkptWkFoZUhsYzJzWUpvUFdUV0JQRVpIN2JfUy1DdEM4aE5ZU1N2amNRUUp5ZUhGWWJiYWxtUGlsYjFseTFLaG8ya01MaVZ2dzNIeWJmLTVtREZGeFNIMHFvSWFxZktZUEhDN0I1dDh3aVFNQlVZYW4wMHhtLTNlNUV3cTdYZHBBY20takg4bHN2TWFXMWYxZFJFcE9sR0xvVE1KeWJic2NvaTFWVGc3b01ubF8xUHpzT184T0RDOGVFT3BLZ2N3V0N4TDJua2NJRzhIR2NRMXhRZE4zajlKZTZDNV91WXdlTFRxTFdseWtrZXl4MndkS1RRbjJHa0p0Y3FqWlFFLTNlZTF2LUtWNXFBYVJHb1lFcVRZTEpyUWlWUGpaOVJ5Z2MzTkt5OG4xWmQtOGwzSmlCRFU2dmRZSzY?oc=5",
+      "title": "أسعار الذهب فى مصر بعد هبوط أمس.. استقرار عيار 21 عند 5605 جنيهات - اليوم السابع",
+      "date": "Fri, 25 Dec 2026 01:00:00 GMT",
+      "discovered": "2026-12-25T07:17:22.162338+00:00",
+      "excerpt": "أسعار الذهب فى مصر بعد هبوط أمس.. استقرار عيار 21 عند 5605 جنيهات    اليوم السابع",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "أسعار الذهب فى مصر بعد هبوط أمس.. استقرار عيار 21 عند 5605 جنيهات"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
     {
       "category": "مصر",
       "source": "الهيئة الوطنية للإعلام",
@@ -329,6 +858,23 @@
     },
     {
       "category": "مصر",
+      "source": "سكاي نيوز عربية",
+      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxObWMwRnZzYzExdXFJQXRDX0p2T2R6RzhXMjBoME5IaExiUHE0elZYRk02cVN2MnRLSE1ZQ1g1bFFwdm1nd2kydDlRcnhhd2VpRXowTmE3WWo0X2hHYW5Gc1VxVmRGaTZkUkF6dEIyT0xxQlVrVGpsZWJWNVVqbFd0V3FIVzlZVm90b1p0RFRLV1RLSldfVEl0SGkwcklNc1VHRW9pdk96OTdQSHp5MHZBaXE3TnZBT1FSU3lyajRFYUh4eTdjMUdPbV9vclV3VzhqQTNiUWdUMlQ4aVJqVEZiXy1CNHQ3bWxVUVJXcGJjcDMtM3huU29YOU10Z1BlWjlKcEZibGoxbjQxVURMZDJWODREXzdIY1N1Si1PVkV6YzJVb1d6SU1ET0o1cXFFa3Ixb0JTR0hXQmZBS2xvV1FGYVFoVXA4d3F6RGdNVG5WY1RzNm1meGVsT05FYno5MHB6eXhRdTcydlFybl9U0gHyAkFVX3lxTE9FWGd2RW9lQ3p1d00xenVsTUlOdmJJbGhaVWVzQnlmQldKMWJPdEgzTldfYWJxblk1dFVsc2Fvd3VRY2NFTk5DNFJxZWJhMU9PaDNmc3QxSGM5eTAyOUN4cWhZVUMtMHo2N3JfbTFJdER6S3JxY0x3VXFzejRtYXZ2bnFRUlV0YV9JdENvYVhDcEloODNpUXZDc1BuWGZRN2NpNHY5bkVVQUVWMTRYRUJjUGZhZ1FQeFFFMVc1RTFMeVdIbUFKdjY5dFR0bUlTNmw5UThCb1Y0aWRzNTdyOUI1VmhaQW1IbFZnMjV4R3FfMkpPUFpVTUt5eGlKVnExeDNZd1k2SW0tV1pQVEc1dmRac0JUYXlwamhLZlduMElvOHBudHVBdWV1cUtmV3lBc0NmQm1Rak9OODRQdVlwcDR2b28zZGNkTlNfajdUakplTmhQRTNoaXlzVDJ1T0RYUXFEU3pQVUZabXhDQUxRX2Q0REE?oc=5",
+      "title": "فيديو.. قتيل ومصابان بعد انهيار منزل في صعيد مصر - سكاي نيوز عربية",
+      "date": "Thu, 24 Dec 2026 22:15:23 GMT",
+      "discovered": "2026-12-25T07:17:22.162462+00:00",
+      "excerpt": "فيديو.. قتيل ومصابان بعد انهيار منزل في صعيد مصر    سكاي نيوز عربية",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "فيديو.. قتيل ومصابان بعد انهيار منزل في صعيد مصر"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "مصر",
       "source": "الهيئة الوطنية للإعلام",
       "url": "https://news.google.com/rss/articles/CBMi2wRBVV95cUxOR2wtUmtIV2NUNExnUlkwRGd5dGZKRTNSWFNRTkFTVW9Ma2FEUTN2V2FkR3V5NlNTSkhjMkVrZEJZYVZaY2pMVFhWcHJqb0FDOVQ5TTRRTXVLYUVqaW15R0loUkdzc0ZRemdvQUdoUW1HZTYxMWcxanlEVVc3bVlaSDZBeXhEejlYa2tlRUhPTTdLOEZDOTZ3dmtacDBaZDNOZXphMldidmxjd2tUdU9aR1RKdGFObVNrRHFMcEhNQjcxYWR1WFZENTkxRFpBci1lWlFTVUx2c0tLN3VjZk5hMmo4Vml6SDJLZ3otdU5nVWxrcEpSVzkzdW5fNXlqem9rM1dReF9GNjZ2V1ZMaXh1ejMtVEVUSU04MkNiNTFJYy0xT1J6Q2JvRVBsV3NHb2pwOVN3NGE3bU5UYUh3UlNla1V1NkxzWUJYTFJwR2duWjN1OFFGMjBLTXFEem1EWGR0WlR0N1dLcmRBbm1vTWZPUllpb19DaTZqdEluNkY2QjdkSHF5UXdWamYwakRKU0NzUVhXSGhxSW9jdzJwR3BNWER6MHRSbTVlajZ4R0piNXRTTUdFU2VMVFc5TG9qRjNMM2E0M09mNkxnYmhhVzhjcjhQN0c3U3VWbDlrTTRpNmhHMnNOY2l1U2RCbllqWTlmamh4Rm5oUEVocWJEa3FLQlBfQ0lwSFRmSktxSzZrUDE1MmRKekkxUVNlYlJ6TTJKVlpSbURBdmtQMlBwWG5YLUpkeEluSlN0SjFyaVZMaE5CU013VDUxSmdsOHEwVVppUHRIdno2S3BSaUk?oc=5",
       "title": "مصر ترحب بإعلان الرئيس الأمريكي التوصل إلى هدنة مؤقتة بين روسيا وأوكرانيا - الهيئة الوطنية للإعلام",
@@ -467,6 +1013,23 @@
     {
       "category": "مصر",
       "source": "اليوم السابع",
+      "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxObjU2c1RtNENMU2tKR3pJRWN1bFBIeDBFQWdXdjgyR3Nob2NuaW5UZjZYVE1MTFJJMHZLQjg4dC1EZVI2SGEzX1I5TnoxZHRsSExHT05ZYkoycmNtVVNueFpuS1gxLW1Wc0JzQW82eVR6WXNCNTZKZE5FRVhKOEpZdnJqUXoyY2ZnV2xaUS0zOVFKb0U2dklCaG96Z1lkNGtuaWtLcVAxX2toTGRFdVRiWG42M29xWUFMZXRPbG5NcVhTdUZSbVZSdThYWVoxckpkazllUE9sc0pwMVBrNWoxT1hFR25oT2RIdUgyaEdGblNzTFVEaGJpcVlIM0tkb3E0eFFRM1Bsd2ZiNkNsRFM3bG9GVlJSdEkxeklxb2tFWldPQ2hsQnJPVmR4bTNzckYtNXNtaEFtQ283VlEtTXFHQ3JzTE9jZS1CbWZsdURxbkRhTG9Yc01ZRXFPbTBRbzdINEpfWE5fV1lsdVJzUWxrTDRxdzFSX3hDVGpHb24tMHFXTjEtcDBuM3g3TXlPSlZJQ0RVcFAzWnhiTHA2Z05PQUt1b3ZNdEdwSkE5emkzLXlXVjN5MjRzR3RBbkxyTjFmeGg0Z3Y3SU5aZ29yR3NLVTl6WTBsYVN4d1pxbHQyUkZXRjlGUkpB0gHiA0FVX3lxTFB4anJQT0x4bEw5b0FMcmlQQzVNam96em9hX2hObWluR25fR2VqVmpEV1VlbHBLRnJVSUk5M011M2RPb21URThKa1JXS3BlSXFidVJnckhFNjhUTEgwSnNsTGdxdnB2NVB1U01KUUFSQzZMR3l2M1dpaGFuNW9oSV8ySjlfVXlkZ0IwckswRTh6RVBXVE95UE53eDlfcWYyZERLcEtBRUxYUDNsMjBiWlNNSEZITnJnWllwRFRCMTdHdl91QkpOZXhzMlVsbmNNU0dYdEVPTVFQejk3c3ZuOVlEdWdjWDg3Vzc2cFRzWHltRFh0dDBTZkFxSVNJdngwVGRnMTIyQUVyTjdHVnFQWlo1Ml9ZOFdlcEVuYVJWWnR5bzZ3elE0Y3JKUEJUb3BXd0IwbWlIVXNXVy1uMXo4UFpTRUZ1QmRCZlUxcDFVV3U5bFpvTzdRRHh3TnZNQ3dZb0g3dDdWTG5ueTdMbnVqRHpVb0Z2TTViNXlMMUhkWGVCYUo4UG5MeXJkNGk1My1WYUJ4YU9iN1hsLUhhYkltR2tqSHR5LUdsX2g5dFNOSXVlYm0tNXJsUDhIVjFaSzFFVEZTMFZQVmhMOEpTNWpyQi12Znlad0dIN0otV3Rqc1BKNmhn?oc=5",
+      "title": "مصر ترحب بإعلان الرئيس الأمريكي التوصل إلى هدنة مؤقتة بين روسيا وأوكرانيا - اليوم السابع",
+      "date": "Thu, 24 Dec 2026 21:27:00 GMT",
+      "discovered": "2026-12-25T07:17:22.162492+00:00",
+      "excerpt": "مصر ترحب بإعلان الرئيس الأمريكي التوصل إلى هدنة مؤقتة بين روسيا وأوكرانيا    اليوم السابع",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "مصر ترحب بإعلان الرئيس الأمريكي التوصل إلى هدنة مؤقتة بين روسيا وأوكرانيا"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "مصر",
+      "source": "اليوم السابع",
       "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQS09PWlVBSmpscWVoWWxxVFY2QzBrS09JZXQ0TVNkUllFWkhobzdUMUstbHVHSmNBYk81M1NFdFVOS3N2UUkyZEM1eEdieFZjRHdxeUpzWEdBNU80SUJSbUxSYnpyMVNVb1dEdllyYVNUNFhPVWxHYmNoc21vSTNnaEN4S2syeEpPY3l4V2hTQmExWVU5YnFNWXVQNDc4NU4xZjlWYkhMNHpYa3RlZWNkTFdjYkIzRHQyM2Vva21UUXo2bTl5UWYyLU1hRzdXeWRDbnhELUw0eGk4dGk4V0MtYUJYODZVaTZKd3dBSGRsczdWOXF0aHRfaHVZZDNDMDNpcG9uTkIyV1NkTWZxckQ3Q2MwTFlEOXFVNHV2aG5KTUQwMHZpZGg0bUxfcGNRd0xvMWlMdF9hZFF6YVFrYzBVclZuN3JzYWVHNENaLWJLQXZzam9rcHBxNjNmWTBBR0o3NC1Cb2dHTmE5MC1Fb1VCcENUaEgtanM4cWFmY2E1a1RuVy10bVoyZGlqMmMxcGlVT1lIZ1NjM09RNW1KdkhKWi02RnJwdF9lbkN4WnI1WktHaUNudHZ1b0lhT2MzZmd4U1JlaElSMG52SFFvU0hzS05JN2ZNblQ5ZENteUM4b9IB2gNBVV95cUxPOHlhVG1nTmFyS3ZBVFpGalR1UUZZUmdaZ0padzBZaGNkNUJIR05Hc25UYjN5bjExV2JaRi1NS2tGam9WcGtubWNLX0o1d2RCWWN0YXdfWjNnQ3hkRmlNZ1hTczFPY0NpRmZHSzU3cXJ6c1lXSlZVV2YzZ29LVFUyWWR1T1Y3aWZMYW1WaHhIeHhOWnV0Mmtxajd2QnFtUElaNF9OYmUxUHMydHBaN2RUSzFNR0JNdkJvb1phRVFpYTJ3NVpodWp3QldNcEM2QWkycGc1YjdhaENPcXZqZ1hZZkdBVWxmalVCeHN1Q1A0WHRZenRhamhySlRwNzVfb3BoQjIwVE0zZkI0ZFdtaVhaR2dKMFdPYzZJZk1XMUZoRlQwVkRGeFdnZURpLXRONVRzcXluM191QmxfeS1qdm5fWllpRXN4OXBNNVhuVFhMU3hnT2d1cVpmQm9NbTUyb05oc205YXBRUDA2SW83c2RmMU9sYk1wc0x5aHRaMExjcURDUHd1aHdiM3BVcmhHVXFZVGlqb3RrR0xaSE5uU3ZMQWdnUmhaTEUxSlp5MC1EcnVYUmxKcmhzYXE1QUpSeEN2NE05ckkzOE5GNVltbC1Ha2h5V1daTFl6X2c?oc=5",
       "title": "سفير مصر في باريس ينقل تهنئة فخامة الرئيس السيسي للجالية الكاثوليكية بعيد الميلاد - اليوم السابع",
       "date": "Thu, 24 Dec 2026 21:20:00 GMT",
@@ -595,6 +1158,23 @@
       "affectedStocks": [],
       "keyPoints": [
         "وزير الأوقاف: ما تقدمه مصر للأشقاء هو حق الشقيق على شقيقه"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "جريدة حابي",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQQmJDUV9zTU1zT3JjOFR1bjRfYXlyRXNFRG1HTG5IQVdlMzJMZVdPUVQzeTgyTnViOWtxLXZuNzROTF9WY19PMmZsZVVHSzE1OHpMaEtuUU14WFF1LXJLYlFoaTN1RUYzN1p3aEY4cmF5LTBGYUtkS3hKcnJudGY3ekVhbW9kbnNXS0J1UHg3TVZhd1laQTI1d1E2ZTFwaU4xSDBhX2xiX1hLQVB3aGV1cFU2TW9wWEpOYTRyMzBFblc3UTF3QTZfRW1uUzhXUU1RTmFVWmEtQUJxT2pEcFJOYzN3eHFWUld1cGdRblV4OTZBVWZJb0JiTnJtLS1ZNVFHemxRR1F1dnpkU19nUFZ4dFlTMERFaHZ1eHNBX1NTQnBLM01tSG5ENDNwaGljZ1FmNVJNUEI0djNDdWx4RlRRQmY4enE1U1E5cFpQMElGbUtXb05a?oc=5",
+      "title": "الأسهم الأمريكية ترتفع في جلسة ليلة عيد الميلاد بدعم رهانات «رالي سانتا كلوز» - جريدة حابي",
+      "date": "Thu, 24 Dec 2026 20:31:53 GMT",
+      "discovered": "2026-12-25T07:17:22.490547+00:00",
+      "excerpt": "الأسهم الأمريكية ترتفع في جلسة ليلة عيد الميلاد بدعم رهانات «رالي سانتا كلوز»    جريدة حابي",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "الأسهم الأمريكية ترتفع في جلسة ليلة عيد الميلاد بدعم رهانات «رالي سانتا كلوز»"
       ],
       "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
       "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
@@ -962,6 +1542,23 @@
       "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
     },
     {
+      "category": "البورصة",
+      "source": "أموال الغد",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOejBtTEROcy04OWFrelZMT28zRTB3Wk9PN3ptQnA0Ymg0cnl5b1UxS3RRRGFJcl91ZmN6cGVwUWhKUGp5RzJhWGQySU4tbE44Y3pQZnhsTWZDaGNtdTE4NkZPR1VGeWQ4N202ZDMwTDM4V253bXYyRFdxWkZObWdoSG1YYVNITjlmUzFVblZsTG96aUk2ZERyQXpyYzBBQi1ySjNMYjRRX3RlMFMtVEZuWXdsa21IXzJoZlcwTi1hS3VFSDNXMi15cTlYVjBucmJhMVJXeDFtZW0wRllSMEtDMnFDUm0tMzlFcS1hMWRJVmx0TkpDUzhWaTZoX1BMM0NyLVF6ZkFtb3FNUzZ2SGxjMWswR2xBUzN4VEZhN25MTW1wT1Z6Xzlxd1NmdHVEem9YblhhLXRUZHlRNzRNYmlTOGgxY082RGM4QmNPX0pBUFQ?oc=5",
+      "title": "البنك المركزي يبيع وثائق خزانة بقيمة 325 مليار جنيه - أموال الغد",
+      "date": "Thu, 24 Dec 2026 19:04:44 GMT",
+      "discovered": "2026-12-25T07:17:22.578002+00:00",
+      "excerpt": "البنك المركزي يبيع وثائق خزانة بقيمة 325 مليار جنيه    أموال الغد",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "البنك المركزي يبيع وثائق خزانة بقيمة 325 مليار جنيه"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
       "category": "مصر",
       "source": "بوابة الأهرام",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tMGNac0RWSkVDTHZERjlFNGxWdHlpbE1jY2VteVNnbDVRZ0pNNWFzS2VBa2xmeXpRTWZ0OGJaT3RTUkZXQXFBMVA1WVVEVk4xUXFrdkhn?oc=5",
@@ -1060,6 +1657,24 @@
         "خمسينة اقتصاد. . آيزنكوت قادم إلى مصر.. ما الذي يجري خلف الأبواب المغلقة؟\n\n#خمسينة_اقتصاد\n#مصر\n#السيسي\n#جيش_مصر\n#الجيش_المصري"
       ],
       "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0dUF2X3ZSeVZ3Qk9jdTFOTEdzR0hRaUhwRHRfa1lDR0tzTkpnSnlqY05wSEwwanlOd1ZLTlFYMjFQdkRBMzNVTWVqeVp4dXJvWkdrRE9hUUFNNnBya2d5V0hsRFQ?oc=5",
+      "title": "كشف محمد فريد، وزير الاستثمار والتجارة الخارجية، أن الحكومة تستهدف طرح 25% من أسهم الشركة المالكة لمحطات وقود «وطنية» في البورصة المصرية، وذلك بعد بيع 10% من رأسمالها للقطاع الخاص خلال الفترة الماضية. قال فريد إن السبت المقبل سيشهد توقيع العقود الخاصة بت - X",
+      "date": "Thu, 24 Dec 2026 18:52:17 GMT",
+      "discovered": "2026-12-25T07:17:24.189516+00:00",
+      "excerpt": "كشف محمد فريد، وزير الاستثمار والتجارة الخارجية، أن الحكومة تستهدف طرح 25% من أسهم الشركة المالكة لمحطات وقود «وطنية» في البورصة المصرية، وذلك بعد بيع 10% من رأسمالها للقطاع الخاص خلال الفترة الماضية. قال فريد إن السبت المقبل سيشهد توقيع العقود الخاصة بت    X",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "كشف محمد فريد، وزير الاستثمار والتجارة الخارجية، أن الحكومة تستهدف طرح 25% من أسهم الشركة المالكة لمحطات وقود «وطنية» في البورصة المصرية، وذلك بعد بيع 10% من رأسمالها للقطاع الخاص خلال الفترة الماضية. قال فريد إن السبت المقبل سيشهد توقيع العقود الخاصة بت",
+        "موضوع الخبر: عقود واستثمارات"
+      ],
+      "analysis": "قد يتأثر نمو الإيرادات أو الإنفاق الاستثماري؛ القيمة والتوقيت حاسمان.",
       "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
       "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
     },
@@ -1618,6 +2233,23 @@
     },
     {
       "category": "البورصة",
+      "source": "تحيا مصر",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FOHBQRW5PZnFwak5oVXdjUWZDWW1Ea19jT3h1X1hLRHhTWWJId2twaHVnSk1NZDlVd0RTWFNGdlAzZUpqaFI0Tg?oc=5",
+      "title": "البترول: 890 بئرًا خلال عامين للتغلب على التناقص الطبيعي للإنتاج والحد من الفاتورة الاستيرادية - تحيا مصر",
+      "date": "Thu, 24 Dec 2026 17:41:05 GMT",
+      "discovered": "2026-12-25T07:17:23.077483+00:00",
+      "excerpt": "البترول: 890 بئرًا خلال عامين للتغلب على التناقص الطبيعي للإنتاج والحد من الفاتورة الاستيرادية    تحيا مصر",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "البترول: 890 بئرًا خلال عامين للتغلب على التناقص الطبيعي للإنتاج والحد من الفاتورة الاستيرادية"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
       "source": "CNBC عربية",
       "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPeHFZVTI4YWtSRnlETi1QZzlOd3ZqQXllM1ZDVFFkTlFoVERuNjhCYU8xbHlIdzBmbmtJdU5aeVQtZlVzcnM4a2RGRWg4VEpob2YxNmVfY1hLcXdjdWFxZ2dqYnFyU0Y3S29aVVRRdG5UWXdBSzJ0bmE1QS04UXFoREdYYWhwWER0WDhHUkNUeFMxQ0U3V2xBZmYyWEhjbXQ3VHVYN1BHWnI5NnJOS0xHZkNkdk13QU0wUDlIRDJHNUpSMEdBTElzbzJLd3E2X1BUUEZ1bExJWk5IamFKRkNqdUZpOWhFUnIxak8zeGZMREdqOVJJTnduQ196SU5NenpRYVQ0QU5XT25CN3hfZzExdzdnSXJtTFBIZXRrUV9hdE51QjdTd0ZReDN6RUpNRWFZTjFpM2tQa3ROQXN1VHZZRVV4UThvSkVTV1BSV3F5alc2bzZSRTVzeUI4NUZhNHRyRkF0QXlGR1RCUDkwekV5SkFNbTc3T2lZMW1qYmZaZ082OEltR29TZ2VSWV9UbGNOMURB?oc=5",
       "title": "الثلاثيني المصري يرتفع بعد أسبوعين من الخسائر - CNBC عربية",
@@ -1939,6 +2571,23 @@
         "موضوع الخبر: عقود واستثمارات"
       ],
       "analysis": "قد يتأثر نمو الإيرادات أو الإنفاق الاستثماري؛ القيمة والتوقيت حاسمان.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QMXlTVkV4azhPVFVtNzNHNlp2VVBnRkxHdkplbEstMzYwMW9GRjNWNmdlLUo4WjdHcGN6S3FiVlp3US1lUTlqNEVfN0ZOVlVNaHE4UklycHpvTEdXM21Vd3E4eHVPOWw4YXNGbg?oc=5",
+      "title": "حصاد الأسبوع | نتائج توصيات ONYX 20 – 24 ديسمبر 2026 🇸🇦 السوق السعودي 🇪🇬 البورصة المصرية 🇰🇼 بورصة الكويت 🇶🇦 بورصة قطر أسبوع من تحقيق المستهدفات في مختلف الأسواق، وفق رؤية فنية ومتابعة مستمرة وإدارة للمخاطر. الأداء السابق لا يضمن النتائج المس - X",
+      "date": "Thu, 24 Dec 2026 17:00:01 GMT",
+      "discovered": "2026-12-25T07:17:24.189615+00:00",
+      "excerpt": "حصاد الأسبوع | نتائج توصيات ONYX 20 – 24 ديسمبر 2026 🇸🇦 السوق السعودي 🇪🇬 البورصة المصرية 🇰🇼 بورصة الكويت 🇶🇦 بورصة قطر أسبوع من تحقيق المستهدفات في مختلف الأسواق، وفق رؤية فنية ومتابعة مستمرة وإدارة للمخاطر. الأداء السابق لا يضمن النتائج المس    X",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "حصاد الأسبوع | نتائج توصيات ONYX 20 – 24 ديسمبر 2026 🇸🇦 السوق السعودي 🇪🇬 البورصة المصرية 🇰🇼 بورصة الكويت 🇶🇦 بورصة قطر أسبوع من تحقيق المستهدفات في مختلف الأسواق، وفق رؤية فنية ومتابعة مستمرة وإدارة للمخاطر. الأداء السابق لا يضمن النتائج المس"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
       "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
       "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
     },
@@ -2722,6 +3371,42 @@
     },
     {
       "category": "البورصة",
+      "source": "تحيا مصر",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96My1UVTFoVFNtZEZBdFVNcTJVcUtMTkYxbmRpVXJCVXl6ZWRWa0U4Y090OGNYcHZ1dXJpWTBra3ZPUW5BTU14MQ?oc=5",
+      "title": "البترول: 8 حقول ومشروعات هامة للغاز الطبيعي بالبحر المتوسط - تحيا مصر",
+      "date": "Thu, 24 Dec 2026 15:48:42 GMT",
+      "discovered": "2026-12-25T07:17:23.077461+00:00",
+      "excerpt": "البترول: 8 حقول ومشروعات هامة للغاز الطبيعي بالبحر المتوسط    تحيا مصر",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "البترول: 8 حقول ومشروعات هامة للغاز الطبيعي بالبحر المتوسط",
+        "موضوع الخبر: عقود واستثمارات"
+      ],
+      "analysis": "قد يتأثر نمو الإيرادات أو الإنفاق الاستثماري؛ القيمة والتوقيت حاسمان.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JbG8tc3ZyR21MQjRHNkRuNVpaVGpZdXh0UllnQUVXT2RwV0ZYTlRLdldDbVVaOUxUaG9tTWlhdFhlLTY4NUlTaVg4eVlscVUyblV5VU82aUVUTW4wQXljVA?oc=5",
+      "title": "📌 مصر تعتزم طرح 25% على الأقل من \"شل أوت\" بالبورصة قريبا محمد فريد، وزير الاستثمار والتجارة الخارجية المصري: 📍 طرح حصة لا تقل عن 25% من شركة \"شل أوت\" في البورصة المصرية قريبا 📍 توقيع العقود المنظمة لإدارة وتشغيل شركة \"وطنية\" بعد غد السبت، عقب الإعلان - X",
+      "date": "Thu, 24 Dec 2026 15:48:23 GMT",
+      "discovered": "2026-12-25T07:17:24.189703+00:00",
+      "excerpt": "📌 مصر تعتزم طرح 25% على الأقل من \"شل أوت\" بالبورصة قريبا محمد فريد، وزير الاستثمار والتجارة الخارجية المصري: 📍 طرح حصة لا تقل عن 25% من شركة \"شل أوت\" في البورصة المصرية قريبا 📍 توقيع العقود المنظمة لإدارة وتشغيل شركة \"وطنية\" بعد غد السبت، عقب الإعلان    X",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "📌 مصر تعتزم طرح 25% على الأقل من \"شل أوت\" بالبورصة قريبا محمد فريد، وزير الاستثمار والتجارة الخارجية المصري: 📍 طرح حصة لا تقل عن 25% من شركة \"شل أوت\" في البورصة المصرية قريبا 📍 توقيع العقود المنظمة لإدارة وتشغيل شركة \"وطنية\" بعد غد السبت، عقب الإعلان",
+        "موضوع الخبر: عقود واستثمارات"
+      ],
+      "analysis": "قد يتأثر نمو الإيرادات أو الإنفاق الاستثماري؛ القيمة والتوقيت حاسمان.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
       "source": "YouTube",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mV3RXcnZkN2JhNXBtWjd5bkZtdkVnbDA1QlVtWllGVEpOS21fQ1pBWHBQUzRCSTdPb3Nma3ZpS2tIczI5TFpQQk5zVzNKZmg4dFdIeQ?oc=5",
       "title": "لماذا تعود القطاعات الدفاعية مثل الأغذية إلى الواجهة في البورصة المصرية؟ - YouTube",
@@ -2744,6 +3429,23 @@
       "title": "لماذا تعود القطاعات الدفاعية مثل الأغذية إلى الواجهة في البورصة المصرية؟ رئيس قسم البحوث بشركة أسباير لتداول الأوراق المالية، د. عبد الحميد إمام، يجيب على سؤال CNBC عربية - X",
       "date": "Thu, 24 Dec 2026 15:45:00 GMT",
       "discovered": "2026-12-24T20:50:50.865751+00:00",
+      "excerpt": "لماذا تعود القطاعات الدفاعية مثل الأغذية إلى الواجهة في البورصة المصرية؟ رئيس قسم البحوث بشركة أسباير لتداول الأوراق المالية، د. عبد الحميد إمام، يجيب على سؤال CNBC عربية    X",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "لماذا تعود القطاعات الدفاعية مثل الأغذية إلى الواجهة في البورصة المصرية؟ رئيس قسم البحوث بشركة أسباير لتداول الأوراق المالية، د. عبد الحميد إمام، يجيب على سؤال CNBC عربية"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RYy1WSnFIWlpzSExpdExwVjAtTy1IWU5QVzR4N1dRSlFfOFVVSlNpMXl4ODRTeVlqQ0N4RHhNVmtxTngzbHpiRW9KZjZiRnRqQWtObFg1Q3JhaENUU2RIY3hTcnozdExZZXFv?oc=5",
+      "title": "لماذا تعود القطاعات الدفاعية مثل الأغذية إلى الواجهة في البورصة المصرية؟ رئيس قسم البحوث بشركة أسباير لتداول الأوراق المالية، د. عبد الحميد إمام، يجيب على سؤال CNBC عربية - X",
+      "date": "Thu, 24 Dec 2026 15:45:00 GMT",
+      "discovered": "2026-12-25T07:17:24.189717+00:00",
       "excerpt": "لماذا تعود القطاعات الدفاعية مثل الأغذية إلى الواجهة في البورصة المصرية؟ رئيس قسم البحوث بشركة أسباير لتداول الأوراق المالية، د. عبد الحميد إمام، يجيب على سؤال CNBC عربية    X",
       "impact": "غير محدد",
       "affectedStocks": [],
@@ -3551,6 +4253,23 @@
     },
     {
       "category": "البورصة",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wejlrMzVSSmxTd2pkOXFwT2toMS1VU1pvUkNiUFZ4Q1NEYVVpQkI1ckVHUTdrcGp0SUx5XzlCdzdFenRvRm1RMVJFVkJEOERxX2tDSE5udktRR0l1WVlFWg?oc=5",
+      "title": "📌 مؤشر البورصة المصرية الرئيسي \"EGX30\" ينهي تعاملات الأسبوع على ارتفاع بنسبة 1.46% 📍 مشتريات الأجانب من أذون الخزانة المصرية عبر السوق الثانوية بالبورصة تسجل 1.06 مليار دولار خلال الأسبوع، بحسب التقرير الأسبوعي للبورصة المصرية 🔴 تابعوا الشرق - X",
+      "date": "Thu, 24 Dec 2026 14:40:25 GMT",
+      "discovered": "2026-12-25T07:17:24.189670+00:00",
+      "excerpt": "📌 مؤشر البورصة المصرية الرئيسي \"EGX30\" ينهي تعاملات الأسبوع على ارتفاع بنسبة 1.46% 📍 مشتريات الأجانب من أذون الخزانة المصرية عبر السوق الثانوية بالبورصة تسجل 1.06 مليار دولار خلال الأسبوع، بحسب التقرير الأسبوعي للبورصة المصرية 🔴 تابعوا الشرق    X",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "📌 مؤشر البورصة المصرية الرئيسي \"EGX30\" ينهي تعاملات الأسبوع على ارتفاع بنسبة 1.46% 📍 مشتريات الأجانب من أذون الخزانة المصرية عبر السوق الثانوية بالبورصة تسجل 1.06 مليار دولار خلال الأسبوع، بحسب التقرير الأسبوعي للبورصة المصرية 🔴 تابعوا الشرق"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
       "source": "فيتو",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5RU1VTODluRWlGbkhNWVZLZ1pPQVNycGhTR00tQ215aVBNaFJCZjEwOGZoZXlMb3ZZNFI1U19yaVJGa21NamhJ?oc=5",
       "title": "حمزة الجمل يعلن تشكيل الاتحاد السكندري لمباراة زد في الدوري الممتاز - فيتو",
@@ -3947,6 +4666,41 @@
     },
     {
       "category": "البورصة",
+      "source": "آراب فاينانس",
+      "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPTngwMHU1N0RnTGFsUzdzdTBDZExONXRYMzVxelRBTGdPN1RIZVVfaU5TV0FHY2k4Q1VnYk5JZjhKYUtSTUdjRlp3bDN3N2M1dzNjY2YzSEg4VV93SFExR3ZJSV9CdTZGNnRrVXB3bjRGYW1zMC1PemRGOEg2Mjczd19DT2trQkhzSlJGTTVRRzJGUlJRdlpHWFdmZThrWVQxVWItbkpadF8xS3Q3TFpWcE9VaEE1QXVlRFE2QUszYThlRjJFYVR1WDgxblBtaGN6a291TzhpcjJ6OFZKUnJQcWxGTTBmWTJHdDNhZTJaT2ZydFNERVN0LVU0NVIyb3A3TnVkcGx3azdyeExWNWtJdG1aamwzcWo3Qm9lZHRRTE9OUWVVWkVqUmRITDhQVm1RbDVTVHlzMkFadjlJNWcwcGtzNzVEVEVoVC1wSnVPQWpmdlVXcHNwdVEzUm9QWm9qVVFDb2g4bWc0WlpQZlJSeVBqWGJCTExSeXRFR0x4NjRlMkpiZGN6MUwxUXJuZGdfYjFycHpja1JMSksxSThDLVc1Y056bFFOTjRHMzRwaVlieEFaYV9QU0ktRkNnU294cW5TOUdiZER1NWdTdlZLREx6UG1oOEdfZWh4Ui1VakRVQ2Q3SnQ5UlMzUUMtcVdncDFBSTdHdkQ5SVhWSUw0cnp2WkVyanhvMEdXMDNLQVNUQVpKQWtqR0NlbWNITnBRcGpxbkVOWQ?oc=5",
+      "title": "مصر تستهدف إنشاء 9 مناطق استثمارية حكومية و5 للقطاع الخاص خلال 3 سنوات - آراب فاينانس",
+      "date": "Thu, 24 Dec 2026 14:00:18 GMT",
+      "discovered": "2026-12-25T07:17:22.349707+00:00",
+      "excerpt": "مصر تستهدف إنشاء 9 مناطق استثمارية حكومية و5 للقطاع الخاص خلال 3 سنوات    آراب فاينانس",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "مصر تستهدف إنشاء 9 مناطق استثمارية حكومية و5 للقطاع الخاص خلال 3 سنوات",
+        "موضوع الخبر: عقود واستثمارات"
+      ],
+      "analysis": "قد يتأثر نمو الإيرادات أو الإنفاق الاستثماري؛ القيمة والتوقيت حاسمان.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiLWdMRU1kczNOY1pHLUFJZy0zYmNDaHJZLVo1eGlBYlRhNXVla1V1ZHk3RmJCTzI1MFhYUGhfZzFtVkpQaTFoUjk2SzZYVGJtVzJjMw?oc=5",
+      "title": "مش لازم تكون صح في كل صفقة عشان تنجح في التداول! 🔥 - YouTube",
+      "date": "Thu, 24 Dec 2026 14:00:13 GMT",
+      "discovered": "2026-12-25T07:17:24.264404+00:00",
+      "excerpt": "مش لازم تكون صح في كل صفقة عشان تنجح في التداول! 🔥    YouTube",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "مش لازم تكون صح في كل صفقة عشان تنجح في التداول! 🔥"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
       "source": "YouTube",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zeWw3WDd5bFpwd3NmUlB0ZVFMa0wyT0tQQ1l2OTI3VWJtLW9FYmY1SlF6dzN6eV93SXBMU3lLcXB5clF2aTJTdUllVmFSTy1PbEJqeDhR?oc=5",
       "title": "اهم وافضل الاسهم في البورصة المصرية في مختلف القطاعات ومستهدفات فوق 50% قريبا | ولكن بشرط ! - YouTube",
@@ -4050,6 +4804,23 @@
     },
     {
       "category": "البورصة",
+      "source": "القاهرة 24",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Xd0h1Q1lOV2FUNk8xZFR5OERrMzNpUm91c2JObE1SZEtVZVZjS29yN0lwdEV6R1FSbmQ3LWxJbnB1Y3p1NUE?oc=5",
+      "title": "«ميركون للتطوير العقاري» تحقق 10 مليارات جنيه مبيعات خلال 2026.. وتكرّم فريق المبيعات في حفل MERCON AWARDS 2026 - القاهرة 24",
+      "date": "Thu, 24 Dec 2026 13:48:10 GMT",
+      "discovered": "2026-12-25T07:17:24.059439+00:00",
+      "excerpt": "«ميركون للتطوير العقاري» تحقق 10 مليارات جنيه مبيعات خلال 2026.. وتكرّم فريق المبيعات في حفل MERCON AWARDS 2026    القاهرة 24",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "«ميركون للتطوير العقاري» تحقق 10 مليارات جنيه مبيعات خلال 2026.. وتكرّم فريق المبيعات في حفل MERCON AWARDS 2026"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
       "source": "جريدة البورصة",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03UTQwbFlMRUkzVjZTcEpQRlctdlM0djhRR1dNSFk5clc0dFFNM0FsZEpEQjNTQTFteWdoQlU2QXVUWlZFbnFmRTNPeF9YV1duZ1NFeTRB?oc=5",
       "title": "\"السويدي للأسمنت\" ترفع حصتها في \"القلعة\" إلى 5.82% - جريدة البورصة",
@@ -4118,6 +4889,23 @@
       "affectedStocks": [],
       "keyPoints": [
         "وزير الاتصالات: نستهدف رفع مساهمة القطاع في الناتج المحلي إلى 8% بحلول 2030"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "أموال الغد",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQT0U2cm1zNHB2c3pLVjlQN1NCWmFOMFpGMDJUNDRSU3VRRHN3NUxGUUtGejR1NTZrcUc4QjE3Q0RBQzZfa3AxYVFWZHZYc0ZPWnRNYTRtUHo1S2lTZUpVX2lYdEZwcGNkQ0NrVG9LYWNtRTF0MkxXZGdtNktXXzZOMzJUdzdwN0tETFJ0MldIdlViQm1YODc0cnFobjFMdUZzeE13eFE1ekF5ZjEwNkFqOTRmTkZLSEhYTTI4aWRvUENwNVdmUW11dzRJekFucVRCNWpkZDJMWk03LV9yMGg4Y3k1N1BITnVwU2JOeEFvTDh4TjJWYm9ndTV4bHhTZ05idXlianA3MWdlaC1oNFhHT2wzY3A3VU9mTXpubGp0dEtzQllEb2FsbFZzVzZSaDh2SjJYOU44eml5TlNDMy1tTGhUOTZZOWU5NjBCallqUQ?oc=5",
+      "title": "البورصة المصرية.. أسعار الأسهم الأكثر ارتفاعًا وانخفاضًا اليوم الخميس 24-12-2026 - أموال الغد",
+      "date": "Thu, 24 Dec 2026 13:45:17 GMT",
+      "discovered": "2026-12-25T07:17:22.578006+00:00",
+      "excerpt": "البورصة المصرية.. أسعار الأسهم الأكثر ارتفاعًا وانخفاضًا اليوم الخميس 24-12-2026    أموال الغد",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "البورصة المصرية.. أسعار الأسهم الأكثر ارتفاعًا وانخفاضًا اليوم الخميس 24-12-2026"
       ],
       "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
       "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
@@ -4311,6 +5099,23 @@
       "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
     },
     {
+      "category": "البورصة",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iX19odkVuQ05QUFNBeDFpQTBxYjgteUhiZzdsNmU2X1AwdzlaM010emw2eXFONGFVcjRqbmVIMldKWmM2UGdYQWZVdjhpSTZQdXJzdFNfcWM0Skg4dGtWY0tkVlNNUEVFS08wWA?oc=5",
+      "title": "🔴مؤشرات البورصة تتباين في ختام تعاملات اليوم ♦️تباين أداء مؤشرات البورصة المصرية، في ختام تعاملات جلسة اليوم، حيث تراجع المؤشر الرئيسي «إيجي إكس 30» نحو 0.09% ليغلق عند مستوى 50760 نقطة. ♦️فيما ربح مؤشر «إيجي إكس 30 محدد الأوزان» بنحو 0.25% لي - X",
+      "date": "Thu, 24 Dec 2026 13:20:27 GMT",
+      "discovered": "2026-12-25T07:17:24.189632+00:00",
+      "excerpt": "🔴مؤشرات البورصة تتباين في ختام تعاملات اليوم ♦️تباين أداء مؤشرات البورصة المصرية، في ختام تعاملات جلسة اليوم، حيث تراجع المؤشر الرئيسي «إيجي إكس 30» نحو 0.09% ليغلق عند مستوى 50760 نقطة. ♦️فيما ربح مؤشر «إيجي إكس 30 محدد الأوزان» بنحو 0.25% لي    X",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "🔴مؤشرات البورصة تتباين في ختام تعاملات اليوم ♦️تباين أداء مؤشرات البورصة المصرية، في ختام تعاملات جلسة اليوم، حيث تراجع المؤشر الرئيسي «إيجي إكس 30» نحو 0.09% ليغلق عند مستوى 50760 نقطة. ♦️فيما ربح مؤشر «إيجي إكس 30 محدد الأوزان» بنحو 0.25% لي"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
       "category": "مصر",
       "source": "اليوم السابع",
       "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxOR2s1eWxMVUFsZnQ5dDZoanRQc1k4VVNlMU4yT2F4aS1LMEZpWHdKQkFNT0VxMlpXaGh6OVZtYjlZNXhvZnVsbEUwSE9lZDR0WEFoZ3lVMnFvcjFSal9YSXIxTnhmWlBWeWdzemo3VnVIWmVEUXY4QUpfdDNKeDNfUlN4bFZZMWdWWFItck8yYXB4dWdOcFVwS0lTb25maFEyMWxJMlZGaFlDcmYtNWk0Q19QNEpHa28yUWhWWEQ5OG03aWFsOTVzWHV1Uzl6VlF4MzFnU19qU2Y1eVVUYlNMTF94d3FIelNtaFp0OFhsXzZvRjlzclVlOHBTb1hpbzlPVDRKVDIzazB6WlRRN2FBcGp1eUg5aXByM2NRa1dtSGY0Zl91T0FCSnBJWDdfdlNIM3E1SnRPdzBPSUw4V29rZFNJQnVxbGFFMlRmbVJOU3E3bjlHTF9sa2Q4NWlQNnBtSjV4VHB5dlBFN211Uk80MGJSYmtyWmpsWmNCMk15bUhCOUtUbFJDdDQwSU5qVGc4QVJiMGxIalgzMkVxZ3pkSDR5NlN3U001Nl9uZnFpQU5LRHpYdFI1bTdHMlHSAbcDQVVfeXFMTTZIdDl0UDM3YVN4VE1zMlkxS2RHdF96bGRuWkt3WVl0RXRRZUJod2V0Tk5GNUF2NVpXX082cWZ2d2dzeThBeU9XbEEtMmpsTUxyRU1nXzZfM3hrcmxOTWRxdXpodDdjMy03Rkk5UVV3cXZVWlNCUUdCekF1V05PM3llRkVTc1Qwd1ZudnNFWVo3WXBQX0k3Y08zcVUtU09IdERURDZXTFBKN2xab18wY0tnb2hROGNqSlRiM2xZT2xuTmtZX25rbHB3QmNiVWpNTHhkUEtVeFNVU01UTl95N1NwazZCQmx3aXBzckUtX0dGNUZfV1lCa2h4Mm5HWTBVaHVoVUVGN0FwQ3lkd09xWFI0aTMtVkdremtNTTU5clBvbUQtWktSSTlzZFNiV3YyQ0E3MjVvVzVhWnlURWVHLWs1QnZZRnNSSmpmZVlVVWs2RDBtY0dNZXFUNVhEN2M4UE5xaFlqX2FGb1dRdTBQLVYtTm9UY0RKUHBIMHhOdkV2di1SZUsxZUxudkJZbTk1Q3VIT1JybU5kWTB3bVFFS293ekJwdGkwQWlxRVEwSjZILTlGS05zSQ?oc=5",
@@ -4390,6 +5195,23 @@
       "affectedStocks": [],
       "keyPoints": [
         "مكاسب البورصة المصرية تتجاوز 13 مليار جنيه في ختام تعاملات الخميس"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xZEprWjlSODNIYWRhd0pkcnBMQ0J0bWY3YmpIYlYtcDVtSVFlRmhMOHdxaWR5dnpSWXhDeWx4dmdkUEUwX2c5cmk3cjk5Z3RFUGdzUUN2bExDaHhXWWFyQ3k4b1hCODVMMDQwdw?oc=5",
+      "title": "🔴فتح باب التقديم الإلكتروني بالمدارس المصرية الألمانية بفرعي أكتوبر والكيان سيتى ♦️أعلنت وزارة التربية والتعليم والتعليم الفنى فتح باب التقديم الإلكتروني للالتحاق بفرعي المدارس المصرية الألمانية بأكتوبر والكيان سيتي، وذلك في إطار الاستعدادات لاس - X",
+      "date": "Thu, 24 Dec 2026 13:15:34 GMT",
+      "discovered": "2026-12-25T07:17:24.189733+00:00",
+      "excerpt": "🔴فتح باب التقديم الإلكتروني بالمدارس المصرية الألمانية بفرعي أكتوبر والكيان سيتى ♦️أعلنت وزارة التربية والتعليم والتعليم الفنى فتح باب التقديم الإلكتروني للالتحاق بفرعي المدارس المصرية الألمانية بأكتوبر والكيان سيتي، وذلك في إطار الاستعدادات لاس    X",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "🔴فتح باب التقديم الإلكتروني بالمدارس المصرية الألمانية بفرعي أكتوبر والكيان سيتى ♦️أعلنت وزارة التربية والتعليم والتعليم الفنى فتح باب التقديم الإلكتروني للالتحاق بفرعي المدارس المصرية الألمانية بأكتوبر والكيان سيتي، وذلك في إطار الاستعدادات لاس"
       ],
       "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
       "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
@@ -4602,6 +5424,23 @@
       "affectedStocks": [],
       "keyPoints": [
         "البورصة المصرية تنهي تعاملات الخميس على تباين في المؤشرات"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "Ahram Online",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCU1FiY1p0U09FVVFjRG1DRy13akdqYnN0a3BpU0lYTGdIVHVqdG5NZ2N0S3N6ZU5IaHVQSzBUeDNYS1VaOUo3emZjZUlzQ1N6RUVYQy1zNnJ1eUZncHZSRXhTTnpFb2F6WFR5eWFhMHo4bkxaa3dN?oc=5",
+      "title": "‘Companion before the road’: South Korea’s Lee pledges new path with Egypt - Ahram Online",
+      "date": "Thu, 24 Dec 2026 13:01:42 GMT",
+      "discovered": "2026-12-25T07:17:23.032004+00:00",
+      "excerpt": "‘Companion before the road’: South Korea’s Lee pledges new path with Egypt    Ahram Online",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "‘Companion before the road’: South Korea’s Lee pledges new path with Egypt"
       ],
       "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
       "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
@@ -4829,6 +5668,24 @@
         "موضوع الخبر: زيادة أو خفض رأس المال"
       ],
       "analysis": "قد يتغير عدد الأسهم أو نصيب السهم من الأرباح بحسب الشروط.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "آراب فاينانس",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxelZhemNFR2xfRWotcnlUamhrWkQ1TEM2OW5RaUNmcW9rN1NONHJ2M29VQ2hnR0dDaEdBNWc5MmxERHJpeWFnWG9NZWdack4yY2Zj?oc=5",
+      "title": "إنكوليس تقفز بأرباحها في 12 شهر - آراب فاينانس",
+      "date": "Thu, 24 Dec 2026 12:46:33 GMT",
+      "discovered": "2026-12-25T07:17:24.059416+00:00",
+      "excerpt": "إنكوليس تقفز بأرباحها في 12 شهر    آراب فاينانس",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "إنكوليس تقفز بأرباحها في 12 شهر",
+        "موضوع الخبر: نتائج أعمال"
+      ],
+      "analysis": "قد تتغير توقعات الربحية والتقييم بحسب النتائج مقارنة بالتوقعات.",
       "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
       "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
     },
@@ -5271,6 +6128,23 @@
     },
     {
       "category": "البورصة",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZNDNpdDhDbUFkdFROLV9laFZ6enBXdkhvYVZDOEkyTlhZbDFEb2dON2t6ME9UUk5hRVBvVXl6UGpvV01mbjBEdDYxRk9rZDVQRktRdWNTajBzOHBSc3ozWGpWbC14WjhkVTF5UUpjUTM?oc=5",
+      "title": "ألفا موداس تستحوذ على 51% من منصة CycleX بـ 20 مليون دولار - Investing.com",
+      "date": "Thu, 24 Dec 2026 12:05:00 GMT",
+      "discovered": "2026-12-25T07:17:23.303106+00:00",
+      "excerpt": "ألفا موداس تستحوذ على 51% من منصة CycleX بـ 20 مليون دولار    Investing.com",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "ألفا موداس تستحوذ على 51% من منصة CycleX بـ 20 مليون دولار"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
       "source": "مباشر",
       "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPcWZhUXNvT3FrVGp4YUdpWi02Ylp6aF9saU8zbEFNWl9mbVptd0hEUWRJbmNuWTRJblVRMlgzSGpPVl9qYWN6bVhJSFZTUUl5WnVXRDN6bnBkME9SRUJJT09EQnViT2xLcDJKWVRQaGV4RFJBWWhhbG1veERkM1U0akNsdFU4bGFyUXpsclp6REpreHVzZUFvUG4xb3MxdVdpZUFXU3ZSU2NJU3ZIeS1mMGViMVpsR05tNm5iVnpadUhfU2ZuVW9ueVNRYy0yUGJnR0lhTGVBbUJyTUZPNjF2WlFUd242cDNiRGNrX1B2Z3BGNDZHeGdIelBNSWhjb1c2OWN0MmpSbEJYLWVadFBEWTBsTGlrOXd2NklRU0JfNUhnVjhuenRRb3pjbW5TdHpKMmxFZGdHdG1WQXRkZXd4b28zNk04dklqR1FjZ25zbWFGZHJwR25YTVE0RjFhcG44M0ZwVDFTLTZUX0wzOTZGTldJNDdnNS01Z1E2T3c1cDZacTFPRWYtQXp3M2p3VXhnRkR4cXh5YVowMzhQQnNGaVZ3OEVFMDg3VmJIcFVMMUFJUUNybzROTg?oc=5",
       "title": "مصر للزيوت والصابون تستهدف 7.75 مليون جنيه أرباحاً خلال 2027 - مباشر",
@@ -5680,6 +6554,23 @@
         "موضوع الخبر: نتائج أعمال"
       ],
       "analysis": "قد تتغير توقعات الربحية والتقييم بحسب النتائج مقارنة بالتوقعات.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "أموال الغد",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNSUVJV3hWREhWaFhBb3hKRmQ4SjhlSEtUV3NIMGtKZzg1OTUxeUNoVTJ0RVE3RU1FME9UMHAwYTdIcjBKM0M5Tkt3WWRkampGS1FHZlBCbE5WLXMtS0ZOSXJ6UndmZG0yZmJNS3NiTXlJRHEyWTRqQk9zdW5pS19kNDBJcWIzV1k2ZGg1bml5WkVHZHEzcEZkNnhTVzdBTHFkLU83Z1o1YXJxQ2trMWRTaG1kM0JReXplYU9OdWhlSXV4di11TDE1cG4yWGIzRFBPSGxOc3BZVDRWcWQxbkhaRnN2UHZ4VHEwVG1nU2VFUjFvQklxejdZVTNrZFh3NW9kOG9pYy1CN0VpblBtdTJFNEM5dFVMcjc2eUE3SllmZm5aOGJpdU1oMThsY3lkcjZ5b19PakVSb294S201WjJCaGFYVlltbVVuRW4tM3hjYw?oc=5",
+      "title": "التموين تفتتح 35 فرعًا جديدًا لـ«كاري أون» بالجيزة وتواصل التوسع بالمحافظات - أموال الغد",
+      "date": "Thu, 24 Dec 2026 11:32:05 GMT",
+      "discovered": "2026-12-25T07:17:22.577987+00:00",
+      "excerpt": "التموين تفتتح 35 فرعًا جديدًا لـ«كاري أون» بالجيزة وتواصل التوسع بالمحافظات    أموال الغد",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "التموين تفتتح 35 فرعًا جديدًا لـ«كاري أون» بالجيزة وتواصل التوسع بالمحافظات"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
       "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
       "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
     },
@@ -6371,6 +7262,23 @@
       "affectedStocks": [],
       "keyPoints": [
         "سعر الدولار اليوم في مصر الخميس 24 ديسمبر 2026… كم سجل الجنيه؟"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "أموال الغد",
+      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQVkdaZmpMUE5xYmE1YlZWMEI0VkliUjNTd2M3eTdNS1ZndFVVOTZWbzZNVVlPYmt3akFFeE1Ua1U5MHpjVTU4ZEhnZVkyMjNxWlBBcXJDWGFtdkxOa1NZV2thYzRiSnV1Q3BQMTNVZ2tXSnVZOHp6bnhEei1BR2VpTjFTRVM1SW1Md0VwZHVvTkhlVEZMZ3JzN0x4eTluLXJ5Y3d0UjNJQmpBOGk5bWxoUHp0bmxIT3o3eXVVdUdISTg1U0tLQ1lLenlCUmhnMU1fSjVNNWM4UFFwcll1ZnNZMFdtSVBPSE9iQ0g5WWhzNEppa3pyZDJKQnloTWotYmhGMHN2ZzRkV0hNMHlSR0dGMDlVMzVSdUpzSjYwMktXYllhQ3VVcll1ZWY2aTRwQThYdDRkZG5mZXhsZDJmVDdjT1AybHZodHdjT1kwRTB3?oc=5",
+      "title": "وزير التخطيط: 3 ملايين فرصة عمل مستهدفة وخفض البطالة إلى 5.5% بحلول 2030 - أموال الغد",
+      "date": "Thu, 24 Dec 2026 10:53:36 GMT",
+      "discovered": "2026-12-25T07:17:22.577998+00:00",
+      "excerpt": "وزير التخطيط: 3 ملايين فرصة عمل مستهدفة وخفض البطالة إلى 5.5% بحلول 2030    أموال الغد",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "وزير التخطيط: 3 ملايين فرصة عمل مستهدفة وخفض البطالة إلى 5.5% بحلول 2030"
       ],
       "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
       "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
@@ -7692,6 +8600,23 @@
       "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
     },
     {
+      "category": "البورصة",
+      "source": "اليوم السابع",
+      "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxObnRQRVctWW9nQ1lJUW9zazg5T2o2Nmw5YnQtbmVUX184U1N4RENmczd1RUR3TmZSQ3RrcEpSNC1UcVlkX0hBMHdWeGE2TGY3RW5XcTVLSVU0VlFHRGpDV0psSXQ5RTF2aW0zMDNGWThjLXdLZHBIVFRVN1YyU1VibFF1U21fTFZnbE54dVpfempRSGtQUWozVzRZLU80bEpYRVdhRmMxUGNULXZVSEpQUmJsV2R5MnBJaUlQTU1EYXAzNXpIQTFHUWZ2TGRqZzZkVXJQVmZJNG50NkFyc3p3b01VTWhZRjBVR3RpUldGWW16QkFfR2UzNVpGemhLbnVGYkJ2VS0yYzZPam41ZUdkWTdKdWxfUGJGUUE2eG1BQmhQcUwwVEdkX3VMS0RFaUk1TXA1bDgtS1JmNm9zVXExcmJsQUJnelMwQ3VrcU9aUkxLakh6ZlZxejJiVWFSNTg5NWVTNmRNY3JlbzQ1Q3ZEb1VJSFZHN3RYYkFBeGd2alV1cldiRUJwSEx5VHlZd1lpd3djOVplUWk5YkZUVmtmT0hZdWkxOU9PSmZoaGJWWHp4bzdiS0tEblhsdzFSalR0d1ZidWg5anpvMi1nbjd0RHJSVGs1eHFUNk0wU0VyN1TSAdsDQVVfeXFMTnJyUk9KNTBVZ2ZaX0ZsVlBUbDhLSWpJcmZHdWt4S05tQ2l5OWg0ODE0VzJfVWlWQ2VuWWo2ZmQ4Mjc5Z0c5Y1lwRVBmekw3dUZDQWgyUGoxbm55RURwUmdVSDEtVmF2aDMxNHVFaXdCVWtyeUR6amd2SnFZODdJSDBoMndqT041TVBlY2ZoT2VYZ2NPajNpRzhsRUJ2bG5yY3NTdXJ5VGFKcHVxaUNNdjZxWGpTLWdULVNYSENxTlZfUWZmYzRSRzNpaGxGSjQ5VHBlU2l2MHJTckY0RHZ2NUd4TmdrV25mT1lia1ozem9vTE9hYTROOHZEU0wxaXRjaFBPQnhvR2QzY1dHd3QyM2tGRGV3TlQySXNBMGlKRW96UDVPejlYZmo5bXBiYVZlSUZYVnRBMXltRW9tX29OaW5WZHIyTE9odmsxVXQ1TjRDNFFJZlY0dEgtQzBHYnd4NEFhbmRiX1pUNEo0THlGRnY4ZmFvSjdfODFkNVY3bVZUblM1aVNJcW5vblJyNWNmTFpGdHdYU1FQd0pJX2xfcjJZdlMzbk5uaW5QN2ZVTF9EZVFnX1g2V3BEakZaRTV5dzcxNTUwc3cwQjY2N2xZYkxuLXpSazFOdTJaRQ?oc=5",
+      "title": "مجمل الربح زاد والخسارة زادت 5 مرات.. مفارقة نتائج \"سبينالكس\" في 2026 - اليوم السابع",
+      "date": "Thu, 24 Dec 2026 08:20:00 GMT",
+      "discovered": "2026-12-25T07:17:24.059292+00:00",
+      "excerpt": "مجمل الربح زاد والخسارة زادت 5 مرات.. مفارقة نتائج \"سبينالكس\" في 2026    اليوم السابع",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "مجمل الربح زاد والخسارة زادت 5 مرات.. مفارقة نتائج \"سبينالكس\" في 2026"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
       "category": "مصر",
       "source": "مونت كارلو الدولية",
       "url": "https://news.google.com/rss/articles/CBMipgVBVV95cUxOcVNjTnVyQmw4R3Vwd1BqcHVMbmZZNzdjOWx3c0Zaa2pvajJQcVM5eGkyOC00SHFTSlRXUXI5YVJvZG8xREhSaklJd1RaODJBR2tpemx0RGhuRHJDRFBNQ2d5WEtSdXJuLUFZRWh4ZnFqc1VENExaSFZFSS1lQkNhSmVhZ1RESlhBTDB1TXN5UFRtMkM2ZlYwTXBmODN4QThlT1ZWSFhEWVdaNFJJWEpDSGE5VkpJS2JPYnVhTjdCcTdkMHMtWnMwTUdZRUVrbC1SWXdGN2Zyc2JDQzlrS2N5RFZsOXdzdHBKTncwTTROanRTS2lWaXg2aGpScm1HanFrNHF5YUVTbUJSZ0xhOHA1Wjl5SnJnV1N5eDNNME5GYlcweHFVb2E1YTlCWGt3bER6cVE2VTktVHJSc2N3cW1VcEFhX0k1YkFJTzQzRUtOOU1rMG5rcFlydkhnRWZyRFY5c0xZNTFGVno1TU9Zd0VobDJYbEFqSENQYzhnS0EtNGR1RTNyLUVZbm93Tk8tRnBpb01UQmRvM1MwbkhsNnI3cUpSMFR1R193NmppbU82ekgwV1hrQVpwb1FTVEFqSWhaMWM5dzAxTFBrMTNLR2h4cUJIcUtFOURTWVJJNHlVNnN4VWFTSkZuN0dWcERxY1RBRDZWbml4N01vUVBTTjBXSWcxc2l4WW1oZHFZcUYzZUEtS2RLcldYRmcza3NkTGFtVEllUmQtM2pZeHNKVW12NXM1andXVWNSR1hwMTZ6NVBVS0VOdS0tVjZHVzVta1NTQmRlc2RaYU1RaXBtd1l0UzhCS0lVMWJqYXNOTXFiZURWVmpycExlNE5JYWE2VXY5bjJhai1Nd1UzSHNKZGpLNEhQUm9YRUVVWUpYU0Q2WGllSnVlVWc?oc=5",
@@ -8500,6 +9425,24 @@
     },
     {
       "category": "البورصة",
+      "source": "مباشر",
+      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPR0dRcXBoUi02a0hhc2RmOUVyQV96YjcyYzVIUE9aZDR5OVE5NXBxNkliTnB2YUNwNmoxTTJXdXhqelNxcGdOeUJZSV8xbnF3NV9CNDRteGtkLWJOYlNuUVJhU3VhbmZVcWlIRTVTNlFtbW85TlpGS2ZLcGdtOGsxM3pRS1ZrUjZJVjk0Y1dyTUlhQVppeTc2NUVVTzZIeVo2ZkszQUFxbVR1Mnc1RGJLNDBITXdxQjQ2d0NzSndJZkstR2RIc3FhSk1yODdDWXVkZzBCUDhMNUJYNDU2SUV0MVVXTDFJVWRkenVRanoyU1BCV19KSE5Na001STV5MjlQbE0teVFXc2RWS01tUzJHRWpRWTF1X3l1M2toVlNpdjN5QnF5OWVlQzlocDZSS19IYzQwM2F1bTNmRFJCajdSNVhzZ3ZEMGRSY2JLSUtyV2pFSm93MUE1LTVMNmhrSGJaVDk4YUpxeVlvZlVBTUpjZDhMd2dtYWlwT2R3?oc=5",
+      "title": "أرباح جيتكس للاستثمارات تتراجع 76.44% خلال 9 أشهر - مباشر",
+      "date": "Thu, 24 Dec 2026 06:27:34 GMT",
+      "discovered": "2026-12-25T07:17:24.059309+00:00",
+      "excerpt": "أرباح جيتكس للاستثمارات تتراجع 76.44% خلال 9 أشهر    مباشر",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "أرباح جيتكس للاستثمارات تتراجع 76.44% خلال 9 أشهر",
+        "موضوع الخبر: نتائج أعمال، عقود واستثمارات"
+      ],
+      "analysis": "قد تتغير توقعات الربحية والتقييم بحسب النتائج مقارنة بالتوقعات. قد يتأثر نمو الإيرادات أو الإنفاق الاستثماري؛ القيمة والتوقيت حاسمان.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
       "source": "X",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4RWQ0QTJpN1F2MWRYQUVyZG1aSEozYTBxTWRERXgzUGxXekRkTGU4aVcwbVRJa2RRcFpMWkhob2xGdEo3N2tjOUU5R0JITGpEVUJmVkdNZGV2WGU4dkw2NUQxbmQ?oc=5",
       "title": "عامر جروب تمضي قدما نحو قيد ذراعها السياحية في البورصة: دنا مساهمو مجموعة عامر جروب القابضة خطوة أخرى نحو امتلاك أسهم مدرجة في ذراعها السياحية، بعدما تقدمت شركة \"إيه إن سي للتنمية السياحية\" بطلب لقيد كامل رأس مالها المصدر البالغ 200 مليون جنيه في السوق الرئيسية ل - X",
@@ -8512,6 +9455,30 @@
         "عامر جروب تمضي قدما نحو قيد ذراعها السياحية في البورصة: دنا مساهمو مجموعة عامر جروب القابضة خطوة أخرى نحو امتلاك أسهم مدرجة في ذراعها السياحية، بعدما تقدمت شركة \"إيه إن سي للتنمية السياحية\" بطلب لقيد كامل رأس مالها المصدر البالغ 200 مليون جنيه في السوق الرئيسية ل"
       ],
       "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "آراب فاينانس",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTcDA1dWtPMWxGNmFTV25HemFSZWt3VmNBQzJtWGpMcWJabnNnek9tVVJONkVqUDB6Qm5pMUpEMWVfcG12c2ZfTGxlUVRjVGlveUlj?oc=5",
+      "title": "بلتون تعلن إطلاق صندوق للاستثمار في الذهب - آراب فاينانس",
+      "date": "Thu, 24 Dec 2026 06:19:43 GMT",
+      "discovered": "2026-12-25T07:17:24.059322+00:00",
+      "excerpt": "بلتون تعلن إطلاق صندوق للاستثمار في الذهب    آراب فاينانس",
+      "impact": "غير محدد",
+      "affectedStocks": [
+        {
+          "symbol": "BTFH",
+          "name": "بلتون",
+          "basis": "ذكر في العنوان"
+        }
+      ],
+      "keyPoints": [
+        "بلتون تعلن إطلاق صندوق للاستثمار في الذهب",
+        "موضوع الخبر: عقود واستثمارات"
+      ],
+      "analysis": "قد يتأثر نمو الإيرادات أو الإنفاق الاستثماري؛ القيمة والتوقيت حاسمان.",
       "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
       "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
     },
@@ -8743,6 +9710,24 @@
         "سعر سهم الصناعات الغذائية العربية-دومتى (DOMT) اليوم | آراب فاينانس"
       ],
       "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "مباشر",
+      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNUkEyb3RBenhqMXB4ZDllTldaQ216T0doaVd0V0pyNFNXdHgtT0dnQTU2eFFiQmFYWTlCNTQxb3RmbjZzdEg5R0JmZjJEVDUzTEF6dlVxQ082MGdkTVctZWRZXzRHOTRKQmwtUmtmTFA5VktNWmlyMmtxVjlySU9abzV4dkhxa3BmRExRN2cteE5PVm9Ka3VPdENweW1HUi12Q0FZSV9Qa1BFTVVUN28wTEthU3prNWctQzRSWjRJa0oycEM1SFZQbElDT2Z5Q2FCVk1ZSEl2bWpsdEM0c3VIY1FldU9EWDg2VFNZSG5QM2U2bVhNbkN1VHJ6Z28td3BVZUdrRVVMZnlzZl9jTk9JVlNnTmVJMjBZMVpCQjdfS1hmZTNWSWlWUGJFWU55OEtkVUE0MnBrdXNNMVZBVUZfSXVseHMwX1VkLURHNktZMUJMblJNWGNxMkpjdEJkN2tDbWllQ2xxY2xEc3VnSERjX1FpaklzQWM?oc=5",
+      "title": "خسائر سبينالكس ترتفع 411.25% خلال العام المالي 2025-2026 - مباشر",
+      "date": "Thu, 24 Dec 2026 05:44:07 GMT",
+      "discovered": "2026-12-25T07:17:24.059358+00:00",
+      "excerpt": "خسائر سبينالكس ترتفع 411.25% خلال العام المالي 2025-2026    مباشر",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "خسائر سبينالكس ترتفع 411.25% خلال العام المالي 2025-2026",
+        "موضوع الخبر: نتائج أعمال"
+      ],
+      "analysis": "قد تتغير توقعات الربحية والتقييم بحسب النتائج مقارنة بالتوقعات.",
       "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
       "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
     },
@@ -9004,6 +9989,23 @@
       "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
     },
     {
+      "category": "البورصة",
+      "source": "YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GNEpGaWRSbUQtTThLRUxNLUcyRjBFX3pyUmg2UnJ2bnkzY3RYLUpieTc2dzVrNGNXVEF4QXlJT0Q3RUQ1Ty1iWUdLa2pRRGxrZVhGeGhR?oc=5",
+      "title": "البورصة المصرية - تحليل أهم الأسهم و مؤشر EGX30 - برنامج صباح الخير يا بورصة : 24-12-2026 - YouTube",
+      "date": "Thu, 24 Dec 2026 05:00:31 GMT",
+      "discovered": "2026-12-25T07:17:24.264207+00:00",
+      "excerpt": "البورصة المصرية - تحليل أهم الأسهم و مؤشر EGX30 - برنامج صباح الخير يا بورصة : 24-12-2026    YouTube",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "البورصة المصرية - تحليل أهم الأسهم و مؤشر EGX30 - برنامج صباح الخير يا بورصة : 24-12-2026"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
       "category": "مصر",
       "source": "اليوم السابع",
       "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNVFI4blctMHJhRTNIRjh6MHB6d3ptLUVIaGlmM2Nudk5aRUFaSHZzMThIc19iXzVFd1R4QWZiRXZZOVFGZFd6dEE2NG9kcG5BVWpNdV9DMVc3MFRZNjBJbFB4TElRbDRJbWtybmdzSTJqUGlSM0drTEJvdXhjNVpDLTZPMTBhVnBvcFpsQjNwRl9uOW1wcDg0c3FJTmNXWnFrLVh5S0R5bWNVUmJRRmFsSmZsR2hEenFRVmt6NHFodm5LUFdzYU1iNV9yNGdvVU9ZWENCbHl6QjIxdW51cU85V3ZGZkg2M1BoSFpGNGtoSGE4SnVYN0tIcFdQUkJ1X2RiVTJsNThETWM3VFpBVnlsb3MzeFFMVGl1bkZrTUcwSmtVaFZWVjVpcU1ScGozWE1EMFQ4OGhEalNsYlBiaEFrcnN2V3hIejVOTlllbHVFXzVRc0FPZWlPaU9KU2lNTVhzSmxQUkFZeUNJT3FBQnc0UFMtNmYydVVPSmpLd3hyRWQ5cUR3S1pUZmw0MTZsOWdHWFliZ3NaRVVMZ9IBlANBVV95cUxPdGh1UW1ESUxKNlN6MllkX0kxZXVsSFE5aGlWalg5QVd1X2hlOWhrTUFwWndSb3M4UDhKRFF5Z0lsaUZUUk9fN1FBZURsWGhhR2c5dFVtVjB6TWxOcFhTa0lwNFQzdTRqVU94NDdyZmFVVjg5amZiNldqODhwV2FLcXUwV29WWF85VGdoMi1nN3QxUjE1S3l2dnVfS1R6RE03Z1I1cC0zX0QwWV95TGxnR21LS3FCMUZ1SXA4NlVJc1lscjBESVFvX0JYYzh6LVRDWnE5ZzAtV205aWRNMEFPQVFVR21VeHNFazk2RTVjM2tBWGlVNFEyemFmQ2c4WE83Rnd6TVQ0RUstTTZnWnVtSE11dGtSNDBndVRwRmlvOWdNYmhaZUZNY2dVbTF1T2RUSU5FWHQwZ0pWb3lNNG5SQ2FMRWlkdGV6N1FKUVRER2FKZ3ZBbGJjaW5FMEJPWjgzbnFYMkljVWYtaENUUndYMk1lX3poMkRCbHdGczd5ckhILVYzSk5jdGE4WVpfWE5XbGtuVA?oc=5",
@@ -9101,6 +10103,29 @@
       "affectedStocks": [],
       "keyPoints": [
         "تعليم لخدمات الإدارة تشتري 171 ألف سهم خزينة"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "آراب فاينانس",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhM2RZVi1iX21xV3ExX3FqdFRCUWtfVnJsTkFkSFhvYURsN3huaUpLMVd0cEhGWTNNZ0FLMEF4OXR4TU1PNWZlcVYyYlNVam53SkQ5VXV5RzdMZWxmUzJmQmxXTUJKdw?oc=5",
+      "title": "سعر سهم ابوقير للاسمدة والصناعات الكيماوية (ABUK) اليوم - آراب فاينانس",
+      "date": "Thu, 24 Dec 2026 04:37:22 GMT",
+      "discovered": "2026-12-25T07:17:22.349699+00:00",
+      "excerpt": "سعر سهم ابوقير للاسمدة والصناعات الكيماوية (ABUK) اليوم    آراب فاينانس",
+      "impact": "غير محدد",
+      "affectedStocks": [
+        {
+          "symbol": "ABUK",
+          "name": "أبو قير للأسمدة",
+          "basis": "ذكر في العنوان"
+        }
+      ],
+      "keyPoints": [
+        "سعر سهم ابوقير للاسمدة والصناعات الكيماوية (ABUK) اليوم"
       ],
       "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
       "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
@@ -16276,6 +17301,23 @@
     },
     {
       "category": "البورصة",
+      "source": "أموال الغد",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNQ1g4ckszclAxc0ZvUGYyckNsQW1rbXlQX2R2TjlOeW9sZWNUWVlzcW1yWnNsdXNLZ3BGaWxabi1WNGltQ3pRblFEWTQxOTdvYVppeFJlODdRdHhoQl9BU095X2daWVJBZnNRZFJSUkgtcEpwWmVGaE1xY0Q3QjRsVk5VUW1JbVBYZmV6Q0F0M0ljbHJVUFZQZzV4MEE2MnlUMTBkQnozOTdaQ2JEeTVUZUo2NWNHRmpOLWFycEFpZXNnYmNfYzJKM09Ca2VZQndPckpxbGtfN2ktSG1lOVpGaTNleERPeXh3V1EzLTViNXBKRHR0bFFEYl8wY2NaRHMtX2xENGdzYms5T0RLcHc5REdXN0FTQ2RTSXVUSmZ3ZjBDenkxRzNBa2ZPV3BXeko3WlJ2bkM1QU94ZlR3U1ZHbG1BLUo?oc=5",
+      "title": "«الوطنية للصلب» تحصل على موافقة مجلس الوزراء لإنتاج 500 ألف طن بليت سنويًا مقابل 725.3 مليون جنيه - أموال الغد",
+      "date": "Wed, 23 Dec 2026 09:53:28 GMT",
+      "discovered": "2026-12-25T07:17:24.059465+00:00",
+      "excerpt": "«الوطنية للصلب» تحصل على موافقة مجلس الوزراء لإنتاج 500 ألف طن بليت سنويًا مقابل 725.3 مليون جنيه    أموال الغد",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "«الوطنية للصلب» تحصل على موافقة مجلس الوزراء لإنتاج 500 ألف طن بليت سنويًا مقابل 725.3 مليون جنيه"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
       "source": "صدى البلد",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5oT0RBTWwycFY0SEI2bk96aXRkMHhZR0RxdWJzSjZRZlM1TVdRRi13a2VtbWMwV2djSHpBWlZBdWF3WGc5NGww?oc=5",
       "title": "وزير المالية: نستهدف تحويل مصر إلى مركز لإنتاج علامات تجارية قادرة على المنافسة عالميًا - صدى البلد",
@@ -17754,6 +18796,24 @@
     },
     {
       "category": "البورصة",
+      "source": "بوابة دار المعارف",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5LWNOc1NrdjJLcDhxYXYwMXAweVdNZkNxWWwwcU1NVUNDX0lBQmhMaWxVQjNIZTVjaDJZR1BCUjR1VEh0RGxoOEMxWE9SRXpHelE?oc=5",
+      "title": "وزير البترول يتابع نتائج دراسة مشروع استراتيجي لتخزين الغاز الطبيعي في مصر - بوابة دار المعارف",
+      "date": "Wed, 23 Dec 2026 08:07:06 GMT",
+      "discovered": "2026-12-25T07:17:24.059419+00:00",
+      "excerpt": "وزير البترول يتابع نتائج دراسة مشروع استراتيجي لتخزين الغاز الطبيعي في مصر    بوابة دار المعارف",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "وزير البترول يتابع نتائج دراسة مشروع استراتيجي لتخزين الغاز الطبيعي في مصر",
+        "موضوع الخبر: عقود واستثمارات"
+      ],
+      "analysis": "قد يتأثر نمو الإيرادات أو الإنفاق الاستثماري؛ القيمة والتوقيت حاسمان.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
       "source": "آراب فاينانس",
       "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxPa2FmQ1VfYzY1SkN3bVVfeHdZd25aMGVnTWZQX3dkTkF3U21vTnh3cDRiNk9UbWg1M243cHppZ2NYbEdTVHNFbVNJZEZkRXFLNU5ZNnBNTXVtZTh2S181d0hSbndOOVBFZUxvZUw3bjJvSTV1NkpoRXR6d1AyM2NFdTRoMHNQcTRvTjAtZzVjUGdZNUxFNXdHSWl6WUVPTERWNW51REtEdTFEZXEyTkt6TkhRc2FMWnpqMGRQejFJUzRuR3F6Mmd4cGo5SWY4ZVJnVmc4SFozanRUVmg3a2pYdjBGVGEwcVNpZ1lDNDlfelM1Z3Z3M282SWpqbFhZU3pQMXhPczA0VTdkQWUwQ0JCdFJhMzJjVUt0dUVHWWphcXozLU1fNEJlb1dWTDRQalRTSHhYbFVqTnZJaGF0V2plRDJUQ3pkSkF3U01HekhhYVB5X1RMdzNtN2NDNzlKdktWMkpURW53Y25wUE1XelZFSzEwN1RnQXhtcTlRYW1LUkxGM0dER01GZktZR2ZESFRZMnFiTWVjV05oMThjcEZnaFQzMkk5T3U1eDFRbTRKVkxYYjhZaVRRMGRYdG1kLXhiaDhEMFduMDg5Y3R3ZW5VaHU3Vlo4T3JoOUtadm4tSmFROVpTWUdITERNT1NCNndoN0FWRVo0MjJQTlg5dzI0?oc=5",
       "title": "المركزي المصري يدرس إتاحة شراء الذهب بأوزان صغيرة عبر البنوك - آراب فاينانس",
@@ -17868,6 +18928,23 @@
       "affectedStocks": [],
       "keyPoints": [
         "اكتتاب زيادة رأس مال المتكاملة للأعمال الهندسية يسجل تغطية 344 مرة"
+      ],
+      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
+      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
+      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
+    },
+    {
+      "category": "البورصة",
+      "source": "آراب فاينانس",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FNnkzSFROQWwzUzZDSzhBUE1kQ1p2ZkpoX0Zld1VFMGhZNWVZYmtDeFliV0tVX1NHY01OTWpiaWJxNlE2bFhGMmpPZXFuaUc3S2Y0?oc=5",
+      "title": "Supply Ministry reactivates ration cards under electricity practice system - آراب فاينانس",
+      "date": "Wed, 23 Dec 2026 08:00:00 GMT",
+      "discovered": "2026-12-25T07:17:22.349747+00:00",
+      "excerpt": "Supply Ministry reactivates ration cards under electricity practice system    آراب فاينانس",
+      "impact": "غير محدد",
+      "affectedStocks": [],
+      "keyPoints": [
+        "Supply Ministry reactivates ration cards under electricity practice system"
       ],
       "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
       "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
@@ -33715,1084 +34792,6 @@
       "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
       "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
       "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yQno0eVB2SFlzd2VEM0hoNTY5WUVvZzVlVkVBa3JGUkdqVE13MDFMeEFWQXFNRXFUQ0hQVTRCTl9OOHN6amtlTkNQQmFIZDNwNDk1SlY1RVdwdkVNV294Mw?oc=5",
-      "title": "أيهما أكثر جاذبية في البورصة المصرية.. الأسهم القيادية أم الصغيرة والمتوسطة؟ رئيسة مجلس إدارة شركة ثري واي لتداول الأوراق المالية، رانيا يعقوب، تجيب على سؤال CNBC عربية.. - X",
-      "date": "Mon, 21 Dec 2026 14:45:00 GMT",
-      "discovered": "2026-12-21T16:38:18.587119+00:00",
-      "excerpt": "أيهما أكثر جاذبية في البورصة المصرية.. الأسهم القيادية أم الصغيرة والمتوسطة؟ رئيسة مجلس إدارة شركة ثري واي لتداول الأوراق المالية، رانيا يعقوب، تجيب على سؤال CNBC عربية..    X",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "أيهما أكثر جاذبية في البورصة المصرية.. الأسهم القيادية أم الصغيرة والمتوسطة؟ رئيسة مجلس إدارة شركة ثري واي لتداول الأوراق المالية، رانيا يعقوب، تجيب على سؤال CNBC عربية.."
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55MzZlVW1RUVRaYkt6ZlZYOUV2MGhZX2hkbm1xMHpLc2dZYklxMU92QXlCb19kc3NQZDhSRWdUeENIb3RNOTQteTF1UFFic1hUUWNpN2IzR280a25YaE1ONVFERmxzTUxSZWhr?oc=5",
-      "title": "أيهما أكثر جاذبية في البورصة المصرية.. الأسهم القيادية أم الصغيرة والمتوسطة؟ رئيسة مجلس إدارة شركة ثري واي لتداول الأوراق المالية، رانيا يعقوب، تجيب على سؤال CNBC عربية.. - X",
-      "date": "Mon, 21 Dec 2026 14:45:00 GMT",
-      "discovered": "2026-12-21T16:38:18.587268+00:00",
-      "excerpt": "أيهما أكثر جاذبية في البورصة المصرية.. الأسهم القيادية أم الصغيرة والمتوسطة؟ رئيسة مجلس إدارة شركة ثري واي لتداول الأوراق المالية، رانيا يعقوب، تجيب على سؤال CNBC عربية..    X",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "أيهما أكثر جاذبية في البورصة المصرية.. الأسهم القيادية أم الصغيرة والمتوسطة؟ رئيسة مجلس إدارة شركة ثري واي لتداول الأوراق المالية، رانيا يعقوب، تجيب على سؤال CNBC عربية.."
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "أصول مصر",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tZk53TkV6YlNFSGFNYzFsMDYtQUdNNXcwVS1FeDdvc3BMbFlDOG1JQmUxZWV0RGZBQlZNZHlJLVc3cEZmbmtLMmZpU0kxNFJvRHc?oc=5",
-      "title": "Allianz Egypt Celebrates the Renovation of One of Qena’s Oldest Basketball Courts Under Its Sports Infrastructure Initiative in Partnership with the Egyptian Basketball Federation - أصول مصر",
-      "date": "Mon, 21 Dec 2026 14:44:42 GMT",
-      "discovered": "2026-12-21T16:38:16.479982+00:00",
-      "excerpt": "Allianz Egypt Celebrates the Renovation of One of Qena’s Oldest Basketball Courts Under Its Sports Infrastructure Initiative in Partnership with the Egyptian Basketball Federation    أصول مصر",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "Allianz Egypt Celebrates the Renovation of One of Qena’s Oldest Basketball Courts Under Its Sports Infrastructure Initiative in Partnership with the Egyptian Basketball Federation"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "أصول مصر",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hN2YxQVdaZkJycWFMMURfRkMxZ01KYXBIYlMwclhPaXBlMDZqYnJMa2daSUREOTNqREJBX01FRFdqX1c4RXVqU2lMNmF3SUFUT1E?oc=5",
-      "title": "QNB Egypt and the European Bank for Reconstruction and Development (EBRD) sign an agreement to Cover the Largest Corporate Sustainable Development Bond Issuance in Local Currency Worth EGP 15 Billion - أصول مصر",
-      "date": "Mon, 21 Dec 2026 14:40:28 GMT",
-      "discovered": "2026-12-21T16:38:16.480002+00:00",
-      "excerpt": "QNB Egypt and the European Bank for Reconstruction and Development (EBRD) sign an agreement to Cover the Largest Corporate Sustainable Development Bond Issuance in Local Currency Worth EGP 15 Billion    أصول مصر",
-      "impact": "غير محدد",
-      "affectedStocks": [
-        {
-          "symbol": "QNBA",
-          "name": "بنك قطر الوطني",
-          "basis": "ذكر في العنوان"
-        }
-      ],
-      "keyPoints": [
-        "QNB Egypt and the European Bank for Reconstruction and Development (EBRD) sign an agreement to Cover the Largest Corporate Sustainable Development Bond Issuance in Local Currency Worth EGP 15 Billion"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRSEs1MkFyX1hRQ1BFaktKWHhVQUtKUEZrdEhKbnhqX2pYcE9wQWJVQkxURDU0QnpYQkk2RFZmZUlESC1aMkMxbmVkVTNtOTlQTDVoRU53?oc=5",
-      "title": "كيف كان أداء الأسهم اليوم 21-12-2026؟ - YouTube",
-      "date": "Mon, 21 Dec 2026 14:40:12 GMT",
-      "discovered": "2026-12-22T10:59:34.562378+00:00",
-      "excerpt": "كيف كان أداء الأسهم اليوم 21-12-2026؟    YouTube",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "كيف كان أداء الأسهم اليوم 21-12-2026؟"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "جريدة البورصة",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SNHpHRnJCTzlmTFB3cklWX1FKR0pfOUlTTjU5dlBIcGpTN1VEc2dVNVNhWWhoZ3h3U0RMYnVtRkdfSFpYRDNPdEloeFVWUDNjOU9acUVR?oc=5",
-      "title": "32 علامة تجارية تشارك فى الدورة الثالثة لقمة «EVs Electrify Egypt 2026» - جريدة البورصة",
-      "date": "Mon, 21 Dec 2026 14:39:34 GMT",
-      "discovered": "2026-12-21T23:15:00.260404+00:00",
-      "excerpt": "32 علامة تجارية تشارك فى الدورة الثالثة لقمة «EVs Electrify Egypt 2026»    جريدة البورصة",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "32 علامة تجارية تشارك فى الدورة الثالثة لقمة «EVs Electrify Egypt 2026»"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SM19qX0tlbTRjM3FRdkFnUlhkYzlqRW56SG44V24wV1JsajF6MFF1a3h6ZUFTa1l0UzIzRG9JOF9PaE1VTEFlekVhanQ4Znd5a05sNnJn?oc=5",
-      "title": "تحليل ما قبل جلسه 22 ديسمبر 2026 - YouTube",
-      "date": "Mon, 21 Dec 2026 14:39:25 GMT",
-      "discovered": "2026-12-21T16:38:18.713665+00:00",
-      "excerpt": "تحليل ما قبل جلسه 22 ديسمبر 2026    YouTube",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "تحليل ما قبل جلسه 22 ديسمبر 2026"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "بوابة الشروق",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc190eEc0WUg4Rll2S1VvUmZKR3EzM2hGUjJOS1BCZ0dJcDB6b0s2dV8xaFRKc0Z2WFpPVVlhYUVORm1OMl9kSjJBUVVHLTh2c1loMHlvUmllX01RQjRjUW9qMEZVczcwQmhkN19oT3cxRFhSdTZUdVRvRkZUY2xqaVpvUklLSUVSZ1RpazJacE94RjZEMFJzWU5yaVJZOGxRczRUZ3NQbw?oc=5",
-      "title": "21 ديسمبر 2026.. تباين أداء البورصات العربية - بوابة الشروق",
-      "date": "Mon, 21 Dec 2026 14:37:40 GMT",
-      "discovered": "2026-12-21T16:38:15.931883+00:00",
-      "excerpt": "21 ديسمبر 2026.. تباين أداء البورصات العربية    بوابة الشروق",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "21 ديسمبر 2026.. تباين أداء البورصات العربية"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "جريدة البورصة",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lQ2ZBVENPNkx4RUEwd1hNLWRmYmRiQ2RMSmZEMGFWQnNnUExXOG1VbzdJbnRRd2FkVjl0RnlzNUFCcGZCUnBaRklUY3hRQThlWW1qMVFR?oc=5",
-      "title": "مصر تستأنف تصدير البرتقال إلى كوريا الجنوبية بعد غياب 20 عامًا - جريدة البورصة",
-      "date": "Mon, 21 Dec 2026 14:34:33 GMT",
-      "discovered": "2026-12-21T23:15:00.260420+00:00",
-      "excerpt": "مصر تستأنف تصدير البرتقال إلى كوريا الجنوبية بعد غياب 20 عامًا    جريدة البورصة",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "مصر تستأنف تصدير البرتقال إلى كوريا الجنوبية بعد غياب 20 عامًا"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLSnZiSzd0LTBZOER0UHM1dzdXNk81dGZvS055dnBsbk1zWVdVWlJTZEt1WjU0RnhRT2E3Z3Npbk5uSFNpLVdXUWxKR2J0X0lJOFEycXNB?oc=5",
-      "title": "الاجتماع الصباحى لجلسة يوم الثلاثاء 22-12-2026 (التحليل الفنى- البورصة المصرية) - YouTube",
-      "date": "Mon, 21 Dec 2026 14:33:14 GMT",
-      "discovered": "2026-12-21T16:38:18.713479+00:00",
-      "excerpt": "الاجتماع الصباحى لجلسة يوم الثلاثاء 22-12-2026 (التحليل الفنى- البورصة المصرية)    YouTube",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "الاجتماع الصباحى لجلسة يوم الثلاثاء 22-12-2026 (التحليل الفنى- البورصة المصرية)"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMimwVBVV95cUxQQUxLek16MmEwTldpeGwzemhxSXJQTDVYbUFfSE5CUW04N3Jvd2FNOUFFRF8wWlczc0M5OXVyWWQzcmJMWnF3a0stS3RuOElXeUxiS1FzbF9CRFdSd1JtVmpGRU9pTVhmZ0lyMUxvY2JNU1AxQW9nd00xVC02bm5IMUt0bjhkY05pRWZ6WXpFSmR5aDhQTC0yeDk3TWF1ZGpseE5KXzE2QVJibW1zbWNGTHFmQzZIYjlXdDdFRjF3aU9tOGdRcDRJNE0wcmZURmpHbTVFaUpuTmhuTnYyVDNkRHlRZ0taNzdxWGI5YWVXbGJfX2Y4Y2tIWGY5Mm9ZWHUtQndobmZsbUhoNjBJRE9Kdk1YRzhJekd2WVd0cHF2OUVoZkp1Q3FyS3VpUDd5a1llMkNJUnN0SXRaMFJSR3R6QmZSUEtsUVRRLUZILWh0ejFKVUVYa2FidWpqRE01dlpWRlU2Vzc2RFNvSkpkOWVXeXdpTmVJbkZLUnZtZlNTbHV5UHhJSlJZRDJXM1ZUa3QzZ0lGbm81WnVwS3dGcmVtREgzY3VmZHNZTFVQWnJKdWZfVVhhYjBGOVBwMzZ4UjJILXJFM2g5YjhPNXFLSnpfVjVwc3pHVy1WSGFnQ19TUzc2T1hxX3BzN2IySXlEZnJoWVpyemVhejFHTm1uXzkwQXhqYlE1ZHp2T3lRdXpiWjd3X0d0NDNtSzMydzd6V3k1LXVRRm1fMUc4RzBvQVBHNGMwSmI3ZnVFcHFLMjJDamFSOUl6MWRBQ3lSdkwxT0w1OGRmQURfSEZPMXpVTnIyNlROVDRHY1ZzSHkyeTBlN2VKczd1RG5FUlNYQnNCVy1TRmFtMlNhWjZEdVBLNmZPMEdfdDZiNFpENlBB?oc=5",
-      "title": "رئيس رابطة تجار السيارات: إطلاق أكبر تجمع دائم للسيارات المستعملة في مصر وبدء استقبال الجمهور 23 ديسمبر\n\nقبل ما تلف على المعارض، اقرأ الكابشن كله واحفظه وشاركه مع من يبحث عن عربية مستعملة، وسيب سؤالك في التعليقات وهنرد عليك، وتابع البورصة المصرية لأخبار السوق أول بأول.\n\nأعلنت شركتا Think Tank وسيارات القرش إطلاق مشروع And drive، الذي يستهدف إقامة أكبر تجمع دائم ومتخصص للسيارات المستعملة في مصر، على أن يبدأ استقبال الجمهور والسيارات المعروضة للبيع يوم الأربعاء 23 ديسمبر داخل Axis Hub بطريق السويس في النزهة بالقاهرة.\n\nالسوق مصمم للاستمرار على مدار العام، بتشغيل أسبوعي من الأربعاء إلى السبت، من 11 صباحًا حتى 11 مساءً، وفق موقعه الرسمي. ويجمع مئات السيارات تحت سقف واحد، مقسمة حسب الماركة، لمعاينة موديلات وفئات مختلفة ومقارنتها قبل الشراء.\n\nولا يقتصر دور السوق على العرض فقط، إذ تخضع السيارات لفحص مسبق قبل طرحها، مع مراجعة المستندات والتأكد من سلامتها، وتوفير فريق متخصص للمبيعات وخيارات تمويل داخل المكان. ويتم تسليم السيارة بعد استيفاء إجراءات التحقق من الأوراق وسداد القيمة، كما يتيح الموقع  - Facebook",
-      "date": "Mon, 21 Dec 2026 14:31:34 GMT",
-      "discovered": "2026-12-21T16:38:18.796072+00:00",
-      "excerpt": "رئيس رابطة تجار السيارات: إطلاق أكبر تجمع دائم للسيارات المستعملة في مصر وبدء استقبال الجمهور 23 ديسمبر\n\nقبل ما تلف على المعارض، اقرأ الكابشن كله واحفظه وشاركه مع من يبحث عن عربية مستعملة، وسيب سؤالك في التعليقات وهنرد عليك، وتابع البورصة المصرية لأخبار السوق أول بأول.\n\nأعلنت شركتا Think Tank وسيارات القرش إطلاق مشروع And drive، الذي يستهدف إقامة أكبر تجمع دائم ومتخصص للسيارات المستعملة في مصر، على أن يبدأ استقبال الجمهور والسيارات المعروضة للبيع يوم الأربعاء 23 ديسمبر داخل Axis Hub بطريق السويس في النزهة بالقاهرة.\n\nالسوق مصمم للاستمرار على مدار العام، بتشغيل أسبوعي من الأربعاء إلى السبت، من 11 صباحًا حتى 11 مساءً، وفق موقعه الرسمي. ويجمع مئات السيارات تحت سقف واحد، مقسمة حسب الماركة، لمعاينة موديلات وفئات مختلفة ومقارنتها قبل الشراء.\n\nولا يقتصر دور السوق على العرض فقط، إذ تخضع السيارات لفحص مسبق قبل طرحها، مع مراجعة المستندات والتأكد من سلامتها، وتوفير فريق متخصص للمبيعات وخيارات تمويل داخل المكان. ويتم تسليم السيارة بعد استيفاء إجراءات التحقق من الأوراق وسداد القيمة، كما يتيح الموقع     Facebook",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "رئيس رابطة تجار السيارات: إطلاق أكبر تجمع دائم للسيارات المستعملة في مصر وبدء استقبال الجمهور 23 ديسمبر\n\nقبل ما تلف على المعارض، اقرأ الكابشن كله واحفظه وشاركه مع من يبحث عن عربية مستعملة، وسيب سؤالك في التعليقات وهنرد عليك، وتابع البورصة المصرية لأخبار السوق أول بأول.\n\nأعلنت شركتا Think Tank وسيارات القرش إطلاق مشروع And drive، الذي يستهدف إقامة أكبر تجمع دائم ومتخصص للسيارات المستعملة في مصر، على أن يبدأ استقبال الجمهور والسيارات المعروضة للبيع يوم الأربعاء 23 ديسمبر داخل Axis Hub بطريق السويس في النزهة بالقاهرة.\n\nالسوق مصمم للاستمرار على مدار العام، بتشغيل أسبوعي من الأربعاء إلى السبت، من 11 صباحًا حتى 11 مساءً، وفق موقعه الرسمي. ويجمع مئات السيارات تحت سقف واحد، مقسمة حسب الماركة، لمعاينة موديلات وفئات مختلفة ومقارنتها قبل الشراء.\n\nولا يقتصر دور السوق على العرض فقط، إذ تخضع السيارات لفحص مسبق قبل طرحها، مع مراجعة المستندات والتأكد من سلامتها، وتوفير فريق متخصص للمبيعات وخيارات تمويل داخل المكان. ويتم تسليم السيارة بعد استيفاء إجراءات التحقق من الأوراق وسداد القيمة، كما يتيح الموقع",
-        "موضوع الخبر: عقود واستثمارات"
-      ],
-      "analysis": "قد يتأثر نمو الإيرادات أو الإنفاق الاستثماري؛ القيمة والتوقيت حاسمان.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "مصر",
-      "source": "الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxQZUp1QzQ3RlN3cUhZYm81X2Z6eFdXSE1kMTRCbGt3R0RQUTc5eUt0c2VYQVNrZWZremQ4WHZaVy00Z3RsLXdpR2VaYlNGd3hBcmphLUtaNTdKejFiX2xLcGN5djhfU0dUMmlzOUVZMUt0c1h3dDl0TFJTV3Q3VGJwZzhWOEI1REpaRk1SX3VtWWpLR3hQZW9jZk4zcEJYT0tTdmw3cWNKZ2thQkN5clBkZUVZby02Q3FKZXhudWVoQ3gzRlNCSGhLNVJJN0V0X2xRd1lHNHAtWlI3RkxJMU9EbDFOX2NIRlBKNUxFNFdOYUg2aEhHeEFsQmwwaXJJMXcwWmFWamFaUXkxLUFKZEFEOUdyWnpmYUdOc3JNT05IdE13TWVWUE51ek1PMl9RTGx4SEU3SU9wS2tHbWV2WG03WGdPSmlBR0lGU1A3U0xCRnJ5aUhzY0Y3Vy1ILVN0R1NNSFpWVnZVSkp0WDBjeGpUN3BqajluNWNVVEJFM1VqaVgyVzNqbWF1X1Bqc2QtRHQzU3pvRDhPTEVENVpwdndpOGpOY3dGVVVpTjE4M214NGhDc2VDSXRyak9FNHpVcHk1UXRFRkliUmVsWW51NGp5WEh1VlkwdDVZTWZpTmh6OUI4QU1fNHpYWHpHUl9DbGxNX2ZBNEpKY2JxOEw3VHpuSS1hNlpLdzB4aGlNZHl0NUJsMVZiVjhaOUNkRFA0d1k5Zm9SU1EwbE9ETnRWR0E?oc=5",
-      "title": "مصر تبدأ جني عوائد محطة الضبعة النووية مطلع 2029 - الشرق الأوسط",
-      "date": "Mon, 21 Dec 2026 14:28:50 GMT",
-      "discovered": "2026-12-21T16:38:15.952180+00:00",
-      "excerpt": "مصر تبدأ جني عوائد محطة الضبعة النووية مطلع 2029    الشرق الأوسط",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "مصر تبدأ جني عوائد محطة الضبعة النووية مطلع 2029"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "مجلة البوصلة الاقتصادية",
-      "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxNdTI2Sy1EdVdQSDV5X2lVTEhhZk9rX0ZKMG1BSVZyUEx5bmFkUWlUOVNvVTBIT1NNRjJxTG5jSEstYWpoOVRmV1NrZC1nQ1JXR1otRGJta0FxMENKQ21rXzRUTno5SWFaTVVBOUVVQ1pSYmFhLW04b0tsTGtjWGVhZ05FdjRoYzhEWnJYTU5iTk56UDRiYy1iVU5vcFJVT2pBRHd0c2pESm94bWItVHU2U2VPdUdnSGVSc1QwNUptWllOZlU5VS0zYXRKcmJnOV9FZGV5WlhsR2xuRXFvNVhkb2pCRkc4aVZKQS1xWDJsck5jXzZVWHdpd1dDVFd3WXM3aVZmTjdoWS12SXhXQWp1R0JxaTJHdlA2WHBhbnUwVTR4bVdVMF9ReXBvNk1uZUxPUTZScmR0VjhXYVo1dkNFSjkxUllSY05rT0N2Uzh4VDZmbno5RVRuS2xiNUtuSi14WlRXREpNOURHQ1JzZFl0Sk9zR0lUb0t0U0ZKNzdlNWoycVVTWTJsaGw2SWpSbFZSVFJZNW9MOWd1TmdVZ01Mc0RwbFFiWG5kbXZMbi1PTzgwOWE4TUdJTHJlMEJtQ0xyZ0JsOFRFc2t0NmcxS0pHVFpCYjBFMl9ON2gwYmlURE9SUU8xYjBBb3JSbndzMUwxcXhMekExR1VVQU1ybzRRcHBPb0tFd3Vyd0Q0UHBqN1F5RUZj?oc=5",
-      "title": "أكثر الأسهم ارتفاعًا وانخفاضًا بالبورصة في جلسة 21 ديسمبر 2026 - مجلة البوصلة الاقتصادية",
-      "date": "Mon, 21 Dec 2026 14:25:38 GMT",
-      "discovered": "2026-12-21T16:38:15.931902+00:00",
-      "excerpt": "أكثر الأسهم ارتفاعًا وانخفاضًا بالبورصة في جلسة 21 ديسمبر 2026    مجلة البوصلة الاقتصادية",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "أكثر الأسهم ارتفاعًا وانخفاضًا بالبورصة في جلسة 21 ديسمبر 2026"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "مصر",
-      "source": "مباشر بنوك مصر",
-      "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxPY0liN0l2Ri14QjdKVFVnOGxXdm1rbjYzZlNsREZZSlUxeXJkSVo2dWFqakF1NHZJX282QTZoUHI2Vmp4ZElhLTZ4YVhDUWJXYVZGN1YxWlBkZUpjQkFPYWFGeExpcEl4U0JmNFVaYzVTNktmeXVSVjNDSmhhZFRlNXV4Wm05Mk4wak4tUUxsSUg5TWt0NXlfLUVidWh6ZTNBWk8zUUw0Y1Z2OXJJY0R6bS1XTE5udjUtLUI5VDVHYmxxdnBLWW5IYUg4bnBja19ZZHpUbmdIajdJVkxNbk1kN3Vaam9WQk51YWRKUkppTkJ5TXJHRWQtejl6eWpSVE1pa0VIZk1ha2ZCMkttbUNseEkybVM4QV9NMG9sSGhFNGxlQ05ONklsbkhVX3pZYktPMzdDUXNCZUR4MDlpd3J0RGE5ZklnT05jaEFCRlB1WXMya1luTVJmNm1menFCcjdpaUNBMHBJZmhIQlB4UFZtUS1mdGFkQUkyaUo5T2h3bHVsMHRxeEFmRGNIT29pZDdhdVowRF9weHVoREI3UmRtTGtmWXhHYkUyS3dISy1qUkI0V3Rpb1hkQnhxT2pEMDAxNGRyTw?oc=5",
-      "title": "بنك QNB مصر يعتزم إصدار سندات تنمية مستدامة بـ 15 مليار جنيه - مباشر بنوك مصر",
-      "date": "Mon, 21 Dec 2026 14:25:12 GMT",
-      "discovered": "2026-12-21T16:38:15.952286+00:00",
-      "excerpt": "بنك QNB مصر يعتزم إصدار سندات تنمية مستدامة بـ 15 مليار جنيه    مباشر بنوك مصر",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "بنك QNB مصر يعتزم إصدار سندات تنمية مستدامة بـ 15 مليار جنيه"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CWTZ3aHVXR3lHeUlUYm54blVoYlFWSTNjTXdzMEx6d2Z6enE1TFFSeGR0eE1vMUVHRVk2aDJYd3BxNHRyYXctY0F4VzUyM0tqWDZsdVRn?oc=5",
-      "title": "نصائح مهمه جدا في البورصة المصرية | ليه البورصة بتنزل ؟ | ايه الفرق بين التصحيح والتريند الهابط ؟ - YouTube",
-      "date": "Mon, 21 Dec 2026 14:24:30 GMT",
-      "discovered": "2026-12-21T23:15:03.297252+00:00",
-      "excerpt": "نصائح مهمه جدا في البورصة المصرية | ليه البورصة بتنزل ؟ | ايه الفرق بين التصحيح والتريند الهابط ؟    YouTube",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "نصائح مهمه جدا في البورصة المصرية | ليه البورصة بتنزل ؟ | ايه الفرق بين التصحيح والتريند الهابط ؟"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "آراب فاينانس",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QM19mVjY0dlNxS0diTDJxUWdOX2JpdGZ2NU12d0p6Mk5wb0JNa0NUWllnMXZtTmN6bm1pby13N2Z0YU5yd1NJUEt0bUllLUdhd0pIZ1h5eHNTVWdpeksyUmJ2RWFRUQ?oc=5",
-      "title": "سعر سهم الشرقية - ايسترن كومباني (EAST) اليوم - آراب فاينانس",
-      "date": "Mon, 21 Dec 2026 14:22:06 GMT",
-      "discovered": "2026-12-21T16:38:16.192967+00:00",
-      "excerpt": "سعر سهم الشرقية - ايسترن كومباني (EAST) اليوم    آراب فاينانس",
-      "impact": "غير محدد",
-      "affectedStocks": [
-        {
-          "symbol": "EAST",
-          "name": "الشرقية للدخان",
-          "basis": "ذكر في العنوان"
-        }
-      ],
-      "keyPoints": [
-        "سعر سهم الشرقية - ايسترن كومباني (EAST) اليوم"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "مصر",
-      "source": "العربية",
-      "url": "https://news.google.com/rss/articles/CBMi4wRBVV95cUxQNUFtSWNmRXZrRXpwYXhsQ29kN3lEdFo4dWJab1ctcGtDaTdabGk4aUhkX2hKTzk2TmpYX040cUdQSHhvb1RVdHVCS3dSZExxM2FxR1NiazBtMWJIUTdpejdMM0RlU0dDWWtyWURYcjY3SVVWSm12TEo5bllkNmFLZHFVUmJYVEsyczJpVGJVcjlzMTd6YUFSem9fenRaRVFBV3FqVV9QS2dMQ1UzekdMbUdiTTh4YTZTSDF0VHQyVW1BNmo1eFpOcE95RDNfdkEzdHBkTm9VU1Zwc2JqLS1hS1lHU3Y2T2EyWVRHamQzYlhqZzM3S2NfdVlBb3NrYW1oRVVwZTBBaG9ZMVNUS3V2eU1zVnh0bHdWS3I1UUhZc09CeGVsSkNla1ZpYU5zOHE2c1JmM21IMXFWY0pDb3l0Y0lyc2EtLTFxZnZqOVpaNmE3b1dKSlRiODRTb1l0S3ZHTDBxOVJna3R2aDBDUzhuQ3dVUjBUMlJNbHlhRVRfXzA5NEJFMnhLQ3NrWUEybno2Wl9lLXl0dkJrMmF6cGFxdlFzcWNyd2gwcXpEQ2FyMHpDZkZLTkx6Vno2UTllYnU2TkNPMXp4Zk9QR3JDbkdsVUJTY3Z2cV9IR21FckVRaS1yME8wcFNQdlUtdmI1QUJZNmZKU1ZGNUJ0TlhUa3BIUVI2d2tISmpPZU1SdWpjY2w2TERFczVHSEtZeDBfTFhtQWYwTEZfWEpNU3lKQVFNcGo0SDljNEI0VEYtd0FieXJPekVpZjRYUXVxVVctMVNpcTdLckJZMGhhQjllMU01SlpDb9IB6ARBVV95cUxNSWRfRTZrSi14VG9BRV9rcGppUHhWcG9TTTNxM2RHb19iaHl6eWpLcDZEbDQxUm9HdUNleWhtVkZvRFJfeEtxLVVzZnlvRGdKR2pweFlwWFNMZ0NlY1RBT2hRZHpYa1BmdDlqZUFtV1JGYUY2N09xX1lxaEs0blpZX3hmOU9Ec3NSWlNzQlRfOW1NdDF1UFFiRHJRbnJ2TlpHQjFDTUdrWndfcUpSbUpKZHhGT0wyYktVV29kX0NoczBfSnVDdWJqTUxEVWljNkYyMl9CYnZYT0Z3QWRMZm1fUzJfdy1lNVFBUlE1ZEhLelB6eDFicC0tTGc4Nlc2VTM0WExZVHBabUdpSnZ5VHNVNVdfUmdrREpCS284bEcwemwxTmZBNlRnTk81dERuMlNRcm0xLWhkR181X01pekhFaG5qaGFIdG1LS21NeTZDRExzUnN5VGI5Z2FLRHhpcGc4Sk40UnlkWHNFRGRJdnh0VEhZWTVJZHcwN1UtWGZSREQzaGFSWktKelBwTkJ6RGpzQXBTTXRuaXlzeUtaQjNmUEtVc0VFTTZyemJyQVFSVFpsYUhYalgyYVgtVlM2M2hIbU1QMTBSc1Z0X2FYNER5MmJEbHhWT1lHOUo5QU5DUWtDZzdmbWRyd01Tdy1EcTFDMjRJVnBQTElpdkw2TlhWWFJqYm5hWUZNUG5ycEFfeHprb05WOHpxRmFSeHdFb2ZJVDExeGxzelNZYU9DR1Zob2JmczhzQ05lSkJzX1IxWEprZWh5N2oyME16Ty1tRFhKRTlwRXBJYi1rZU02ZV94Z255SEJ1VDY3?oc=5",
-      "title": "مصر تودع محمد منير.. جنازة حاشدة من مسجد الشرطة بالشيخ زايد إلى مقابر الأسرة - العربية",
-      "date": "Mon, 21 Dec 2026 14:21:00 GMT",
-      "discovered": "2026-12-21T16:38:15.952089+00:00",
-      "excerpt": "مصر تودع محمد منير.. جنازة حاشدة من مسجد الشرطة بالشيخ زايد إلى مقابر الأسرة    العربية",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "مصر تودع محمد منير.. جنازة حاشدة من مسجد الشرطة بالشيخ زايد إلى مقابر الأسرة"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "جريدة حابي",
-      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNcXpYbTlrM3pCTm5hbU9yVUpoRXFubGlBWkdtX1BUMzg3d1d0dU9JRjA0MVhuejdMekRkb2RPaVBvdm93djE4M0liVkI4MV9PX1ZxT0dOd3hhdGx1a0dFR2IwZW1zMWZCZEVXWWJ0Y1ZZbEZfdkZHX1ZzcG5Da0F1VXBmdkZESFp0SE5sak4xdFhrZlJRZVlGSW4zX2xCc2hoZkhOVlllRVhYbm10OVd3d1pyMzhKRGc3MUhlU213OWV1dllxN2RXNUdxbWZMNDJQS0lJd3lKbllWYnVoNWRHTEJTckpoS0JwcEE4MU5KaGtvS3V1SGVwQUNoNlZQOXlqMU00WHBVbUIxcl9mY2RhX1FuWl9mUmhzUXBCSnZST0I3OEZvMVhETHhZc2lacE1iS2FVX21YR3Y1ZlNWaUR0eVhBbnZ5VjZ6aDBHVWlZTUgxOHlw?oc=5",
-      "title": "بدء التداول على أو جي كابيتال للاستثمارات.. الأربعاء 23 ديسمبر - جريدة حابي",
-      "date": "Mon, 21 Dec 2026 14:20:11 GMT",
-      "discovered": "2026-12-21T16:38:15.931906+00:00",
-      "excerpt": "بدء التداول على أو جي كابيتال للاستثمارات.. الأربعاء 23 ديسمبر    جريدة حابي",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "بدء التداول على أو جي كابيتال للاستثمارات.. الأربعاء 23 ديسمبر",
-        "موضوع الخبر: عقود واستثمارات"
-      ],
-      "analysis": "قد يتأثر نمو الإيرادات أو الإنفاق الاستثماري؛ القيمة والتوقيت حاسمان.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "مباشر",
-      "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxPR2tPVE00VnlWUFpQMHVtci15aEtiSU9hVlpjRzdkSmVzeFZ4NVhEeXNTS0JqeDNGMHF3TmhGaWtuV2VpYlJrM2h6a01DX2h6QWFkRXJOdkNBS2xxN3FObzhMMTdTd2VtS1BWYi1NeTBHWFFSU05UNTZsdlVuOFdxVU1FaWVEcVZleGY1cUl0d3FuQkNvTHpqbXJVbjl5NkhUMWMtTFR3Z2VMMHB5UGFtQm5ORURqUTRUQThYcFBqWWFLdVVMU0ttYVF1RDVFQlJJUG5yZWFsTnFKSWpBLWhYV3p6R2g2YWNjLXNYZ0czdmtHQjVFdjdaTklvdVFoRm1Nc1NZMUF4ZGphQVl1eDB1OFdDODNVM0Z4U3FYUW4wR1lDRGhoMG1PdmpkcnU5VzBsUVZJNFJOLThaT0swejEyVExSSGd5TFo1MHZHWk1oUFF3cjFGZUhDcHBqT3R5OEtLMDJxR0dvUTk0SGRwOWF4S2F0bGhzQTl0N3Q4VWtGS2d6Nnc5c3NVQzJtdXAycnA4akVpQ2VrUTNGendyLVBBbDdVZ1N0VkRMLUdyVGEtM1pLbElxR3E2SnBzWV9JX3hfUXhCbzYtQ3pfMW9vcFdybWhBYTlIR2M4Sk9YclJlUzYzc2ozMXhBQm9sYlJzLXZ1eFZsN3lhQ1kxSV9reUplNTFMemZacVF3TVhOTFNjSHdqbTkzTV80LU5rRDl6YnFHZ1R3UGxURVNVeWxJZUFCamp0UHZMUWtZTUt3?oc=5",
-      "title": "مصر تسرّع تنمية اكتشافات الغاز بالمتوسط بالتعاون مع \"إيني\" و\"شيفرون\" و\"بي بي\" - مباشر",
-      "date": "Mon, 21 Dec 2026 14:19:01 GMT",
-      "discovered": "2026-12-21T23:15:02.442577+00:00",
-      "excerpt": "مصر تسرّع تنمية اكتشافات الغاز بالمتوسط بالتعاون مع \"إيني\" و\"شيفرون\" و\"بي بي\"    مباشر",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "مصر تسرّع تنمية اكتشافات الغاز بالمتوسط بالتعاون مع \"إيني\" و\"شيفرون\" و\"بي بي\""
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "بوابة الشروق",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONzZjNEtwWjI2NlpGY3RWYU52cEwtb0pGczlrbVlJZjhvclRLVFdsQlo1VTRyM2hNWFRHTDI1WkQ3V0ZKQ0FielNJT2NZQ2hRbThKMjdHN1lkUDc0YS1wTmx5T2JNVVF0RHkxWDA3OVdUaEU0S2FWM2M1OHp5MmVTWTViQmVpNUQ5amxHOE5xdkVyRGM1dEtaRlFia2Nqa0RSazFLMFlYMA?oc=5",
-      "title": "مؤشرات البورصة تتباين بنهاية التعاملات والمؤشر الثلاثينى يرتفع بنسبة 0.22% - بوابة الشروق",
-      "date": "Mon, 21 Dec 2026 14:17:26 GMT",
-      "discovered": "2026-12-21T16:38:15.931940+00:00",
-      "excerpt": "مؤشرات البورصة تتباين بنهاية التعاملات والمؤشر الثلاثينى يرتفع بنسبة 0.22%    بوابة الشروق",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "مؤشرات البورصة تتباين بنهاية التعاملات والمؤشر الثلاثينى يرتفع بنسبة 0.22%"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "سي نيوز",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNeVNLNElPNmozOG5FMEh0cEF5R0JIX2dpemVmQUkyNFo0dGZaSW5hb3lqclZUaGktWU1nSWpKemZ6eF9fR2w3ZF9ERWtVWTFOeWVfWlVxYWVreFFYc0s2SW1pMGZCNUlWUTZwN1N3MGc5c2pYWW1xN0F6ZzIyQ0w5djBTVDJKUE5QazlWcDhMOVpmemVqUWtTWjRfdHdMYUdyakRlbmxwbV8zVG5BbWhPSzNzLXZOLVJFM0VEOERmMkFDWktuWDZkRUk4a2pkMjVSd0w4WUhmczlmMzhCb20zTk9MQk9wSm5EbllJSWtsRlNVY1kwZXhpX3lzSEY2SEJFakxfZWpoTjljbXBFbG1CajU1SEFZOFJzRGxvQw?oc=5",
-      "title": "حنان رمسيس: تذبذب مؤشرات البورصة المصرية مستمر وسط ضعف السيولة وترقب الصعود - سي نيوز",
-      "date": "Mon, 21 Dec 2026 14:16:07 GMT",
-      "discovered": "2026-12-21T16:38:15.931925+00:00",
-      "excerpt": "حنان رمسيس: تذبذب مؤشرات البورصة المصرية مستمر وسط ضعف السيولة وترقب الصعود    سي نيوز",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "حنان رمسيس: تذبذب مؤشرات البورصة المصرية مستمر وسط ضعف السيولة وترقب الصعود"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SMVIzZVNYbFFFSlZ1N2g2QWQzZjFoQi1OOGQyd014Q0RjaUFqTHZidTU2UFpFUEtxeDhCcnB6UWRFZGRhMmtoUTVmMHZJbzdYUE5zWg?oc=5",
-      "title": "21 ديسمبر.. كيف أغلقت الأسهم القيادية في البورصة المصرية؟ - YouTube",
-      "date": "Mon, 21 Dec 2026 14:15:20 GMT",
-      "discovered": "2026-12-22T10:59:34.562238+00:00",
-      "excerpt": "21 ديسمبر.. كيف أغلقت الأسهم القيادية في البورصة المصرية؟    YouTube",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "21 ديسمبر.. كيف أغلقت الأسهم القيادية في البورصة المصرية؟"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SMl9CV1RxVFpTUFBoT19tMFFmcTRobHVnb1djd0NHNVYwWVlkWVlUeXRxY1Vjak5GRTFpUmtGby01bUhxcmFVVGJWbFViSDR0M1VVZ1hJTW0yMnRyOWpyNEdQUmx6a0RoTm9V?oc=5",
-      "title": "21 ديسمبر.. كيف أغلقت الأسهم القيادية في البورصة المصرية؟ التفاصيل مع رلى الطراونة - X",
-      "date": "Mon, 21 Dec 2026 14:15:00 GMT",
-      "discovered": "2026-12-21T16:38:18.587195+00:00",
-      "excerpt": "21 ديسمبر.. كيف أغلقت الأسهم القيادية في البورصة المصرية؟ التفاصيل مع رلى الطراونة    X",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "21 ديسمبر.. كيف أغلقت الأسهم القيادية في البورصة المصرية؟ التفاصيل مع رلى الطراونة"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SNTZyVVA5REVwQ25mTmczTDNmMXpaaGdzbGxMVUdVdmtBekVPV1g1a2E2MkxVVndPcWhKOW5pQ2JpX2RJXy1oMm9DN2IySWVXbTQ2QUJ5b2F2dkdYZDM3dg?oc=5",
-      "title": "21 ديسمبر.. كيف أغلقت الأسهم القيادية في البورصة المصرية؟ التفاصيل مع رلى الطراونة - X",
-      "date": "Mon, 21 Dec 2026 14:15:00 GMT",
-      "discovered": "2026-12-21T16:38:18.587250+00:00",
-      "excerpt": "21 ديسمبر.. كيف أغلقت الأسهم القيادية في البورصة المصرية؟ التفاصيل مع رلى الطراونة    X",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "21 ديسمبر.. كيف أغلقت الأسهم القيادية في البورصة المصرية؟ التفاصيل مع رلى الطراونة"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "أموال الغد",
-      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQSlV4N0k1NzZkNlhkYjVxOFJXWFNuSzQ2Ry15ZkRVMDNMZ0NleEhaOUlIb1VaXy1GOWNqVmNNYWZOTVh3OFNqcmlJQl9lLUtudGFRVDJmX2pYOEZGcEFabXNmV05xQjd6eVN6RHlZdHVUbktURjBYQ0lkLUNqYWlsTDhwYlFmSkdHQ3NEdEtXWnBJTHdBMUY4ZUtjU00xcFJ4UTlQVFlJa1pjWFFwUGN0NmN3Y3luYjVfRUVUS1RmMnl6ZzB3bkJFb1plUGhYS3dhUjk3OUtPT1NBeXR4QnBmN1BCRTRFX1Q2RGpYWXFuS281Z216QTROYkszV0Zua2lwOE5FaGp5UWVaTWNGTnFmR2VvVmNWU05INFJoZWFoZUQ0SjJyQUd6VXgwdzFrdDlNaHVDVWxVOXNkUXkzeTRsUjF1NXpsU3RqUzBLOXVEWkxnbmxj?oc=5",
-      "title": "الوكيل يطرح إنشاء فرع لمركز الغرفة الإسلامية لريادة الأعمال بالغرف التجارية - أموال الغد",
-      "date": "Mon, 21 Dec 2026 14:13:18 GMT",
-      "discovered": "2026-12-21T16:38:16.522395+00:00",
-      "excerpt": "الوكيل يطرح إنشاء فرع لمركز الغرفة الإسلامية لريادة الأعمال بالغرف التجارية    أموال الغد",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "الوكيل يطرح إنشاء فرع لمركز الغرفة الإسلامية لريادة الأعمال بالغرف التجارية"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "مصر",
-      "source": "اليوم السابع",
-      "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxOYko2bEs1clE2YzVEVG55MmxFSW0wZThPbmJWb0FaY2lmNHp1cDRpMm9VaFc4ci1oNHZidl9zRUUyV0o4N1dnODR3dS0yY181Y25kZzVSdzNsVFM3eFB1LTY1ZzVlVG5EaVQyU2k3MnpBSU1XQkFvbE9rVUI0TzVDQTFlSlNfWnBMWlg2WFNMOTJfb0xZRWhhYmJIQ0lGbkpSRXFKdnhFZmtNNkFRSzFMRWdSWUw1RXZmLVVKWUtFQkRGWlBWNjNFYTJrZHFFSWxjQmlBQmNYMkYzWGttWG03TnJLTFBNXzdNZ1ExenJ0Y3JCZ24wclV1RlZWVndFeHJOcXpsZGZITEtNbGZHVVc3eXN5TWZWOUZtSHBvZmFHbUxfRV9XRUVRcFRacGd2UDZnZjcyX1ZudmZxQXYzWjR3dmlDRzVHcjZtYzNJbkRWTlVXMERUcmx3NmpDNjM3ZlI2b2lqbTZZSDJOc0RWM2ZGdjdtMWZ5RUxvYWh1VDQ3TnFlUThEbkZ0YWlhT3A2N2JXQlJwcVFZb0Vtc1ZkUHVhLTdGUmp4SDVyY2l0MFg3QnFEUXZZUnZaVnprcUd1VlE5NE1la3NqX3ZvWjZKYTBEZUM0WGMtOEUxR1FaV3Q4YmlpWWVsZmtWb1Y2U0wxY2ZaUllxS0hxWWVjMHlaVHZFOHpYMEpBOEHSAYIEQVVfeXFMUEp6c2FiMFdRZ1BwbE03T0U5X2UxanhkT1RCU2RVVktWTUFVQlVTZUN4UnU0YjJsUVp4Q0tNUEtfQUlqSTZGdjNTZy1MbGEwTndNOS0xT0wxOVJieUVCbHJ3Ny0xRHdrOWZ0bmhVX2ZRUEpzRW9fLUQ3Q1Z2ZEdqa0twSUtxazgwTjVsYktjNHYxaXNCbGtibWRVN3BRN05YNEJJc1FtOGpjTUE2Z2E3U3dsMW5MZjJWRzhCYy1tM1lnYm53RGNoZDdsU0hVVUVUbEpJNmR4V1FOUFdqTnlNWXNWRlF2MTM5aW9FWEw5V25XOHdkWHkySUw0RGZGNnV4bnp2UzhXdEJSRWlyMnl1RW1BYUphREljSU55a3p6a196NzhoMTFhZTh5dXdjcGhzMUt0WHNWcUtMY0ZjYWliU2p5ekNFZlk3X1VwSlpORnNUYkVkSTRSVmRvY2xLU0RYR0JwSEx4Z2hydC1pcXpRUEZmdFk4S00tY0s2eTQwSENaeldLRVN1bGw1cnpsMGlOVDlucnNQX3NIUXZ5SGRKM05qWEpXZ2RuR3pYeUdFc2ZWbEQ2UGNUclF1bkNVTWRjTHF0cEVuUkRzYmY4UWxfOEhjdzBEUTZnMTRJU2h1QmdORjgxRmVkaHh0UmFidGJGN3VNZFJNb2tmWlNDbGZKMWpUQQ?oc=5",
-      "title": "أستاذ علوم سياسية: اتصال السيسي برئيس وزراء إسرائيل يؤكد ثوابت مصر - اليوم السابع",
-      "date": "Mon, 21 Dec 2026 14:12:00 GMT",
-      "discovered": "2026-12-21T16:38:15.952203+00:00",
-      "excerpt": "أستاذ علوم سياسية: اتصال السيسي برئيس وزراء إسرائيل يؤكد ثوابت مصر    اليوم السابع",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "أستاذ علوم سياسية: اتصال السيسي برئيس وزراء إسرائيل يؤكد ثوابت مصر"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "جريدة البورصة",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoYzBwTmdRQktqRTRnV3EtRHVCR0g2LVlHcFFJcDQ1X3FOcUJBX09BN3QzbGpVaVUydEhiSUllSzFtV3o2WWdabkxQdlE4MnBqVVQ4T0JR?oc=5",
-      "title": "سعر الدولار في مصر اليوم الاثنين 21/12/2026.. تراجع بختام التعاملات - جريدة البورصة",
-      "date": "Mon, 21 Dec 2026 14:09:28 GMT",
-      "discovered": "2026-12-22T03:56:58.094525+00:00",
-      "excerpt": "سعر الدولار في مصر اليوم الاثنين 21/12/2026.. تراجع بختام التعاملات    جريدة البورصة",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "سعر الدولار في مصر اليوم الاثنين 21/12/2026.. تراجع بختام التعاملات"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "جريدة البورصة",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1obklDWEZfb0VLUXVaRnNsanlLMTdzY0FCTTR6aWFQWlRTVlp1NnB6ZzBsLUZUZ1dfWHBERXVqUjJXYWdJNk9aa2Q3QTd4TDhSZnNaNDdn?oc=5",
-      "title": "مصر تبحث التعاون مع \"سكاتك\" النرويجية في مشروعات تحلية المياه - جريدة البورصة",
-      "date": "Mon, 21 Dec 2026 14:09:28 GMT",
-      "discovered": "2026-12-22T03:56:58.094514+00:00",
-      "excerpt": "مصر تبحث التعاون مع \"سكاتك\" النرويجية في مشروعات تحلية المياه    جريدة البورصة",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "مصر تبحث التعاون مع \"سكاتك\" النرويجية في مشروعات تحلية المياه",
-        "موضوع الخبر: عقود واستثمارات"
-      ],
-      "analysis": "قد يتأثر نمو الإيرادات أو الإنفاق الاستثماري؛ القيمة والتوقيت حاسمان.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "مصر",
-      "source": "الهيئة الوطنية للإعلام",
-      "url": "https://news.google.com/rss/articles/CBMigwVBVV95cUxQai10S1FORFRpVTYxeHdYYzJqSE9jZEU0QlhPVW43ZzQ3UXUxcmRWS1R2UXJmbHo2Z0lrc1BCa3FzOE1rUFZ5V091eXJlc0hLRHhHZXFBOUZqQjQycVh3Qk5iMHJTUzVpcVFUdkJudmJhYVJLcV81dXVvQ2taVVlPbGFRQ1lfNE5Lc0RPUDliU01tT1oyQ015ZnVwVzk2elY0ZkdYYlFZNDJFZkhSMHNJalNKVmJndDVuTk03MUZQYnlCV09uSGRPXzk1X3dKYjdIaVppdEdoeGt3TXYxZTZySDkwdzE2ZmJIR3ZPREV1dVlYazBRMlozNUxPaE9ab245NmRraWc5cHdaSVlyU3ljNk04WkM3TTBjcXFJN1JPbVg2OXNSa3FwLV9BS0psMHlrQkdTUk5scXBJQnpIeE4wbVFGNERZSGdoNUVjcWlKZkJfdVVqNW1JS0xJWGhXQVVtY1lQZFlucHI1N2x0M2o0WFlmaUVvUE9rZXlEOGlLblgtVGVQbnZfUWtPaS02QVdWWVVOc3NQMmFpRzZLMUV3U1BsNVBZeWJmRkJieG5XN1ozMjJNZE4yX0wyeUtSdFE5U05TTWh4cGZnMG1WQjg5ZFo5aWdHa2tnbTNHYlhSTWRlTTByc1ZkZWhtNVdLWUJ3ZGtkOU12b2x0dFpKM2M3X25FVVFJcUJ4TnhnQVN6ck9PbGZPclZ6YnBiYU9jbjIxa1lNZVA5ZU5kdUxKYU5IV005OFZJam5UaVhabk9mWTA2enM5cTlFUFNuS0RRMWpDMWRtZVFPbk9KNkpnQ1dZZVU3QzdCMGd0Vzh4VTdiMVl3cEpHUnFkWWRlUUk3MzE2WnRz?oc=5",
-      "title": "وزير الخارجية يستعرض مع وفد البرلمان الأوروبي جهود مصر لتهدئة الأوضاع بالمنطقة - الهيئة الوطنية للإعلام",
-      "date": "Mon, 21 Dec 2026 14:09:00 GMT",
-      "discovered": "2026-12-21T16:38:15.952222+00:00",
-      "excerpt": "وزير الخارجية يستعرض مع وفد البرلمان الأوروبي جهود مصر لتهدئة الأوضاع بالمنطقة    الهيئة الوطنية للإعلام",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "وزير الخارجية يستعرض مع وفد البرلمان الأوروبي جهود مصر لتهدئة الأوضاع بالمنطقة"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "مصر",
-      "source": "اليوم السابع",
-      "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxOTS1iSE1wV3RxdTl0YURpSTB5VG9tM3QxWldsTjVINVNyYVhHWlJ6U2R0ek95VHRsS1FXM2g2SVZycnBGQUNuMGJpTktZREtGZWxRQTl3MXI2TDlxUDBPRXRpakJWNFU4YjJnMTZZc2xxVF8zcVZnYUNVdmdRMU95SUJINVM0WVBQaUExMzJqRFpMcnMzOUZXLXdnaEw5Njk3dU15ODFmQnh6ZWF4cDE2aU92QjQ4U1FDLXBnQ3liSFZrRWpIVGVUTUVqX3RFbjZRU1hUc0RSWllVdTNpVFdqT3VTZzRRZWZiak9PZEh6SXRiV3NpYmhENjhTT2gyX0xFb1pkSmQxXzN2c2E3dWpmakdDUDJ2Nk1CSEhOWnBEWlBiUGhUTVExSklyZWgxblhQMjdpcnJ2eXJsODJib2NDd3I2dW8zdzBzVmNmaG9uM3J4eTBQNjBhS1V1clM0WjhYMnFFQmxGVFB6MEVzM09qNTBJaHpYNUtSWlFGSG53cjFISmktX3lXZGZTdXY3c1BTSmtmNNIBjwNBVV95cUxNX2U1bDRYamhIaDZ0WWJmT1dBdUtOQ2VKVklvU29MT1RLQ01LSkw3Nm1PS2c3WWk0UDg4cF9RR1ZJc2c2T3pzMzA0cTdTcE9tSkhZbXA3bWNhTnNrX3I2MzNHbHh4Y0xfZHg0N0thRHhWT2xKZ09TOV9XUkNuZU44Q1VCOXdrdlFqSl9ub0xJWjliS1VZcHV1Q3Y3VEp3dmltSkZZZnFkNUVIT1hKbTBVYkw1QXB4WGhiU2w5U3piYUpEZ3F6eHE3bWRueGdLWkpnR3k2NTN1YS1NM1NjYzUwN0lZeGltRjA3WXlSbFkxZTVQX0oxSHVyY0tEQU01aGpoTlQ3aUNaM2lyODQtU1VlYk5fOHhwWUFqb2VBT0gwWDdkalJHYkhzMXJRSHN6YldIZm1hZ254aUtOalNiT2dxTDA4SWFZRW5CTlc0MTVfV00xS3lha0VaWUFINFFZeFV4akduT0pJYWdIRmVmVnlrdG0tWkJFZ2VjVDNvUGJSTHBGTUF2YjYzdlV4LTVSZlE?oc=5",
-      "title": "الاتحاد الأوروبي في مصر ينعى الفنان محمد منير - اليوم السابع",
-      "date": "Mon, 21 Dec 2026 14:04:00 GMT",
-      "discovered": "2026-12-21T16:38:15.952277+00:00",
-      "excerpt": "الاتحاد الأوروبي في مصر ينعى الفنان محمد منير    اليوم السابع",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "الاتحاد الأوروبي في مصر ينعى الفنان محمد منير"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "بوابة بلوم",
-      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOb0JqVVptRVJZQjZHZFI1NFZnUFUwc1VJa3RodGc0NVktSm1kOENTekNERUZ1QkV4VGtqRlJPRWd3TTNuakNYU3B2NEpxSTc5cEh3SG8xdkNTWHFla0ZMOGNuLVA0Tk1sbk00OXBvUzFmajRRVUtQaDU4OEU3ZkNaSlFEOVRvMUZsRXBsUVd5bFZKcmR1djh5ZGlqczNtcUR3OWI3YVFPOTFuMFAwTUJIeV83WW1FZFpVTTFrODY0ZVJFTVpKWEV2SXBuby1weEhxdnptSk9YdU5GOGZoVDAxam9YTHFVb01wcjJybHd6NzU1NF9mZTUybV8wSnNlZ0VVNFh5MHkyT1RhOWwtSDZmWTZ3NUdxTUZBbmdaZ2NnWHA2UTIzaUhodEVha2ZwZDlTbWJmWmJWeEZIME0zZjk1QWFBd29MZVFkR3ZZSnMxbXAwWWdyWU51LWxnMHNYTXBhM2kyYVFIOE95Q3MzX2c?oc=5",
-      "title": "مصر تدرس تحويل البورصة إلى شركة مساهمة تمهيداً لطرح أسهمها بسوق المال - بوابة بلوم",
-      "date": "Mon, 21 Dec 2026 14:03:13 GMT",
-      "discovered": "2026-12-21T16:38:15.931996+00:00",
-      "excerpt": "مصر تدرس تحويل البورصة إلى شركة مساهمة تمهيداً لطرح أسهمها بسوق المال    بوابة بلوم",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "مصر تدرس تحويل البورصة إلى شركة مساهمة تمهيداً لطرح أسهمها بسوق المال"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "تحيا مصر",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1YjRLQ1BrUjBGUUZZTGtRQTAwZkRaUEFtdVNEOFRsN2Q3ZnZRUmlhVG81Yk01eF9lRlhZUjE5Ykc2MXdEUVA2eQ?oc=5",
-      "title": "تباين مؤشرات البورصة المصرية بختام تعاملات الاثنين.. «إيجي إكس 30» يرتفع 0.22% - تحيا مصر",
-      "date": "Mon, 21 Dec 2026 14:00:23 GMT",
-      "discovered": "2026-12-22T03:57:00.506120+00:00",
-      "excerpt": "تباين مؤشرات البورصة المصرية بختام تعاملات الاثنين.. «إيجي إكس 30» يرتفع 0.22%    تحيا مصر",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "تباين مؤشرات البورصة المصرية بختام تعاملات الاثنين.. «إيجي إكس 30» يرتفع 0.22%"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "مصر",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPNkdOZXdYQjYzcHVQY050cFprZUhBaG10VjdhTnhxWDZuLVBjOEg2a1NFNVNiT3ZWamx0V2RKQ2N6YnlZZ3VGYTM1T2xXb2RoYmdWZ0M2UjJKUURPSk85dThiaWpMZWY5eGt2aXN6ZGhCa3NNcUxaY2VXS3BYR2lIXzZJbHRmOUJkRzlQUjJKN25XQjFSb1ZnaDQwR1JrRE1rYWVCQkQ5VVdZR3FwdHR6UFZkNXc2QWhud1NCUFAxcjdSa1V6bHBEd3VPT1plR1VONGZiU3psX1NvLTNKdjMtOHZVdDRKQk1JYkpfa2x0R1JqYzVuQmI4MEFBczNRWmdjVzRGYXIydDZ1NDhsTnZUS01RNi1PWEI1YjZiOTFpVE94OGJkMGQ2SEFUbXpuemctRHdVY0RSY2NUdnhPcS16WjhOeTR2X1pSXzVNZm80MjhmXy0wZ0RwQzl3?oc=5",
-      "title": "مصر تعلن كشفا أثريا جديدا في سقارة بالتعاون مع جامعة مصر للعلوم والتكنولوجيا - الجزيرة نت",
-      "date": "Mon, 21 Dec 2026 13:58:05 GMT",
-      "discovered": "2026-12-21T16:38:15.952113+00:00",
-      "excerpt": "مصر تعلن كشفا أثريا جديدا في سقارة بالتعاون مع جامعة مصر للعلوم والتكنولوجيا    الجزيرة نت",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "مصر تعلن كشفا أثريا جديدا في سقارة بالتعاون مع جامعة مصر للعلوم والتكنولوجيا"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "جريدة المال",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTnoxdHgzZWlNcUQ1TW91VEF6Nk8yVWdVa3l5ZVdCTWJjZldldmtoV1BkZUdPWmQxRzVkVW40UUdnQVJ0MERZR1JYQjZ3aGppU2ZBYUZ4UG5jU2VZWlZ6YUZMSkpTdzNpMmh3ZG16ekp0R0NUbW15YVkzdzAzc3NiWkZiNkdJajJ6R1N5cHZDc0U1X1gzdmVwUVRkVlc1RXo2Tk51TkNiNFNsVFRNWE9HUmppRjBuLWtFVHVWdjVJZzJ6QUV1Wm9zdk1NZG5pRmpCS0hzd0M2dzkzQWR3Y0VSRzh0TE8zRDVLaXJua09YamNvX0NuOVpTSGdDSU4wZjJwNDF6SXV5YUM?oc=5",
-      "title": "سعر الدولار اليوم الاثنين 21-12-2026 في البنوك المصرية بختام التعاملات - جريدة المال",
-      "date": "Mon, 21 Dec 2026 13:57:24 GMT",
-      "discovered": "2026-12-21T16:38:16.141725+00:00",
-      "excerpt": "سعر الدولار اليوم الاثنين 21-12-2026 في البنوك المصرية بختام التعاملات    جريدة المال",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "سعر الدولار اليوم الاثنين 21-12-2026 في البنوك المصرية بختام التعاملات"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "بوابة دار الهلال",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqWTRMR1EtSXJpQUpMd2thbmJ1NzgtVU1rSjFzdnAzdTJNSHNEalB4clMtWmFNeHpvZ3FoTndfQWFpYWpFSkx5c21DU1NuMTRFQnc?oc=5",
-      "title": "تباين مؤشرات البورصة المصرية بختام تعاملات اليوم.. إيجي إكس 30 يرتفع 0.22% - بوابة دار الهلال",
-      "date": "Mon, 21 Dec 2026 13:56:14 GMT",
-      "discovered": "2026-12-21T16:38:15.931857+00:00",
-      "excerpt": "تباين مؤشرات البورصة المصرية بختام تعاملات اليوم.. إيجي إكس 30 يرتفع 0.22%    بوابة دار الهلال",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "تباين مؤشرات البورصة المصرية بختام تعاملات اليوم.. إيجي إكس 30 يرتفع 0.22%"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "آراب فاينانس",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jSGN4YmplLVVBcHhkakJiOWQteVB0SVBpQUZOVlN1RlYxRGxnNlJ0emZzOFc3TnVsdDM2YzNiTEVRdFB1TWRIT2xYcUZVcEJhSUJPVjAzN1lFVUtCLTh2ZU9SUU5HZw?oc=5",
-      "title": "سعر سهم فيركيم مصر للاسمدة والكيماويات (FERC) اليوم - آراب فاينانس",
-      "date": "Mon, 21 Dec 2026 13:52:11 GMT",
-      "discovered": "2026-12-23T02:55:07.050242+00:00",
-      "excerpt": "سعر سهم فيركيم مصر للاسمدة والكيماويات (FERC) اليوم    آراب فاينانس",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "سعر سهم فيركيم مصر للاسمدة والكيماويات (FERC) اليوم"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "النمسا",
-      "source": "ORF Wien",
-      "url": "https://wien.orf.at/stories/3384635/",
-      "title": "Festnahme nach Angriff mit Machete",
-      "date": "Mon, 21 Dec 2026 13:50:46 +0000",
-      "discovered": "2026-12-21T16:38:16.665102+00:00",
-      "excerpt": "Jener 15-Jährige, der Samstagabend in Favoriten auf einen Zwölfjährigen vermutlich mit einer Machete losgegangen sein soll, konnte festgenommen werden. Der Jugendliche wurde bei einer Verwandten in Liesing ausgeforscht.",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "Festnahme nach Angriff mit Machete"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "مصر",
-      "source": "الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNMkNWMl9XcHpvajVVbGtiTk53S2dkbWhyMDYwTTVnOG5oaVA2LUJvYTBiVWlWWWlaVkZQMlBGbncxSWljQU05Zmg0bDlzd210SF9zZmlWaklVMmp0NEM2NFVDVnQ2dV9UdXQ2RWU5VFlvVTZQZUlXXzJyTXlOelppZkROZFhSaU56OTJZbzhzYzBRSzkzVFdxZk5QdlhKaHU3X21xRldRWmRaWTREOWZjUVhTdHo0WFViMmZ6X0pnTnYwc0YzTlpjY0UxUnpBdHRra1R1d3RXM3lfUDhlSHJDNUhSYUZFeloyQXphZm5VYWN0MjFHMzNTYno4ekQ2WWtoNWh5U2FJd0xEVkRsbGduSEhxcWtlbnMxdVctczU1Uk9MV01KQVBmM0U0MjFSa25ORlZaeUNpYWxHZGVwX1QxTDd5NXJhMGZfbEsyVHdB?oc=5",
-      "title": "مصر تطلق أكبر مسح لاستكشاف النفط والغاز في شرق المتوسط - الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
-      "date": "Mon, 21 Dec 2026 13:50:39 GMT",
-      "discovered": "2026-12-21T16:38:15.952175+00:00",
-      "excerpt": "مصر تطلق أكبر مسح لاستكشاف النفط والغاز في شرق المتوسط    الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "مصر تطلق أكبر مسح لاستكشاف النفط والغاز في شرق المتوسط - الطاقة"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "أموال الغد",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOeGotWFhNSW5xb0U1cy1Rbk1wZTdJbDJ5cXRoZDRLRnZJcE1tdUcwZVlJZDFVTU5qeU8zdVpLMGhxRmtIRWtVMmdHOGRDQlNUOVZ4VnlmNlBzM0hFS1ZNcmFJV2d3OVcybGZURndOTUZ5dkxrMHY4M1B0WTFjQlJ0bTY4MURYbVpiUTc0VEFOZXVwSkhYQTF4eE9saFVJQ0xNVm1QaUJ3YTJnNzVQSUJmMHRXSXlKdGJwLWtMZEdGaklwWXhQblZfcUMtbGY0bUpGb09XVnBPUjBtWXZmS0tVZmU4THFHNlZMd05PSkc4N3JiZFJwYXpPbEF3cGVKNnlUSWRqdmpwLTVtQWNNWXZpd0Iwa3pGTkpBT0Z5Y3FjcDQ3Mm1yN0hDYTh3aDRVTTdPNHpfWUpQQjh6RHNGLWhVSFFB?oc=5",
-      "title": "«منتدى الخمسين» يختتم البرنامج التدريبي لقمة المرأة المصرية بالتعاون مع وزارة الاتصالات - أموال الغد",
-      "date": "Mon, 21 Dec 2026 13:47:34 GMT",
-      "discovered": "2026-12-21T16:38:16.522284+00:00",
-      "excerpt": "«منتدى الخمسين» يختتم البرنامج التدريبي لقمة المرأة المصرية بالتعاون مع وزارة الاتصالات    أموال الغد",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "«منتدى الخمسين» يختتم البرنامج التدريبي لقمة المرأة المصرية بالتعاون مع وزارة الاتصالات"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "جريدة حابي",
-      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPSmlkSElPd2pMZklDczVreS1wY3BOMV8zVnZfa3BPQkxTVWMwR1ZzS0xCenAyaFNaRlhBeFEwYlcwaHBkMWF1eXZVUGRPQmFLaHFvM1B1d040RVZFRDZHcGpWWTNCQ3R3a0VJSG5MTjROaF94Y0piZnJmWVBaVUxPMlFTVUxKall3bGJhM2EySG95TW52eWxkU1pqN3o1aG1iOVdZT0FXeFowMjY3LURxMFFHMk9DX3JNblljeDZ3QV9sUmxRRzBRblpIYVB1YUp4TmhjLXdSazg2X1dmdEJmenRzZm5LOXNJTHp5TkREZnJNdldLU1JIbjlBTlQyMWhvN28wQldYYUZzaUNxeGJWQk43S3ZyZlFDMThLaHlHQTRCZ1FESEN1Q1FjbDhMZjUyNGdPM1dfNEZubWcxak0wSDgtT1Q3aHNOUHcwaV9yNDZwbE5fUEM4?oc=5",
-      "title": "الدولار ينخفض 16 قرشًا ويتراجع دون مستوى 54 جنيهًا بختام التعاملات - جريدة حابي",
-      "date": "Mon, 21 Dec 2026 13:47:32 GMT",
-      "discovered": "2026-12-22T10:59:32.255025+00:00",
-      "excerpt": "الدولار ينخفض 16 قرشًا ويتراجع دون مستوى 54 جنيهًا بختام التعاملات    جريدة حابي",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "الدولار ينخفض 16 قرشًا ويتراجع دون مستوى 54 جنيهًا بختام التعاملات"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "مصر",
-      "source": "العربية",
-      "url": "https://news.google.com/rss/articles/CBMihwVBVV95cUxPQWxqRkt1cTl6QkNrV0x0SVRJX1NpZzBWZHF5eEwwc1pveVdXdG5XSWlWZGNqYkl1RU9xMTVyT1lCRGk4WkhMdXJtdDlqNmRhVDRvLXNKTVF4Sm9qVzVmOFdKZ2ZNWnA2M0FVQS1HYzNiS1lDZERkMFpDZXNvbXRRNjlnaHdjcEVpX3dfT2RNUlZsWExBckdzQlhLRldkeHFGZm1vZWlJWTZ2TFBrbENnZ2RFVDNYaXlnWmduZ0lJNUp0N0JRVU5nVVA0WWVkWTg5cU5GWGN5N1JmWEpQa3hTNWphVEZsWk9vM1RhMWdsMm8xVmxSTlBQaDZNTGtZQzZ4eFUzRU83WUJWQXlQZmppUXdOTG90QUM2empEZjdPMzQ2dTZEOW5leFlTR09GSEp5a3J0TUliSmtfcDRvQm15aVd1YkloR2RZZG9mQXlXUXRJTGRQTjdUdjc2UmdRQ2ZCX3dtZmNMRWJ2VnBfMEo5RFRhTzRIZUVWd3pFM1MybmpNZ1BXaGxWa2xoUDRtWGtHSjVjYUQ0T1BXdEFRWTdRTU8xdURMT05POFFybWFPcmpvb0Q5NlA5WGFYeTE4MUNuZzRCRzFCckZyUy1HSVlZa2dyZFhKZHBOUTJsQzR1bS1CTUpDREtaVGRuTWtoNTdvWEMxNEV0d2lvUWxHR2xEbGZ1b3YzYUI3ZmRFLWJKQkk1QjBZbFNRajFuWHM2THNrZDdTY2xvcFBYX3NKMEdhcnE3VVU4U1RWdzFvT2hSWWNnMThXeGtOb2RiU1BjaHlLbldGNDFnVEgxTU1pc2taVndJZU4zNFBvRHROVnNabzF4SU1xekV0RUc3a08zdldGVGpjTkd6c9IBjAVBVV95cUxNWXpNRmYzdk1xZHBYOFlZZTBtWVdFQ3lLeWM3YXROTjJMdDY5anJHTzIwNGtWejNhYUlTdTIza0taNlhtd3NxTnlZcEYxa3paUUlLdy1aVmE3aTZSQ2V6T0tWRkdpVGlKTlVMMDNnTUlNenBndWJuU0JVUlU4eWNPN1c1bUR2RFgyR0RYSWVLRHBhaDdMNGs5YXptTWpkbUtmM0FMdDBMb2pvdmstVEFETVNKNENFTkRaTHNMS0JRUldvQlFnUmRtYVQyb2NEVkVBU2x3VDNCVkdPbHRnMWhMTG40aE5MT28xOWZudE9qZU4xUTdPQWJad0dGVElhcjBwQW9XZHFTRTZwZWxnZ2dnZGZrNUt6SnFQSmNMZFA3YXFSYzVpOUt6c0xCTThUakloTmtSbFc3REt6c3ZNZDdrVlU2Nm1CY19zd3RRWFNvdzZwU3JQT2lXX0VFNHpabTAtMHhHRmcyU0k3YlN1N2diYl9YNTg3eWtYMEhGcWppdEx1b3JCUUp3YWtCako4czc4NmpuZnVqT2VENFVvcnFmTjY3XzNsR2loVHJPRkVROUgwVU5oa0RvNkN4Nk1zckloaGozOTBYZFVQX2tnbUF3bUxNb3dBOENyMVh2MHRGSE9GVEZRRG1YTkRVUm9weTczU0cyWVFESnVCWjd3dWVOT2lzNDJ2VVpWWEducmh6SlZOV0NIX0RRR0h2Yk5IZGk0TGpDUWVtQVExU3lnU3FCbFUwdF9wWnc4ZUhnRTljX0ZZRUY2MjI0VWNrdGc0bUJNUGxGeHdBQ0xMUm81R0dyYjNBYk10eDF1Mmc3ajVkYURFc0x6RHA3ajB3dV9tX1Z3VXdIeWxSRm5sQVBZ?oc=5",
-      "title": "متحور بيريجوف يثير مخاوف المصريين.. الصحة تكشف حقيقة الإصابات التنفسية الحالية - العربية",
-      "date": "Mon, 21 Dec 2026 13:47:31 GMT",
-      "discovered": "2026-12-21T16:38:15.952262+00:00",
-      "excerpt": "متحور بيريجوف يثير مخاوف المصريين.. الصحة تكشف حقيقة الإصابات التنفسية الحالية    العربية",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "متحور بيريجوف يثير مخاوف المصريين.. الصحة تكشف حقيقة الإصابات التنفسية الحالية"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "الهيئة الوطنية للإعلام",
-      "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxNTHZ1bUhKM3daa3BuRFUza3kyaWFtRXplZl9ycmV2eHBnSXd1SFI0d1lyMGVyMC1XeVNYd241QV9DTHdKQWxhZVhXMDBMM0lQeVhXb1plcllpalRxWUdJaXUwUFZzUTUxb2tkRTVMeVc1SlBMSHE3RW5uQ2Fhc3JCZWpTR2tUaUlLbktuSGMycGFkak8zWmtiU2N5cEFIbnE4UURVMndkd0ppV1RBQlBUaW5Kd3F1dl9iMnZnY3JCaUtXZW5IWUdnLWRwbWc1RWdmTmMyZGRYMUlJcG1QamVMTXdxYXY5ejM0empOaDBDZXlPY2RhOU1GNFRiTkpJU1ZGUVNtTDZkZ3E3b0VRUGJuenlyck9Ic3FLd0QzbGE5LUN6UURCRUNtUzNIZW52eVozUDZSeEZ0NTVXNmlHemlNRndnNVNtWW9RQmxNOHRDZDlKbDNZMTZtM0taX3lvekhHZVh4MlplOWplb0EwamtIbWVZdXZ0TEh0QXZmemw5T0pudGZXOFEydEtMaGtOSnNkVW5NU2x6RjlKQVpQbzltSGo4TzNtYUZhUXRsWEZVZzMwT2NRMm9UTw?oc=5",
-      "title": "أداء متباين بمؤشرات البورصة في ختام تعاملات اليوم - الهيئة الوطنية للإعلام",
-      "date": "Mon, 21 Dec 2026 13:47:00 GMT",
-      "discovered": "2026-12-21T16:38:15.931775+00:00",
-      "excerpt": "أداء متباين بمؤشرات البورصة في ختام تعاملات اليوم    الهيئة الوطنية للإعلام",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "أداء متباين بمؤشرات البورصة في ختام تعاملات اليوم"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "آراب فاينانس",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aRjlZeUNJZUx2YWMxVWxRLVlGXzRFbF9EQnFwQ2FPYnF2UHVWTUVQdlBHYWVFMWdEdS03Q2JPZWpUR1JWR3lwbmdMOHhmaEQ4X0IzcTlMSG1JeGhMY2FodzNpWk80UQ?oc=5",
-      "title": "سعر سهم الوادى العالمية للاستثمار و التنمية (ELWA) اليوم - آراب فاينانس",
-      "date": "Mon, 21 Dec 2026 13:46:54 GMT",
-      "discovered": "2026-12-22T10:59:32.084695+00:00",
-      "excerpt": "سعر سهم الوادى العالمية للاستثمار و التنمية (ELWA) اليوم    آراب فاينانس",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "سعر سهم الوادى العالمية للاستثمار و التنمية (ELWA) اليوم",
-        "موضوع الخبر: عقود واستثمارات"
-      ],
-      "analysis": "قد يتأثر نمو الإيرادات أو الإنفاق الاستثماري؛ القيمة والتوقيت حاسمان.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "جريدة البورصة",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NNFB4OHUyVjlDSkNPdjZsMHN3Y0x2MmZzZXFDQ0d5aHZyUm5MaFhla2ZmVTlhWk4zQ2hWc0JCekxBNHBXMzJQclFZSzdzOGRoNkhkRGZR?oc=5",
-      "title": "«الرازي للأدوية» تدرس إنشاء مصنع في ليبيا باستثمارات 6 ملايين دولار - جريدة البورصة",
-      "date": "Mon, 21 Dec 2026 13:44:23 GMT",
-      "discovered": "2026-12-21T23:15:00.260424+00:00",
-      "excerpt": "«الرازي للأدوية» تدرس إنشاء مصنع في ليبيا باستثمارات 6 ملايين دولار    جريدة البورصة",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "«الرازي للأدوية» تدرس إنشاء مصنع في ليبيا باستثمارات 6 ملايين دولار",
-        "موضوع الخبر: عقود واستثمارات"
-      ],
-      "analysis": "قد يتأثر نمو الإيرادات أو الإنفاق الاستثماري؛ القيمة والتوقيت حاسمان.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYNGtpNWdEQ2pPS1pjSkZYaFdkZ1d1ZHd2NGxZcHgwWEVaUmdOYWk3VDZNX29GTTVHdUNQWnlMM2ptWk9uRmxScmJ6ZnFacHcyOGpvWmV3?oc=5",
-      "title": "انا والسلطان ابراهيموفيتش في الديفجن🤯ثنائية التاريخ🔥 |efootbal 2027 - YouTube",
-      "date": "Mon, 21 Dec 2026 13:43:09 GMT",
-      "discovered": "2026-12-22T10:59:34.562189+00:00",
-      "excerpt": "انا والسلطان ابراهيموفيتش في الديفجن🤯ثنائية التاريخ🔥 |efootbal 2027    YouTube",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "انا والسلطان ابراهيموفيتش في الديفجن🤯ثنائية التاريخ🔥 |efootbal 2027"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "مصر",
-      "source": "صحيفة الخليج",
-      "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxQNmpfQXBRcjNHLVN6c0JuNzNhZHZVdl9McjhIM2kzanB0MEVqS25qbE5JQmRBam5sSHBHZUVSUUJHWHdrZ19xMG1uQ3VwVDd5dEZjMDBubGh0Smo4UFY3ZFRPUlFwRU1UT0NWV05Na0hPN3Z4cTlnXy10SDg3QVZBR2lEb2tLYXVMeGljd2o5T3Z3QzJUNWNtLVRwdDZwbDZMYk5waG5ranRpY1Eyc2ZKUVIwb3NwU2JYYVJJakF0bkZzOFktNjZydkNvNVk4TzV4S1YwTExQeEFIamp4NUJ4M3BrY3I4azVyaDZoWDBGa01OMElkTUVrV2d0czFKRlV5NG9CajZjVzAwbVo4ak9xaWR6RWwxcjdYaVYxeWJXcjE5MzVxb2VIMDdqMDkzcENSRmVwMDFNaW1UbGhWaUYtQTdtYzB1bFBmRE9CYlNrMXlfNGpnNEV3R0lMcGV0cGlrX1BqT2drVWp4VEQ5RldmSnU5SFh5Ynh1ekhIcHU5WG1ZVVlwbmMzQ0xteWR3SUxGREJDcDdTVm9oaVBqV3FOSUVHcUh3b1c4R05CanNiVnJFcThHUnMzMS13WWFqWDdONGRDMHpKZDlBa2VyZ2xGQkJWZHBOM2NTUEV5dG56bTlUWWFtS0lSclE5UFpVWlFXTURIZFJuUzc?oc=5",
-      "title": "الانقلاب الشتوي 2026 في مصر.. اليوم أطول ليل وأقصر نهار - صحيفة الخليج",
-      "date": "Mon, 21 Dec 2026 13:42:29 GMT",
-      "discovered": "2026-12-21T16:38:15.952094+00:00",
-      "excerpt": "الانقلاب الشتوي 2026 في مصر.. اليوم أطول ليل وأقصر نهار    صحيفة الخليج",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "الانقلاب الشتوي 2026 في مصر.. اليوم أطول ليل وأقصر نهار"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "اخبارك نت",
-      "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxNc2luOVBuOVNUMXlYRjg2THNLXzJHeXllZTRlcTgxbkRGVnoxOGU4RE5Bb2FWcVBOWlpvY1dZSGp2WlhSY2xSN2RTR1lfX2RzWURacjZxVGQyTTBqLTBOWGsweXlDT2FqaXdBWTE3bDNLSHNyR0hvLTJWb1otVHNwTGhoS0FSZXVrYXd6cG9kSEdqenUyS18zN1dncW92YXFwaWFMY2lpODhIdXA1TVIyRWNsQTdEWkdzdDR3aTk4QzRJQVgzTV9TejQxRTdxUVVUcEtLeVRfWmZNQ1cwWmxtTDQyRXJBN1dOR3RZY0pkRXVxZ3l4U05DWExfV2I1c19sTlhZQzNfYTFreWxvemxHckI3cmlqTnNJa3dBcmJzZzJHV0NNdmVEOEI5YjZ2THN6eE5MWHhPcjFtbndURmJSeVhqS29BS2x5WjhscmlFdjVlRHNHTEVsRVZqcC1kbVJUNlBCbmRUNndwX3FvYjFERUliY0hTcUxBc1l2emVQaFRzNjkxTkFCaVhTcTd1U1hqVHhPUmZzQTVDTkVFZjJ1emNEcjFwcGpjelcxSUc5UmtkSjE0eXFjMmZBSVc0Mklrbm9qSHdKa1YtaW02ZGszZ0RXVWVPdThWaDVLNUIxaEZ0Z1J0WDJMVUJqSXZ0blRSM2ZnLTFjaG93aE51ci0wWVI0R2hBa1ZGcEN6dTNXSHlsVVY5RWJkVS1wRmxKeU5uUVBPSkVWQzJOZWdCSDV0N0pYZEUyVzRSZXNZWlZWN2g5dWp1dWNxM3dub1E4cExoWGFRODZmTUFvZWgxb3R4OGtVRmxnWmR1RTVVdmMxa3pidk9uWHh2Rl96WmtfNjFlYnZBLWw3NVU2cXh3YXFj?oc=5",
-      "title": "البورصة المصرية.. أسعار الأسهم الأكثر ارتفاعًا وانخفاضًا اليوم الاثنين 21-12-2026 | أموال الغد - اخبارك نت",
-      "date": "Mon, 21 Dec 2026 13:41:49 GMT",
-      "discovered": "2026-12-21T16:38:15.931982+00:00",
-      "excerpt": "البورصة المصرية.. أسعار الأسهم الأكثر ارتفاعًا وانخفاضًا اليوم الاثنين 21-12-2026 | أموال الغد    اخبارك نت",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "البورصة المصرية.. أسعار الأسهم الأكثر ارتفاعًا وانخفاضًا اليوم الاثنين 21-12-2026 | أموال الغد"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "أموال الغد",
-      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPM0hpakRUdVk3YTJfa1RJSzNNX21KSXVSWmVPYkFrME4wRFhQVW1LTVJ5bDFnQUZYVEQ3SDhEbXE5RWR5Yzc4VU5kSEkyRXFPRlYxdUxSdlRtVERFdE5sSXFpTHQxbnFMM2oyNjNSOEY1S0dYX2R1RTgyRU1UWm1sVGV0S2tnNjIyc21yZzFKMmtLOVEyZUpaZWFpZkJrSEVMLVJ5NlQwWmZtNXk4NDc4ai1zQWlCQkUxeFJaYlF5cjhmcnE1RFdMZW15TkdkX09kbDlWQWNPWGszRjdvdWFEdFR3UndLVmI5QThSZ1BmUmFOQlc2a3Nwb3lsTEt0V2k2Y1ZDcXpJMFR2MVNJMFR3aGJvZVk5dGh1a1NxLVZ0UjNpekJGd0FYYjFBNFJ5SnRodS1jajdGU3pGN2RBTmNfMjZTMzVLZFZYaUlTbGgxU1g3Q25V?oc=5",
-      "title": "اتفاق مصري بولندي لتوريد مئات الآلاف من أطنان القمح.. وبدء شحن الدفعة الأولى بواقع 40 ألف طن - أموال الغد",
-      "date": "Mon, 21 Dec 2026 13:41:49 GMT",
-      "discovered": "2026-12-21T16:38:16.522354+00:00",
-      "excerpt": "اتفاق مصري بولندي لتوريد مئات الآلاف من أطنان القمح.. وبدء شحن الدفعة الأولى بواقع 40 ألف طن    أموال الغد",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "اتفاق مصري بولندي لتوريد مئات الآلاف من أطنان القمح.. وبدء شحن الدفعة الأولى بواقع 40 ألف طن"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "جريدة المال",
-      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQODhGSGxVN1ZOcTlQZExZM2habGpVVkZXajlLd2E3UFJDTVZheVNqenAwak9TOXFCTWlyTVN3Wlo0UWFJS2NlVlRvWXdxal84YXJoWVJsV1JLSjVrYWd1YW5jREd0WkhueU00NUJqOUltWU4zTl9zWC1BMHFMckdNVjJ6YmJZZUJtekNfcldaelo4NGZfWmgxQV9IYk9UQVhJVXdKZzl1ME1SS2VLSjRUV20tVzZLNkRjWEt4a29RaWw4ZWstRmNxbGZPOEdWRnBNTjBlc0xtVkdpYi1USXBfT2h1MENKallWaDlsaUhDcWhQMU80NXByay1HaWNDbFFWMC1Kb1U4RzBaeXJHeDB2alRUdTh0SFh3UXJYc1U0enZnb3hCbWpGTC1CMURIWU9MYkNVUWl5V1JyRTZPSER4R1VzWEdoSVRrS3hsUFpzOWRHRlJJdG9vOHRKcDM3VXBXaXA5UVpwVQ?oc=5",
-      "title": "شركة أكت فاينانشال تستكمل دراسات 5 تعاملات مرتقبة مع شركات تابعة - جريدة المال",
-      "date": "Mon, 21 Dec 2026 13:35:41 GMT",
-      "discovered": "2026-12-21T16:38:15.931969+00:00",
-      "excerpt": "شركة أكت فاينانشال تستكمل دراسات 5 تعاملات مرتقبة مع شركات تابعة    جريدة المال",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "شركة أكت فاينانشال تستكمل دراسات 5 تعاملات مرتقبة مع شركات تابعة"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "مصر",
-      "source": "جريدة البورصة",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kSlNpa1JydFlQUmpUNTRrRGNMcG85MU9QWkl4bC12alMtWEdRLWFGM3JvVlFUN0tJamFCUHhXQkJqV2JFbzFNLWZKb0Vxa3pMTjNOYVRn?oc=5",
-      "title": "\"EBRD\" يغطي إصدار سندات مستدامة لصالح \"QNB مصر\" بـ15 مليار جنيه - جريدة البورصة",
-      "date": "Mon, 21 Dec 2026 13:34:21 GMT",
-      "discovered": "2026-12-21T16:38:15.952189+00:00",
-      "excerpt": "\"EBRD\" يغطي إصدار سندات مستدامة لصالح \"QNB مصر\" بـ15 مليار جنيه    جريدة البورصة",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "\"EBRD\" يغطي إصدار سندات مستدامة لصالح \"QNB مصر\" بـ15 مليار جنيه"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "جريدة حابي",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQTEY3d1UtTDFFY1pVMFJYblZTRUlqMldOa0VFM1d5VlRxNHFWUnp1OGtuRHdsWjYtT01OUEdISGRjMWoyb01CZGdmLTdUaDRzWW1xd3pLbG83bHRXLUNfakZqWDhxQ0tqRklNZjZyQ0VRR3RIdFRtOVpIOGhQdGxoeXdUa2VnWlVCVzE3TEVCMmpCU0tjX2JxMjFVREUzREZyTldxRjY4X1NyNlhHZjJJTlZBc1BEVlRtbnRvamxrSUFWMmNsMm9FQ2tSYm1xSEhGNnVVTndrNDZPcnlKblRMdF82UVZYZkZOMTBIbHlXdTNiRURiT1dsMzJGRkh6WkQ3SWlMaTZna2NJR3RYNmVRLTVxckJpMS1SaEU2blVFb0hhSGNuVlllYkhYeDEwYk13S3F2czhTNmE2aGFvSVpvdEMydUNRRzRsWTZtMEJnRlNycUU?oc=5",
-      "title": "وزير التموين يبحث تأمين إمدادات المخابز والمصانع من الدقيق - جريدة حابي",
-      "date": "Mon, 21 Dec 2026 13:33:31 GMT",
-      "discovered": "2026-12-21T23:15:00.346017+00:00",
-      "excerpt": "وزير التموين يبحث تأمين إمدادات المخابز والمصانع من الدقيق    جريدة حابي",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "وزير التموين يبحث تأمين إمدادات المخابز والمصانع من الدقيق"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "آراب فاينانس",
-      "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxOV1hKX213WTA5SUNYNkU4dTN0RTBWZzVsX0RwS1dwb3poT0JvdzZBNWdBdnVGYXQ5eTlIbi1FYnJmSHRON0VTQmo4ajkyU0kxdDFzX0hwVUktRXJZbXJhOXBKbkwxVVhVRWdUVmc4dmU4TUdrZUxJZm9BSTZPRUZsOElQMzR5b01oa0Rqb1V6b2ZjWG5vS2V1Z0Jid3VjTFVWNWVfd2JOb3NoeDJkNjFNLU0xREtPUlhUV014WXIzZzUwZnp1UmRQZ0VpaG5vdkhJTGZJQ3ZpS3FZMld3TG5mblJkT0I4NHVMemJleXVZSXFOOUhRb1psdDk1Rmg2VGFtS1ZLUkZCMy1hVVVLRWczd19PNVhGVlk3eTZCRHNZeDlIX045ekxiQWFPa2p0QWhfMW9XLUJ2SmJkNk03RUZRb3dWSWUwUGNOanlFVlNudS0zUm1GT2lkTFdRbFFuaWJBMFlGX0hzWF9rd3A2YWk3enN5Q29UYThNNk5TWTdxZFpxLXdJWnM0b3p2bm81SDBJQ0lmWGhVLWFhbll5WlNuVWVqenlVczBaWlV5M25BY1VGekt3bm9KU3plVGZBNDRJc3lURFM1VDdRemtPMGFIejZlN3lnVjdVX2RaUUVNREY2bngwQURYM3dyelllVTF6cUllYzJrN1JaWnFzTEVCV0w2VkVqRUJHSlBtWEwyMHRZR3hNcHlMeFVUNTg2UnNGY1Y4dFBuUlNKRGM?oc=5",
-      "title": "الإسكان تطلق 5 حزم حوافز للعمران الأخضر بجميع المدن الجديدة لمدة عام - آراب فاينانس",
-      "date": "Mon, 21 Dec 2026 13:32:17 GMT",
-      "discovered": "2026-12-21T16:38:16.193024+00:00",
-      "excerpt": "الإسكان تطلق 5 حزم حوافز للعمران الأخضر بجميع المدن الجديدة لمدة عام    آراب فاينانس",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "الإسكان تطلق 5 حزم حوافز للعمران الأخضر بجميع المدن الجديدة لمدة عام"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "صدى البلد",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE52M3FON0N3eUtLcWlHSDc2czJnQVpaZk9aYjZ4X3RJSlpocEsyTFhVaWFqZW1BWkZWYlk0eGs4Z0pnVlplV2JZ?oc=5",
-      "title": "نائب يطالب بكشف الحصيلة المتوقعة والأرباح المرحلة قبل إقرار \"تبادل المعلومات الضريبية\" - صدى البلد",
-      "date": "Mon, 21 Dec 2026 13:32:00 GMT",
-      "discovered": "2026-12-22T17:54:45.157312+00:00",
-      "excerpt": "نائب يطالب بكشف الحصيلة المتوقعة والأرباح المرحلة قبل إقرار \"تبادل المعلومات الضريبية\"    صدى البلد",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "نائب يطالب بكشف الحصيلة المتوقعة والأرباح المرحلة قبل إقرار \"تبادل المعلومات الضريبية\"",
-        "موضوع الخبر: نتائج أعمال"
-      ],
-      "analysis": "قد تتغير توقعات الربحية والتقييم بحسب النتائج مقارنة بالتوقعات.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "Masrawy",
-      "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxQRzZ1bmY5ak90UEtrUnphYUxqNWxlOEd4d1hHT3ZRcTI1XzYwZml4X0VOS0RvdVc2TkJ6bko4QnU0MktzYi04SHpvaVlPUVVjXzNxTHpzZW9XbHJpNGNqbEtpZ3Jlb212TUdaTmVtSkxLa2gwemtURWpfcnExLUdQOW12QUxBdlF0SDY0YS0tQ1lsQkZvOE1aeHBIRHJSclZITzhwTE0yTkJ6elJlQTQxdEdnUndiT2Q3YVRqVElKSGpKTXIyWmtPUlk2b0VPT1RORHR6UlVRa09pQUN0b2x0X2VLM1NrQmNRdVNGTHVIZ3ZuQlZMckd2SnVzV0pkQUphcC1SYnBzdk5oSkhYQ1ZKbk1vV1VMTVhhcDRkTVVTWG93UU9CMm9fUV9yZWhobHNBdVJFMktLQmNKM2c1VTdCaERMZWtXVWg3MVpBNDNTQWVTU0ltV2hNWmRxWVFzT3dUVDdNQ3ZqcXVCZ0dSU3RfTHpYWHBVXzZpSUxYcnJQY2s3UHBnYldLeDFzaWU1ZXI0YWRSR00yb01DOU04RzVmd0Z6MFVzelNuSFZ2akFvejBnRnEtdWMtM2VYRkFYb19oZl9OUDdlaEZSQldieUJLeS1MZE1xZFktd2xBNHh1VThBRDU0dE12bmxpa2RKTWI3OHBHem12UXNtQUdTXzF6WDJ5dUrSAYoEQVVfeXFMTWthMGh0X25QYkROZGV3bUhyTlBfM3E1RVZidGhad1BMY1l4YXFxWlA5T2wxNjNrc1c2dUJlWC1wNm9vRzhBcC10eURZcDdJRHRqZEJNQTdVTE5QZGFCVXd4X0w0MzZUZlUySnU2cHhtLWtqRHJHVUMyS1BuRlg5b3BHeF83R0lCSWMxVkxJeGlwTTRXWXVYR2RxR3YtbFpjUW5KZVRPX2NRTUVFRnNHem45SzkySm5Tb2FHOFd1YlRFV0U5ZEM1dzVhTk40TEJ3UEZHUFUzamNCY1ktVTNjU2NfV3VXOFgxNlhkSldHc1VaTEFZNGY4OVJacnZSTmo0dXNHOXhGa3FNNmtEQTMwRFJiY0ZqcGk4RlJQSmdRSWJpb2xBRWRoR1JraE9TTXhleTF4Ny1CRU1PVkNwZkFHV2JEUmV4M3NlT053SUFTVjdhR0hDeVNZS0dTREZ2ekhQRWl2YW01S3VDNFRIZ1g4dEZzOVZlbjNFbmIxNk0xUDRuaUJXd1RTOHhEd0JXc1gyNkkyaFBwQmlpbnltWU01OXEzNVVucjM5WmRKMHhkQ21HQ2FpLVdPcmNScnppN0hYMjk0N1pjUGZWSVUxTkhXWTlfejFvejdZMDJwckZvUEoycTZHZEFVTHY2aFhzWmhrZm1VeEtYMFBuWWcxNV9GRmgxb3JLRUNJWHpB?oc=5",
-      "title": "المؤشر الرئيسي البورصة يرتفع وحيدًا مع ختام تعاملات اليوم - Masrawy",
-      "date": "Mon, 21 Dec 2026 13:31:21 GMT",
-      "discovered": "2026-12-21T16:38:15.931834+00:00",
-      "excerpt": "المؤشر الرئيسي البورصة يرتفع وحيدًا مع ختام تعاملات اليوم    Masrawy",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "المؤشر الرئيسي البورصة يرتفع وحيدًا مع ختام تعاملات اليوم"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "آراب فاينانس",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zZW5NZnhDTFhXR1FXOThhU3RBaDJNWTVpQ1dFMThwM2dmZVlXa2JBVmpjakpWc3Y4RWowNGlsM2x0R0RUNjBwU1pjYWdvV1NtT3B1VHRkLXRmRVNsZXZ1YW03dURhUQ?oc=5",
-      "title": "سعر سهم الفنار للمقاولات العمومية والإنشاءات والتجارة والاستيراد (FNAR) اليوم - آراب فاينانس",
-      "date": "Mon, 21 Dec 2026 13:29:59 GMT",
-      "discovered": "2026-12-22T17:54:44.415484+00:00",
-      "excerpt": "سعر سهم الفنار للمقاولات العمومية والإنشاءات والتجارة والاستيراد (FNAR) اليوم    آراب فاينانس",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "سعر سهم الفنار للمقاولات العمومية والإنشاءات والتجارة والاستيراد (FNAR) اليوم"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9WcDdpVDJMSVU1UDdRekZUU0taQXNnUjNKWENZcVp4QS14UHgyeU4teUQyQ1hSMGNMYkRNZG1Zc2FmUQ?oc=5",
-      "title": "العربية Business - مصر (@AlArabiyaBN_EG) - X",
-      "date": "Mon, 21 Dec 2026 13:25:47 GMT",
-      "discovered": "2026-12-21T16:38:18.587341+00:00",
-      "excerpt": "العربية Business - مصر (@AlArabiyaBN_EG)    X",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "العربية Business - مصر (@AlArabiyaBN_EG)"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "القاهرة 24",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RbXF3UXFaRGl1WWVxWV95TUtXU1BVMTdrdHVSdFY4YkU2VlE1QW0tTUl0VjZDUFBrN1NTVi1zdW92NlZBc2c?oc=5",
-      "title": "غدًا.. البورصة تتيح تداول أذون خزانة مصرية بقيمة 22.7 مليار جنيه - القاهرة 24",
-      "date": "Mon, 21 Dec 2026 13:25:14 GMT",
-      "discovered": "2026-12-21T16:38:15.931955+00:00",
-      "excerpt": "غدًا.. البورصة تتيح تداول أذون خزانة مصرية بقيمة 22.7 مليار جنيه    القاهرة 24",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "غدًا.. البورصة تتيح تداول أذون خزانة مصرية بقيمة 22.7 مليار جنيه"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "بوابة أخبار اليوم الإلكترونية",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNdFlOM0NXWERYdmJ4YkVwZkd3V1JVNFRaSTZDYnJid2VxRmE0OUN4eFNZTXdZSkFYZjIwQTU1eXdmR0IteElVTlE0TVFINFBfWmd2cXpXODgyTDc0LTA3YWV4NHBKdVUxTDlRWVBXZ1piUWxQQWdHZlphYW5qQnJkelBqb0R0aVZ1dWJvSTRfWmxGRTRldk9LTmp0QXdMLTV2b2FVSWF4c2VRUHZEenRsR3NmTk5zQ2FwN2hSbklSWkNYUy1GbGdYQUM0N1VrWU1HZkRuN3ZSS2d6SnJHcVlwcEkyOFB6QU1ndWdHbm9IWEJWcmNWTFN4YWx0VGpvV280Ukh2UEl3WDducUJreHF1b1d4bVRTS3Q1NzNiLTZqalczcHBpNG1JVUhmLWg4aU9jOU9CQXMwNThuVkR3RlNhb1BRSWo5S1JNbHUxVFhiQkVoN1lYRVE?oc=5",
-      "title": "حصاد البورصة 2026 | قمة تاريخية للمؤشر الرئيسي عند 56.937 نقطة ومكاسب تتجاوز 69% في «إيجي إكس 100 - بوابة أخبار اليوم الإلكترونية",
-      "date": "Mon, 21 Dec 2026 13:23:04 GMT",
-      "discovered": "2026-12-21T16:38:15.931846+00:00",
-      "excerpt": "حصاد البورصة 2026 | قمة تاريخية للمؤشر الرئيسي عند 56.937 نقطة ومكاسب تتجاوز 69% في «إيجي إكس 100    بوابة أخبار اليوم الإلكترونية",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "حصاد البورصة 2026 | قمة تاريخية للمؤشر الرئيسي عند 56.937 نقطة ومكاسب تتجاوز 69% في «إيجي إكس 100"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "جريدة المال",
-      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOcnEzZmYwNVR1NzFhalBuZEVpNXVmMHpYeDZFRi1LdlctYmZua2RDVkcxWGxMaENoV0FSQWsxMzJ0akxSVGR4b3ZQUXhGUlF0bm4weHdIVGlmbGxFbFluSTdfdHVVUEVTQTVPVU16NmwzSFdqbGl3MnlXR2I5WnhxeWZ6WkpxUW0wZ2xKVm50RTFqbk8zLXlnZkZEeEtIZDZlUVNxa096VHRUS1J0ei1HYlFJd0I1MDF6SUotTG9iMTlObmZIRC1nVGhYR2xrcEo1X3htbVhranBKNlFNcFMxcUlvMDVKSnhQT2FMTEJkWGVpVnQ2Y053UUhyaUxTYmRIVEJjRnBrcHVoNDhJNWFsVWZsRFYxNERfWWJodTJ5SGZySEQ5c08zd21pUUFobFNkNGhCblFkNk9nNEJVTVRwOG9xZzBFTG1vSkNsWmJoYUVfYzNmNWsxLXJ4STRfRXZyT3Azd2VqZVlUMi16dnc?oc=5",
-      "title": "بنك القاهرة وتيلدا يطلقان خدمة «تيلدا باي» للدفع الإلكتروني عبر هواتف أندرويد - جريدة المال",
-      "date": "Mon, 21 Dec 2026 13:20:48 GMT",
-      "discovered": "2026-12-23T02:55:06.979234+00:00",
-      "excerpt": "بنك القاهرة وتيلدا يطلقان خدمة «تيلدا باي» للدفع الإلكتروني عبر هواتف أندرويد    جريدة المال",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "بنك القاهرة وتيلدا يطلقان خدمة «تيلدا باي» للدفع الإلكتروني عبر هواتف أندرويد"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "أموال الغد",
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQeTJpOUV6REREc2hrbEFlVGM0M1NNT0ttTGdpcjhsRFVjU1JIWXBiUng3aG5nVzllbk9aV0hSb0x2cXktU3JNcEtuTS1GTjZJakkwRWxqN0JWeEx1YTNkSjV2VGlZMmVYY0FibjNmanB6QzJ2bktlRXMxYVJ0NG9tNWJ0c0ZZU2pvR2pQV092dDlWQ09Kc3hNT1d5ajVyS3dPWW5MYmp2b2tIeUFua0I1c1lzY3NxZ1hQV2w2NTdqOF9zSnZSZWNxMGE4YWNHQzlsM19KRmNCbDd5UWsxcDN4Y2ZsT0ZTeGVkU3NFb0xXR18xQVFfLXV5ZGNzX1ZKcEhfZEZTTlY5ZVlsSlVsQl9qUklDX0FmWWNyQVF6VjM5N1FETHBGaERJOGx4dDdwMTFfdUM2UFFVb0Z3NVlpNHBLb0ltZHU0Zw?oc=5",
-      "title": "بدء التداول على أسهم «أو جي كابيتال» بالبورصة المصرية 23 ديسمبر - أموال الغد",
-      "date": "Mon, 21 Dec 2026 13:18:17 GMT",
-      "discovered": "2026-12-21T16:38:16.522334+00:00",
-      "excerpt": "بدء التداول على أسهم «أو جي كابيتال» بالبورصة المصرية 23 ديسمبر    أموال الغد",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "بدء التداول على أسهم «أو جي كابيتال» بالبورصة المصرية 23 ديسمبر"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "آراب فاينانس",
-      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOQTk2Z2pST2dlclJmTkd3bDFZMVhON3g2aHU5NDVPVnIyWHByNUEtbU9meFVpdVlQWjlkdVpkdGpBbEdvMGRDY3FxYlVacW84eVhaS0xZUDB5QVByMnZQeGpiWHpfYVNVMnotMjdOdWN5eUw3cFd6LUpxZFY1VUM4Rm94R3plVWxnSUNCbzhLMUtaaWtvaGVfNTV5M3BxeEpYQ2Ewc0dMbmtmNW5iNjZKNWlOeVg4a0c4SWZ4MHlmc2t2LTh1eDVfVnViWDRQMkhnT2wyV2dEQXdpSzc4QmtMMlozdEVrdW1TN0xHMV8tMDRUT3U5b0NRaFdmdnh4M2FHSDZ5RkRHT1NteDBuNUozazNwcThTVU0xWWRWNFdZYmVWUFp2OTBROGR4VGlGRjBPZy12cUJZVGtuZ3hRMG5qRlBjZGdhcjdJZ3VpWGdjZVBaZWtqMXpLNHpOdnNVbFkwRE5jNzJGVHRCbHpDSFZNUlZ6clRRUmZjdjFpZ3NNaFdYUlBfYXRCakpsRQ?oc=5",
-      "title": "%20.1 نموًا بإجمالي أصول بنك فيصل الإسلامي بنهاية نوفمبر - آراب فاينانس",
-      "date": "Mon, 21 Dec 2026 13:17:38 GMT",
-      "discovered": "2026-12-22T10:59:32.084791+00:00",
-      "excerpt": "%20.1 نموًا بإجمالي أصول بنك فيصل الإسلامي بنهاية نوفمبر    آراب فاينانس",
-      "impact": "غير محدد",
-      "affectedStocks": [
-        {
-          "symbol": "FAIT",
-          "name": "بنك فيصل الإسلامي",
-          "basis": "ذكر في العنوان"
-        }
-      ],
-      "keyPoints": [
-        "%20.1 نموًا بإجمالي أصول بنك فيصل الإسلامي بنهاية نوفمبر"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
-    },
-    {
-      "category": "البورصة",
-      "source": "جريدة حابي",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQMlV6dW5GSTNNa0lkLU14bVNQOWJ2Vm95SV9xRW5wTDZ6MllDRURYYzN2RzZTcmVBNW1lLXZHay1pQjNFLXVtamJ5OHJIVFJnZlNOdlYwVHFmUnJxNDFOV2tZSmF0cjhwNjYzeTd6Xzljc3plOXNfSjZnT1RkTE8wTkI1TWp0THNyaWNxUkpDcU5nc1N1MzBjM0dLbEJURnJEMVBmVlpYME1HamFJMWxGZ1k3Q19BUFluMXdOd3VLWk10MnpRMWoyM25RYnc0bnpRcXoxUmtFZ0psSzQzWmZrQV9kWkpSWHVoVmRpcnhGaE1KNkRNZHlvZldSV2hJN2Qtb2xPRS1YZ3VWZEZNLTJNd0NUS01FNjhFQTlMQl9zRm1BZk9kTFNqR0g4R2dEN3diY3VMNVJxRlJsOUFuUHNnTUF3Yml2X09FazdvbTFZNW43Zw?oc=5",
-      "title": "تباين أداء بورصات الخليج.. تاسي يتراجع 0.68% والكويت وقطر تنهيان التعاملات باللون الأخضر - جريدة حابي",
-      "date": "Mon, 21 Dec 2026 13:17:17 GMT",
-      "discovered": "2026-12-21T16:38:16.346376+00:00",
-      "excerpt": "تباين أداء بورصات الخليج.. تاسي يتراجع 0.68% والكويت وقطر تنهيان التعاملات باللون الأخضر    جريدة حابي",
-      "impact": "غير محدد",
-      "affectedStocks": [],
-      "keyPoints": [
-        "تباين أداء بورصات الخليج.. تاسي يتراجع 0.68% والكويت وقطر تنهيان التعاملات باللون الأخضر"
-      ],
-      "analysis": "لا توجد معلومات كافية لتحديد اتجاه التأثير.",
-      "analysisBasis": "العنوان ومطابقة الأسماء في مقتطف المصدر إن توفر؛ لم تتم قراءة المقال كاملاً.",
-      "analysisConfidence": "أولي؛ ذكر الشركة لا يثبت تأثر سهمها"
     }
   ],
   "stocks": [],
@@ -34861,16 +34860,16 @@
   ],
   "fx": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "base": "EUR",
       "quote": "EGP",
-      "rate": 57.591
+      "rate": 57.602
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "base": "USD",
       "quote": "EGP",
-      "rate": 53.888
+      "rate": 53.893
     }
   ],
   "sourceHealth": [
@@ -34926,7 +34925,7 @@
     },
     {
       "source": "mof.gov.eg",
-      "count": 1,
+      "count": 0,
       "ok": true
     },
     {
@@ -34971,12 +34970,12 @@
     },
     {
       "source": "mubasher.info",
-      "count": 27,
+      "count": 26,
       "ok": true
     },
     {
       "source": "almalnews.com",
-      "count": 44,
+      "count": 40,
       "ok": true
     },
     {
@@ -35001,7 +35000,7 @@
     },
     {
       "source": "economyplusme.com",
-      "count": 1,
+      "count": 0,
       "ok": true
     },
     {
@@ -35021,12 +35020,12 @@
     },
     {
       "source": "alamalmal.net",
-      "count": 2,
+      "count": 0,
       "ok": true
     },
     {
       "source": "osoulmisrmagazine.com",
-      "count": 2,
+      "count": 1,
       "ok": true
     },
     {
@@ -35086,7 +35085,7 @@
     },
     {
       "source": "gate.ahram.org.eg",
-      "count": 4,
+      "count": 3,
       "ok": true
     },
     {
@@ -35106,12 +35105,12 @@
     },
     {
       "source": "cairo24.com",
-      "count": 13,
+      "count": 11,
       "ok": true
     },
     {
       "source": "elbalad.news",
-      "count": 11,
+      "count": 7,
       "ok": true
     },
     {
@@ -35121,7 +35120,7 @@
     },
     {
       "source": "vetogate.com",
-      "count": 4,
+      "count": 3,
       "ok": true
     },
     {
@@ -35161,7 +35160,7 @@
     },
     {
       "source": "english.ahram.org.eg",
-      "count": 0,
+      "count": 1,
       "ok": true
     },
     {
@@ -35171,7 +35170,7 @@
     },
     {
       "source": "tahiamasr.com",
-      "count": 0,
+      "count": 2,
       "ok": true
     },
     {
@@ -35186,7 +35185,7 @@
     },
     {
       "source": "alarabiya.net",
-      "count": 3,
+      "count": 2,
       "ok": true
     },
     {
@@ -35216,7 +35215,7 @@
     },
     {
       "source": "investing.com",
-      "count": 19,
+      "count": 29,
       "ok": true
     },
     {
@@ -35367,7 +35366,7 @@
     {
       "source": "beltone.com",
       "count": 0,
-      "ok": false
+      "ok": true
     },
     {
       "source": "hc-si.com",
